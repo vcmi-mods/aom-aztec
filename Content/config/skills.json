@@ -1,0 +1,275 @@
+{
+	"aomAztGlory": {
+		"name": "Flowery Glory",
+		"gainChance": {
+			"might": 0,
+			"magic": 0
+		},
+		"tags": {
+			"wisdom": false,
+			"special": false,
+			"onlyOnWaterMap": false,
+			"spellSchool": true,
+			"bannedForUniversity": true,
+			"bannedForWitchHut": true,
+			"bannedForScholar": true
+		},
+		"specialty": [],
+		"base": {
+			"effects": {
+				"combocreature1": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack",
+					"val": 2,
+					"valueType": "ADDITIVE_VALUE",
+					"limiters": [
+						"allOf",
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomAztTitanSun",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"combocreature2": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence",
+					"val": 2,
+					"valueType": "ADDITIVE_VALUE",
+					"limiters": [
+						"allOf",
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomAztTitanSun",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"mark": {
+					"type": "STACKS_SPEED",
+					"val": 0
+				},
+				"comboLeadership": {
+					"type": "AOM_AZT_GLORY_LEAD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MORALE",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "leadership"
+						}
+					]
+				},
+				"comboRelic": {
+					"type": "AOM_AZT_GLORY_RELIC",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "AOM_AZT_RELIC",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "aomAztRelic"
+						}
+					]
+				}
+			}
+		},
+		"basic": {
+			"description": "{Basic Flowery Glory}\n\nCapture 20% more captives; Descents cost 20% fewer captives.\n\n {#F800F8|Combos} \n {#002366|Sunblaze Cipactli}: Sunblaze Cipactli Attack and Defense +2.\n {#D7D7D7|Leadership}: whole army morale +1 in the round of a Descent.\n {#D7D7D7|Necromancy}: the Necromancy raise rate also counts toward capture.\n {#D7D7D7|Lasting Sites}: heroized stacks within two hexes of a site pay 25% fewer captives for a Descent.",
+			"images": {
+				"small": "aom/azt/skills/aomAztGlory_basic_32",
+				"medium": "aom/azt/skills/aomAztGlory_basic_44",
+				"large": "aom/azt/skills/aomAztGlory_basic_82",
+				"scenarioBonus": "aom/azt/skills/aomAztGlory_basic_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_AZT_GLORY",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"raise": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 2,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Flowery Glory}\n\nCapture 40% more captives; Descents cost 35% fewer captives,\navatars fight 1 more round.\n\n {#F800F8|Combos} \n {#002366|Sunblaze Cipactli}: Sunblaze Cipactli Attack and Defense +2.\n {#D7D7D7|Leadership}: whole army morale +1 in the round of a Descent.\n {#D7D7D7|Necromancy}: the Necromancy raise rate also counts toward capture.\n {#D7D7D7|Lasting Sites}: heroized stacks within two hexes of a site pay 25% fewer captives for a Descent.",
+			"images": {
+				"small": "aom/azt/skills/aomAztGlory_advanced_32",
+				"medium": "aom/azt/skills/aomAztGlory_advanced_44",
+				"large": "aom/azt/skills/aomAztGlory_advanced_82",
+				"scenarioBonus": "aom/azt/skills/aomAztGlory_advanced_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_AZT_GLORY",
+					"val": 2,
+					"valueType": "BASE_NUMBER"
+				},
+				"raise": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 4,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Flowery Glory}\n\nCapture 60% more captives; Descents cost 50% fewer captives,\navatars fight 1 more round.\nThe possessed stack gets morale +1.\n\n {#F800F8|Combos} \n {#002366|Sunblaze Cipactli}: Sunblaze Cipactli Attack and Defense +2.\n {#D7D7D7|Leadership}: whole army morale +1 in the round of a Descent.\n {#D7D7D7|Necromancy}: the Necromancy raise rate also counts toward capture.\n {#D7D7D7|Lasting Sites}: heroized stacks within two hexes of a site pay 25% fewer captives for a Descent.",
+			"images": {
+				"small": "aom/azt/skills/aomAztGlory_expert_32",
+				"medium": "aom/azt/skills/aomAztGlory_expert_44",
+				"large": "aom/azt/skills/aomAztGlory_expert_82",
+				"scenarioBonus": "aom/azt/skills/aomAztGlory_expert_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_AZT_GLORY",
+					"val": 3,
+					"valueType": "BASE_NUMBER"
+				},
+				"raise": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		}
+	},
+	"aomAztRelic": {
+		"name": "Lasting Sites",
+		"gainChance": {
+			"might": 0,
+			"magic": 0
+		},
+		"tags": {
+			"wisdom": false,
+			"special": false,
+			"onlyOnWaterMap": false,
+			"spellSchool": true,
+			"bannedForUniversity": true,
+			"bannedForWitchHut": true,
+			"bannedForScholar": true
+		},
+		"specialty": [],
+		"base": {
+			"effects": {
+				"combocreature1": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack",
+					"val": 2,
+					"valueType": "ADDITIVE_VALUE",
+					"limiters": [
+						"allOf",
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomAztTitanEarth",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"combocreature2": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence",
+					"val": 2,
+					"valueType": "ADDITIVE_VALUE",
+					"limiters": [
+						"allOf",
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomAztTitanEarth",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"mark": {
+					"type": "STACKS_SPEED",
+					"val": 0
+				},
+				"comboEarth": {
+					"type": "AOM_AZT_RELIC_EARTH",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MAGIC_SCHOOL_SKILL",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "earthMagic"
+						}
+					]
+				},
+				"comboArmorer": {
+					"type": "AOM_AZT_RELIC_ARMOR",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "GENERAL_DAMAGE_REDUCTION",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "armorer"
+						}
+					]
+				}
+			}
+		},
+		"basic": {
+			"description": "{Basic Lasting Sites}\n\nSites raised by Aztec god powers last 1 round longer; your stacks within two hexes of a site\nDefense +1.\n\n {#F800F8|Combos} \n {#002366|Earth Cipactli}: Earth Cipactli Attack and Defense +2.\n {#D7D7D7|Earth Magic}: sites of earth god powers last 1 more round.\n {#D7D7D7|Armorer}: the defense bonus around sites +1 more.\n {#D7D7D7|Flowery Glory}: heroized stacks within two hexes of a site pay 25% fewer captives for a Descent.",
+			"images": {
+				"small": "aom/azt/skills/aomAztRelic_basic_32",
+				"medium": "aom/azt/skills/aomAztRelic_basic_44",
+				"large": "aom/azt/skills/aomAztRelic_basic_82",
+				"scenarioBonus": "aom/azt/skills/aomAztRelic_basic_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_AZT_RELIC",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Lasting Sites}\n\nSites raised by Aztec god powers last 1 round longer; your stacks within two hexes of a site\nDefense +2 and recover 5% health at the start of each round.\n\n {#F800F8|Combos} \n {#002366|Earth Cipactli}: Earth Cipactli Attack and Defense +2.\n {#D7D7D7|Earth Magic}: sites of earth god powers last 1 more round.\n {#D7D7D7|Armorer}: the defense bonus around sites +1 more.\n {#D7D7D7|Flowery Glory}: heroized stacks within two hexes of a site pay 25% fewer captives for a Descent.",
+			"images": {
+				"small": "aom/azt/skills/aomAztRelic_advanced_32",
+				"medium": "aom/azt/skills/aomAztRelic_advanced_44",
+				"large": "aom/azt/skills/aomAztRelic_advanced_82",
+				"scenarioBonus": "aom/azt/skills/aomAztRelic_advanced_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_AZT_RELIC",
+					"val": 2,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Lasting Sites}\n\nSites raised by Aztec god powers last 2 rounds longer; your stacks within two hexes of a site\nDefense +3 and recover 10% health at the start of each round.\nWhen a site vanishes, it damages enemies within two hexes once.\n\n {#F800F8|Combos} \n {#002366|Earth Cipactli}: Earth Cipactli Attack and Defense +2.\n {#D7D7D7|Earth Magic}: sites of earth god powers last 1 more round.\n {#D7D7D7|Armorer}: the defense bonus around sites +1 more.\n {#D7D7D7|Flowery Glory}: heroized stacks within two hexes of a site pay 25% fewer captives for a Descent.",
+			"images": {
+				"small": "aom/azt/skills/aomAztRelic_expert_32",
+				"medium": "aom/azt/skills/aomAztRelic_expert_44",
+				"large": "aom/azt/skills/aomAztRelic_expert_82",
+				"scenarioBonus": "aom/azt/skills/aomAztRelic_expert_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_AZT_RELIC",
+					"val": 3,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		}
+	}
+}

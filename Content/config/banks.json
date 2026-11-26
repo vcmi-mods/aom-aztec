@@ -1,0 +1,993 @@
+{
+	"core:creatureBank": {
+		"types": {
+			"aomAztJaguarSunBank": {
+				"name": "Jaguar Sun: Giant Graveyard",
+				"aiValue": 14000,
+				"sounds": {
+					"ambient": [
+						"LOOPCAVE"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/azt/map/bank/aomAztJaguarSunBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 12000,
+					"zoneLimit": 1,
+					"rarity": 40,
+					"mapLimit": 4
+				},
+				"onGuardedMessage": "Bones thicker than roof beams lie in the grass, and two stone jaguars crouch on the steps of a ruined temple. The giants of the First Sun are said to be buried here, and the Giant Progenitor still guards the Jaguar Sun Stone. Will you approach?",
+				"onVisitedMessage": "Someone has already searched this place; only empty ruins remain.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankNarrow",
+				"rewards": [
+					{
+						"message": "The giants fall at the foot of the steps. You dig the Jaguar Sun Stone out of the temple rubble. Some scattered gold lies in a corner. One Ancient Giant is won over by you and will follow you.",
+						"appearChance": {
+							"min": 0,
+							"max": 30
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomAztGiantBoss"
+							},
+							{
+								"amount": 1,
+								"type": "aomAztGiant"
+							},
+							{
+								"amount": 1,
+								"type": "aomAztGiant"
+							},
+							{
+								"amount": 1,
+								"type": "aomAztGiant"
+							},
+							{
+								"amount": 1,
+								"type": "aomAztGiant"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomAztGiant",
+								"amount": 1
+							}
+						],
+						"artifacts": [
+							"aomAztSunJaguar"
+						],
+						"resources": {
+							"gold": 4000
+						}
+					},
+					{
+						"message": "The last giant sinks down among the great bones. The Jaguar Sun Stone lies beneath the stone jaguars' paws. Some scattered gold lies in a corner. 2 Ancient Giants are won over by you and will follow you.",
+						"appearChance": {
+							"min": 30,
+							"max": 60
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomAztGiantBoss"
+							},
+							{
+								"amount": 3,
+								"type": "aomAztGiant"
+							},
+							{
+								"amount": 3,
+								"type": "aomAztGiant"
+							},
+							{
+								"amount": 3,
+								"type": "aomAztGiant"
+							},
+							{
+								"amount": 3,
+								"type": "aomAztGiant"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomAztGiant",
+								"amount": 2
+							}
+						],
+						"artifacts": [
+							"aomAztSunJaguar"
+						],
+						"resources": {
+							"gold": 10500
+						}
+					},
+					{
+						"message": "The Giant Progenitor finally closes his eyes. Beside his throne of bones you find the Jaguar Sun Stone and an artifact. Some scattered gold lies in a corner. 3 Ancient Giants are won over by you and will follow you.",
+						"appearChance": {
+							"min": 60,
+							"max": 90
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomAztGiantBoss"
+							},
+							{
+								"amount": 5,
+								"type": "aomAztGiant"
+							},
+							{
+								"amount": 5,
+								"type": "aomAztGiant"
+							},
+							{
+								"amount": 5,
+								"type": "aomAztGiant"
+							},
+							{
+								"amount": 5,
+								"type": "aomAztGiant"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomAztGiant",
+								"amount": 3
+							}
+						],
+						"artifacts": [
+							"aomAztSunJaguar",
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 15000
+						}
+					},
+					{
+						"message": "The whole graveyard falls quiet, and even the stone jaguars seem to breathe easier. You take the Jaguar Sun Stone and the treasures the giants hoarded. Some scattered gold lies in a corner. 4 Ancient Giants are won over by you and will follow you.",
+						"appearChance": {
+							"min": 90,
+							"max": 100
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomAztGiantBoss"
+							},
+							{
+								"amount": 8,
+								"type": "aomAztGiant"
+							},
+							{
+								"amount": 8,
+								"type": "aomAztGiant"
+							},
+							{
+								"amount": 8,
+								"type": "aomAztGiant"
+							},
+							{
+								"amount": 8,
+								"type": "aomAztGiant"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomAztGiant",
+								"amount": 4
+							}
+						],
+						"artifacts": [
+							"aomAztSunJaguar",
+							{
+								"class": "MINOR"
+							}
+						],
+						"resources": {
+							"gold": 23000
+						}
+					}
+				]
+			},
+			"aomAztWindSunBank": {
+				"name": "Wind Sun: Monkey Forest",
+				"aiValue": 10000,
+				"sounds": {
+					"ambient": [
+						"LOOPWIND"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/azt/map/bank/aomAztWindSunBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 8000,
+					"zoneLimit": 1,
+					"rarity": 40,
+					"mapLimit": 4
+				},
+				"onGuardedMessage": "Every tree in this forest bends the same way, and the stone monkeys outside the round wind temple have been worn down to outlines. The Storm Avatar whirls before the temple, and the Wind Sun Stone lies inside. Will you go in?",
+				"onVisitedMessage": "Someone has already searched this place; only empty ruins remain.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankNarrow",
+				"rewards": [
+					{
+						"message": "The wind dies and the leaves drift back to the ground. The Wind Sun Stone rests on the temple pedestal. One Wind Avatar is won over by you and will follow you.",
+						"appearChance": {
+							"min": 0,
+							"max": 30
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomAztAvatarWindBoss"
+							},
+							{
+								"amount": 1,
+								"type": "aomAztAvatarWind"
+							},
+							{
+								"amount": 1,
+								"type": "aomAztAvatarWind"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomAztAvatarWind",
+								"amount": 1
+							}
+						],
+						"artifacts": [
+							"aomAztSunWind"
+						]
+					},
+					{
+						"message": "The avatars scatter into a light breeze. You find the Wind Sun Stone in the arms of a stone monkey. Some scattered gold lies in a corner. 2 Wind Avatars are won over by you and will follow you.",
+						"appearChance": {
+							"min": 30,
+							"max": 60
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomAztAvatarWindBoss"
+							},
+							{
+								"amount": 4,
+								"type": "aomAztAvatarWind"
+							},
+							{
+								"amount": 4,
+								"type": "aomAztAvatarWind"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomAztAvatarWind",
+								"amount": 2
+							}
+						],
+						"artifacts": [
+							"aomAztSunWind"
+						],
+						"resources": {
+							"gold": 3500
+						}
+					},
+					{
+						"message": "After the Storm Avatar's last gust, only an artifact and the Wind Sun Stone remain in the temple. Some scattered gold lies in a corner. 3 Wind Avatars are won over by you and will follow you.",
+						"appearChance": {
+							"min": 60,
+							"max": 90
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomAztAvatarWindBoss"
+							},
+							{
+								"amount": 7,
+								"type": "aomAztAvatarWind"
+							},
+							{
+								"amount": 7,
+								"type": "aomAztAvatarWind"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomAztAvatarWind",
+								"amount": 3
+							}
+						],
+						"artifacts": [
+							"aomAztSunWind",
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 4500
+						}
+					},
+					{
+						"message": "For the first time the trees of the forest stand straight. You take the Wind Sun Stone and the treasure offered in the wind temple. Some scattered gold lies in a corner. 4 Wind Avatars are won over by you and will follow you.",
+						"appearChance": {
+							"min": 90,
+							"max": 100
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomAztAvatarWindBoss"
+							},
+							{
+								"amount": 10,
+								"type": "aomAztAvatarWind"
+							},
+							{
+								"amount": 10,
+								"type": "aomAztAvatarWind"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomAztAvatarWind",
+								"amount": 4
+							}
+						],
+						"artifacts": [
+							"aomAztSunWind",
+							{
+								"class": "MINOR"
+							}
+						],
+						"resources": {
+							"gold": 5000
+						}
+					}
+				]
+			},
+			"aomAztFireRainBank": {
+				"name": "Fire Rain Sun: Scorched Land",
+				"aiValue": 10000,
+				"sounds": {
+					"ambient": [
+						"LOOPVOLC"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/azt/map/bank/aomAztFireRainBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 8000,
+					"zoneLimit": 1,
+					"rarity": 40,
+					"mapLimit": 4
+				},
+				"onGuardedMessage": "Pits glowing with sparks cover the blackened earth - the rain of fire that fell when the Third Sun perished. Ash Wraiths drift among the ruins, and the Fire Rain Sun Stone still burns underground. Will you step in?",
+				"onVisitedMessage": "Someone has already searched this place; only empty ruins remain.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankNarrow",
+				"rewards": [
+					{
+						"message": "The Ash Wraiths crumble into black ash. Under the deepest fire pit lies the Fire Rain Sun Stone. Some scattered gold lies in a corner. 3 Ash Wraiths are won over by you and will follow you.",
+						"appearChance": {
+							"min": 0,
+							"max": 30
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomAztAshBoss"
+							},
+							{
+								"amount": 6,
+								"type": "aomAztAsh"
+							},
+							{
+								"amount": 6,
+								"type": "aomAztAsh"
+							},
+							{
+								"amount": 6,
+								"type": "aomAztAsh"
+							},
+							{
+								"amount": 6,
+								"type": "aomAztAsh"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomAztAsh",
+								"amount": 3
+							}
+						],
+						"artifacts": [
+							"aomAztSunFireRain"
+						],
+						"resources": {
+							"gold": 1000
+						}
+					},
+					{
+						"message": "The sparks go out one by one. With a spear you pick the Fire Rain Sun Stone out of the embers. Some scattered gold lies in a corner. 6 Ash Wraiths are won over by you and will follow you.",
+						"appearChance": {
+							"min": 30,
+							"max": 60
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomAztAshBoss"
+							},
+							{
+								"amount": 14,
+								"type": "aomAztAsh"
+							},
+							{
+								"amount": 14,
+								"type": "aomAztAsh"
+							},
+							{
+								"amount": 14,
+								"type": "aomAztAsh"
+							},
+							{
+								"amount": 14,
+								"type": "aomAztAsh"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomAztAsh",
+								"amount": 6
+							}
+						],
+						"artifacts": [
+							"aomAztSunFireRain"
+						],
+						"resources": {
+							"gold": 5000
+						}
+					},
+					{
+						"message": "The Fire-Rain Ash King turns into a wisp of smoke. When it clears, an artifact and the Fire Rain Sun Stone lie on the ground. Some scattered gold lies in a corner. 9 Ash Wraiths are won over by you and will follow you.",
+						"appearChance": {
+							"min": 60,
+							"max": 90
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomAztAshBoss"
+							},
+							{
+								"amount": 22,
+								"type": "aomAztAsh"
+							},
+							{
+								"amount": 22,
+								"type": "aomAztAsh"
+							},
+							{
+								"amount": 22,
+								"type": "aomAztAsh"
+							},
+							{
+								"amount": 22,
+								"type": "aomAztAsh"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomAztAsh",
+								"amount": 9
+							}
+						],
+						"artifacts": [
+							"aomAztSunFireRain",
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 7500
+						}
+					},
+					{
+						"message": "The whole scorched land cools, and for the first time a blade of grass grows. You take the Fire Rain Sun Stone and the artifact buried in the ash. Some scattered gold lies in a corner. 12 Ash Wraiths are won over by you and will follow you.",
+						"appearChance": {
+							"min": 90,
+							"max": 100
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomAztAshBoss"
+							},
+							{
+								"amount": 29,
+								"type": "aomAztAsh"
+							},
+							{
+								"amount": 29,
+								"type": "aomAztAsh"
+							},
+							{
+								"amount": 29,
+								"type": "aomAztAsh"
+							},
+							{
+								"amount": 29,
+								"type": "aomAztAsh"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomAztAsh",
+								"amount": 12
+							}
+						],
+						"artifacts": [
+							"aomAztSunFireRain",
+							{
+								"class": "MINOR"
+							}
+						],
+						"resources": {
+							"gold": 8000
+						}
+					}
+				]
+			},
+			"aomAztWaterSunBank": {
+				"name": "Water Sun: Sunken City",
+				"aiValue": 10000,
+				"sounds": {
+					"ambient": [
+						"LOOPOCEA"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/azt/map/bank/aomAztWaterSunBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 8000,
+					"zoneLimit": 1,
+					"rarity": 40,
+					"mapLimit": 4
+				},
+				"onGuardedMessage": "Only the top of a pyramid rises above the green lake; under the water you can still see pillars and walls carved with fish. The people of the Fourth Sun are said to have turned into fish, and the Ahuizotl King guards the sunken city and the Water Sun Stone. Will you dive in?",
+				"onVisitedMessage": "Someone has already searched this place; only empty ruins remain.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankNarrow",
+				"rewards": [
+					{
+						"message": "The ahuizotls sink back to the bottom of the lake. The Water Sun Stone lies on the altar at the top of the pyramid. Some scattered gold lies in a corner. One Ahuizotl is won over by you and will follow you.",
+						"appearChance": {
+							"min": 0,
+							"max": 30
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomAztAhuizotlBoss"
+							},
+							{
+								"amount": 2,
+								"type": "aomAztAhuizotl"
+							},
+							{
+								"amount": 2,
+								"type": "aomAztAhuizotl"
+							},
+							{
+								"amount": 2,
+								"type": "aomAztAhuizotl"
+							},
+							{
+								"amount": 2,
+								"type": "aomAztAhuizotl"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomAztAhuizotl",
+								"amount": 1
+							}
+						],
+						"artifacts": [
+							"aomAztSunWater"
+						],
+						"resources": {
+							"gold": 1500
+						}
+					},
+					{
+						"message": "The lake grows calm. You dive one level below the top and bring up the Water Sun Stone. Some scattered gold lies in a corner. 2 Ahuizotls are won over by you and will follow you.",
+						"appearChance": {
+							"min": 30,
+							"max": 60
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomAztAhuizotlBoss"
+							},
+							{
+								"amount": 6,
+								"type": "aomAztAhuizotl"
+							},
+							{
+								"amount": 6,
+								"type": "aomAztAhuizotl"
+							},
+							{
+								"amount": 6,
+								"type": "aomAztAhuizotl"
+							},
+							{
+								"amount": 6,
+								"type": "aomAztAhuizotl"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomAztAhuizotl",
+								"amount": 2
+							}
+						],
+						"artifacts": [
+							"aomAztSunWater"
+						],
+						"resources": {
+							"gold": 7000
+						}
+					},
+					{
+						"message": "The Ahuizotl King floats up belly first. In its lair you find an artifact and the Water Sun Stone. Some scattered gold lies in a corner. 3 Ahuizotls are won over by you and will follow you.",
+						"appearChance": {
+							"min": 60,
+							"max": 90
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomAztAhuizotlBoss"
+							},
+							{
+								"amount": 9,
+								"type": "aomAztAhuizotl"
+							},
+							{
+								"amount": 9,
+								"type": "aomAztAhuizotl"
+							},
+							{
+								"amount": 9,
+								"type": "aomAztAhuizotl"
+							},
+							{
+								"amount": 9,
+								"type": "aomAztAhuizotl"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomAztAhuizotl",
+								"amount": 3
+							}
+						],
+						"artifacts": [
+							"aomAztSunWater",
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 9000
+						}
+					},
+					{
+						"message": "The water slowly recedes and half of the sunken city comes into view. You take the Water Sun Stone and the city's treasures. Some scattered gold lies in a corner. 4 Ahuizotls are won over by you and will follow you.",
+						"appearChance": {
+							"min": 90,
+							"max": 100
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomAztAhuizotlBoss"
+							},
+							{
+								"amount": 13,
+								"type": "aomAztAhuizotl"
+							},
+							{
+								"amount": 13,
+								"type": "aomAztAhuizotl"
+							},
+							{
+								"amount": 13,
+								"type": "aomAztAhuizotl"
+							},
+							{
+								"amount": 13,
+								"type": "aomAztAhuizotl"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomAztAhuizotl",
+								"amount": 4
+							}
+						],
+						"artifacts": [
+							"aomAztSunWater",
+							{
+								"class": "MINOR"
+							}
+						],
+						"resources": {
+							"gold": 11500
+						}
+					}
+				]
+			},
+			"aomAztFlowerWarBank": {
+				"name": "Flower War Hunting Ground",
+				"aiValue": 10000,
+				"sounds": {
+					"ambient": [
+						"LOOPAREN"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/azt/map/bank/aomAztFlowerWarBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 8000,
+					"zoneLimit": 1,
+					"rarity": 40,
+					"mapLimit": 4
+				},
+				"onGuardedMessage": "A ring of marigolds surrounds a patch of sand, with wooden cages and feathered banners all around. Otomi warriors hold their Flower War here, fighting only to take their foes alive for the sun. Will you enter the field?",
+				"onVisitedMessage": "Someone has already searched this place; only empty ruins remain.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankNarrow",
+				"rewards": [
+					{
+						"message": "The Otomi warriors yield. By the rules of the Flower War, the captives in the cages belong to the victor. (10 captives)",
+						"appearChance": {
+							"min": 0,
+							"max": 30
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomAztOtomiBoss"
+							},
+							{
+								"amount": 3,
+								"type": "aomAztOtomi"
+							},
+							{
+								"amount": 3,
+								"type": "aomAztOtomi"
+							},
+							{
+								"amount": 3,
+								"type": "aomAztOtomi"
+							},
+							{
+								"amount": 3,
+								"type": "aomAztOtomi"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomAztCaptive",
+								"amount": 10
+							}
+						],
+						"resources": {
+							"gold": 1500
+						}
+					},
+					{
+						"message": "The banners fall one after another. You open the cages and take the captives inside. (20 captives)",
+						"appearChance": {
+							"min": 30,
+							"max": 60
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomAztOtomiBoss"
+							},
+							{
+								"amount": 8,
+								"type": "aomAztOtomi"
+							},
+							{
+								"amount": 8,
+								"type": "aomAztOtomi"
+							},
+							{
+								"amount": 8,
+								"type": "aomAztOtomi"
+							},
+							{
+								"amount": 8,
+								"type": "aomAztOtomi"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomAztCaptive",
+								"amount": 20
+							}
+						],
+						"resources": {
+							"gold": 4000
+						}
+					},
+					{
+						"message": "The Otomi Warlord lays down his shield. Besides the captives, he hands you an artifact. (30 captives)",
+						"appearChance": {
+							"min": 60,
+							"max": 90
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomAztOtomiBoss"
+							},
+							{
+								"amount": 12,
+								"type": "aomAztOtomi"
+							},
+							{
+								"amount": 12,
+								"type": "aomAztOtomi"
+							},
+							{
+								"amount": 12,
+								"type": "aomAztOtomi"
+							},
+							{
+								"amount": 12,
+								"type": "aomAztOtomi"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomAztCaptive",
+								"amount": 30
+							}
+						],
+						"artifacts": [
+							{
+								"class": "TREASURE"
+							}
+						],
+						"resources": {
+							"gold": 3000
+						}
+					},
+					{
+						"message": "Every warrior on the hunting ground bows to you. You take full cages of captives, their gold and the warlord's artifact. (40 captives)",
+						"appearChance": {
+							"min": 90,
+							"max": 100
+						},
+						"guards": [
+							{
+								"amount": 1,
+								"type": "aomAztOtomiBoss"
+							},
+							{
+								"amount": 17,
+								"type": "aomAztOtomi"
+							},
+							{
+								"amount": 17,
+								"type": "aomAztOtomi"
+							},
+							{
+								"amount": 17,
+								"type": "aomAztOtomi"
+							},
+							{
+								"amount": 17,
+								"type": "aomAztOtomi"
+							}
+						],
+						"creatures": [
+							{
+								"type": "aomAztCaptive",
+								"amount": 40
+							}
+						],
+						"artifacts": [
+							{
+								"class": "MINOR"
+							}
+						],
+						"resources": {
+							"gold": 2500
+						}
+					}
+				]
+			}
+		}
+	}
+}

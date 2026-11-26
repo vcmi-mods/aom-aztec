@@ -1,0 +1,539 @@
+{
+	"aomAztExtra": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztExtra",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"school": {
+					"type": "string"
+				},
+				"marked": {
+					"type": "string"
+				},
+				"once": {
+					"type": "boolean"
+				},
+				"log": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Extra Damage}\nAfter attacking, deals\n${val}% of that damage again"
+	},
+	"aomAztLeap": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztLeap",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Pounce}\nAfter moving: ${val}% damage\nto enemies around the target"
+	},
+	"aomAztIdol": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztIdol",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Living Idol}\nShot damage +${val}% if it\ndid not move last round"
+	},
+	"aomAztHex": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztHex",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"effect": {
+					"type": "string"
+				},
+				"turns": {
+					"type": "number"
+				},
+				"area": {
+					"type": "boolean"
+				},
+				"chain": {
+					"type": "boolean"
+				},
+				"souls": {
+					"type": "number"
+				},
+				"animation": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{On-Hit Status}\nAttacks inflict a status on\nthe target"
+	},
+	"aomAztDot": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztDot",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Bleeding}\nTakes ${val} damage at the\nstart of each round"
+	},
+	"aomAztCorrupt": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztCorrupt",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Corruption}\nOn death ${val}% of its HP\nrises as enemy Ash Wraiths"
+	},
+	"aomAztBurst": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztBurst",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"spell": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Death Burst}\nOn death poisons the\nsurrounding enemies"
+	},
+	"aomAztSpikes": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztSpikes",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"turns": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Spiky Departure}\nOn death leaves spike traps"
+	},
+	"aomAztTrail": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztTrail",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Corruption Trail}\nAfter moving: ${val} dmg per\ncreature to adjacent foes"
+	},
+	"aomAztOmen": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztOmen",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"situation": {
+					"type": "string"
+				},
+				"spell": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Omen of Death}\nEach one: ${val}% chance to\nslay one humanoid enemy"
+	},
+	"aomAztRam": {
+		"implements": "spellEffect",
+		"script": "spells/aomAztRam",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"type": {},
+				"canAttackGate": {
+					"type": "boolean"
+				},
+				"canAttackTowers": {
+					"type": "boolean"
+				},
+				"canAttackKeep": {
+					"type": "boolean"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Wall Breaker}\nIn sieges, rams the adjacent\ngate, wall, tower or keep"
+	},
+	"aomAztRamAI": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztRamAI",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Wall Breaker (AI)}\nAI Otomi walk to the wall in\nsieges and ram it"
+	},
+	"aomAztWallGuard": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztWallGuard",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Wall Guard}\nDefending: walls resist\nsiege shots ${val} rounds"
+	},
+	"core:catapult": {
+		"patches": {
+			"append": "spells/aomAztWallGuard"
+		}
+	},
+	"aomAztRevel": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztRevel",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Endless Revelry}\n${val}% of damage dealt\nbecomes new rabbits"
+	},
+	"aomAztDamage": {
+		"implements": "spellEffect",
+		"script": "spells/aomAztDamage",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomAztTimed": {
+		"implements": "spellEffect",
+		"script": "spells/aomAztTimed",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomAztSummon": {
+		"implements": "spellEffect",
+		"script": "spells/aomAztSummon",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomAztDotEffect": {
+		"implements": "spellEffect",
+		"script": "spells/aomAztDot",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomAztSiteEffect": {
+		"implements": "spellEffect",
+		"script": "spells/aomAztSite",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomAztObstacle": {
+		"implements": "spellEffect",
+		"script": "spells/aomAztObstacle",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomAztMirror": {
+		"implements": "spellEffect",
+		"script": "spells/aomAztMirror",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomAztSnakes": {
+		"implements": "spellEffect",
+		"script": "spells/aomAztSnakes",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomAztSite": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztSite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"x": {
+					"type": "number"
+				},
+				"y": {
+					"type": "number"
+				},
+				"radius": {
+					"type": "number"
+				},
+				"animation": {
+					"type": "string"
+				},
+				"left": {
+					"type": "number"
+				},
+				"creature": {
+					"type": "string"
+				},
+				"hits": {
+					"type": "number"
+				},
+				"chance": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Site}\nRound effect of a site\nraised by an Aztec god power"
+	},
+	"aomAztSpellDot": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztSpellDot",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"school": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Lasting Damage}\nTakes ${val} damage at the\nstart of each round."
+	},
+	"aomAztBloodPact": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztBloodPact",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"left": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Blood Pact}\nDamage, health doubled; dies\nwhen the pact ends"
+	},
+	"aomAztSleep": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztSleep",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Asleep}\nCannot act or retaliate; an\nattack or damage spell wakes"
+	},
+	"aomAztSwallow": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztSwallow",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Swallowed}\nCannot act, no damage; spat\nout next round: ${val} dmg"
+	},
+	"aomAztPurge": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztPurge",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Purge}\nHeld aloft, cannot act; next\nround destroys <=${val} HP"
+	},
+	"aomAztMirrorWatch": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztMirrorWatch",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Smoking Mirror}\nRemembers the spells the\nenemy hero casts."
+	},
+	"aomAztSnake": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztSnake",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"left": {
+					"type": "number"
+				},
+				"kind": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Risen Anaconda}\nBurrows when hit; leaves\nafter ${val} rounds"
+	},
+	"aomAztDescent": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztDescent",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"role": {
+					"type": "string"
+				},
+				"left": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Flower War}\nCaptives let a god possess one\nof your stacks as an avatar"
+	},
+	"aomAztPromote": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztPromote",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Battlefield Promotion}\nEnough damage dealt: the\nstack becomes its hero form"
+	},
+	"aomAztArmadillo": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztArmadillo",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Siege Armadillo}\nIn sieges, summons a Siege\nArmadillo at battle start."
+	},
+	"aomAztMictlanGate": {
+		"implements": "spellEffect",
+		"script": "spells/aomAztMictlan",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomAztEscort": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztEscort",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"per": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Escort of Captives}\nDefense +1 per ${per}\ncaptives (at most +${max})"
+	},
+	"aomAztNewFire": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztNewFire",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{New Fire Ceremony}\nFirst stack lost: the others\nheal ${val}% of their health"
+	},
+	"aomAztChomp": {
+		"implements": "combatEvent",
+		"script": "combat/aomAztChomp",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Restorative Chomp}\n${val}% of damage heals the\nmost wounded adjacent ally"
+	}
+}

@@ -1,0 +1,9 @@
+{
+	"basepath": "aom/azt/map/bank/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomAztFlowerWarBank.png"
+		}
+	]
+}

@@ -1,0 +1,21 @@
+{
+	"language": "english",
+	"name": "Aztec Wiki Page",
+	"description": "Adds a page to the glossary of the in-game wiki explaining Aztec captives, Descents, Battlefield Promotion, god powers and their sites, Ages, the sun stones and the Gate of the Dead.",
+	"chinese": {
+		"name": "阿兹特克百科",
+		"description": "在游戏百科的词汇表里加入一页，讲解阿兹特克的取俘、俘虏与神降、战场晋升、神力法术与神迹、时代、太阳石和亡者之门。",
+		"translations": [
+			"config/translations/chinese.json"
+		]
+	},
+	"translations": [
+		"config/translations/english.json"
+	],
+	"author": "yche2990",
+	"version": "1.0.0",
+	"modType": "Other",
+	"compatibility": {
+		"min": "1.8.0"
+	}
+}

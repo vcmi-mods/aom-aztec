@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/azt/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomAztXiuhcoatl_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomAztXiuhcoatl_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomAztXiuhcoatl_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomAztXiuhcoatl_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomAztXiuhcoatl_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomAztXiuhcoatl_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomAztXiuhcoatl_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomAztXiuhcoatl_7.png"
+		}
+	]
+}

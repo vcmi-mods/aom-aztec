@@ -1,0 +1,73 @@
+{
+	"language": "english",
+	"name": "Age of Mythology: Aztec",
+	"description": "The Aztec town of Age of Mythology: Retold: 8 dwellings with 24 unit forms, 3 hero classes and 24 heroes. Aztec troops take captives in the Flower War, and heroes offer captives so that a major god descends on a heroized stack as an avatar; two racial skills (Flowery Glory, Lasting Sites), 12 god powers and Rising Serpents. The town passes through five ages and has the Temple of the Gods, the Flower Altar, the Warrior School, the Tonalli Shrine and the Templo Mayor grail (Gate of the Dead, which also hires Death Owls and Tzitzimime). Also: the commander Warleader Kamina and the axolotl she summons, the combined artifact Treasure of Tenochtitlan, outside units with their dwellings (Warrior Camp, Pulque Cellar), and five creature banks (four sun ruins and the Flower War hunting ground); the sun stones found in the ruins are set into the Calendar Stone for kingdom-wide bonuses. Submod: Aztec Wiki Page (a page explaining the mechanics in the in-game wiki).\n\nCredits: the models, textures and animations of creatures, heroes, buildings and effects, as well as sounds and music, come from Age of Mythology: Retold (© Microsoft / World's Edge) and were rendered for VCMI by the author; the town screen, buildings, portraits and icons were repainted with AI (OpenArt) on top of those renders. This is a non-commercial fan-made mod, not affiliated with or endorsed by Microsoft or World's Edge.",
+	"chinese": {
+		"name": "神话时代：阿兹特克",
+		"description": "《神话时代：重述版》里阿兹特克人的城镇：8座巢穴、24种兵种形态，3个英雄职业、24位英雄。阿兹特克部队在花之战争里取俘，英雄献上俘虏可以神降、召来神使助战；种族技能花战荣光和神迹长存，12个神力法术和群蛇破土。城镇有五个时代、主神神殿、花之祭坛、武士学堂、托纳利聚灵所和圣杯大神庙（密特兰之门，也能招募冥鸮和星魔）。另有指挥官卡米娜和她召来的美西螈、组合宝物特诺奇蒂特兰宝库、城外兵和它们的巢穴（武士营地、龙舌兰酒窖），以及四座太阳纪废墟和花之战争猎场五座宝屋：废墟里的太阳石嵌进历法石，换王国永久加成。子模组：阿兹特克百科（游戏百科里的机制讲解页）。\n\n素材来源：兵种、英雄、建筑和特效的模型、贴图、动作，以及音效和音乐，取自《神话时代：重述版》（Age of Mythology: Retold，© Microsoft / World's Edge），由作者渲染转换到 VCMI；城镇画面、建筑、头像和图标在这些渲染图的基础上用 AI（OpenArt）重绘。本 mod 是非商业的同人作品，与 Microsoft、World's Edge 无关，也未获其认可。",
+		"translations": [
+			"config/translations/chinese.json"
+		]
+	},
+	"version": "0.0.36",
+	"author": "yche2990",
+	"contact": "https://github.com/yche2990/aom-aztec",
+	"modType": "Town",
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"changelog": {
+		"0.0.36": [
+			"First public release"
+		]
+	},
+	"creatures": [
+		"config/creatures.json"
+	],
+	"scripts": [
+		"config/scripts.json"
+	],
+	"bonuses": [
+		"config/bonuses.json"
+	],
+	"spells": [
+		"config/spells.json"
+	],
+	"heroClasses": [
+		"config/heroClasses.json"
+	],
+	"heroes": [
+		"config/heroes.json"
+	],
+	"settings": {
+		"bonuses": {
+			"global": {
+				"aomAztMirrorWatch": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztMirrorWatch",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		}
+	},
+	"skills": [
+		"config/skills.json"
+	],
+	"factions": [
+		"config/faction.json"
+	],
+	"objects": [
+		"config/boats.json",
+		"config/dwellings.json",
+		"config/banks.json"
+	],
+	"artifacts": [
+		"config/artifacts.json"
+	],
+	"rumors": [
+		"config/rumors/aomAztecRumors.json",
+		"config/rumors.json"
+	]
+}

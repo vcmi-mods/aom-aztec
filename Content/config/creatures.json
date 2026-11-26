@@ -1,0 +1,9346 @@
+{
+	"aomAztArcher": {
+		"name": {
+			"singular": "Veteran Archer",
+			"plural": "Veteran Archers"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 1,
+		"cost": {
+			"gold": 75
+		},
+		"speed": 4,
+		"hitPoints": 8,
+		"attack": 5,
+		"defense": 3,
+		"damage": {
+			"min": 3,
+			"max": 4
+		},
+		"doubleWide": false,
+		"growth": 12,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztArcher/battle.json",
+			"map": "aom/azt/aomAztArcher/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztArcher/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztArcher/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztArcher/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztArcher/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 4,
+				"projectile": "aom/azt/missile/azarrowF.json",
+				"offset": {
+					"upperX": 10,
+					"upperY": -82,
+					"middleX": 26,
+					"middleY": -72,
+					"lowerX": -1,
+					"lowerY": -65
+				}
+			}
+		},
+		"shots": 12,
+		"aiValue": 146,
+		"fightValue": 146,
+		"upgrades": [
+			"aomAztArcherFire",
+			"aomAztArcherBlow"
+		],
+		"sound": {
+			"attack": "aom/azt/aomAztArcher_attack.wav",
+			"shoot": "aom/azt/aomAztArcher_shoot.wav",
+			"defend": "aom/azt/aomAztArcher_defend.wav",
+			"wince": "aom/azt/aomAztArcher_wince.wav",
+			"killed": "aom/azt/aomAztArcher_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "aomAztArcherExpMagicResistance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		],
+		"horde": 6
+	},
+	"aomAztArcherFire": {
+		"name": {
+			"singular": "Firefeather Archer",
+			"plural": "Firefeather Archers"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 1,
+		"cost": {
+			"gold": 110
+		},
+		"speed": 5,
+		"hitPoints": 10,
+		"attack": 7,
+		"defense": 3,
+		"damage": {
+			"min": 3,
+			"max": 5
+		},
+		"doubleWide": false,
+		"growth": 12,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztExtra",
+				"val": 20,
+				"description": "{Fire Feather}\nShots add fire damage equal\nto 20% of the damage dealt",
+				"icon": "aom/azt/abicons/fireFeather.png",
+				"addInfo": {
+					"school": "fire",
+					"log": 1
+				}
+			},
+			"promote": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztPromote",
+				"val": 150,
+				"icon": "aom/azt/abicons/promote.png",
+				"description": "{Battlefield Promotion}\nAt damage of 150% of its HP\nbecomes Eagle Warriors"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztArcherFire/battle.json",
+			"map": "aom/azt/aomAztArcherFire/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztArcherFire/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztArcherFire/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztArcherFire/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztArcherFire/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 4,
+				"projectile": "aom/azt/missile/azarrowF.json",
+				"offset": {
+					"upperX": 10,
+					"upperY": -82,
+					"middleX": 26,
+					"middleY": -72,
+					"lowerX": -1,
+					"lowerY": -65
+				}
+			}
+		},
+		"shots": 12,
+		"aiValue": 414,
+		"fightValue": 414,
+		"sound": {
+			"attack": "aom/azt/aomAztArcherFire_attack.wav",
+			"shoot": "aom/azt/aomAztArcherFire_shoot.wav",
+			"defend": "aom/azt/aomAztArcherFire_defend.wav",
+			"wince": "aom/azt/aomAztArcherFire_wince.wav",
+			"killed": "aom/azt/aomAztArcherFire_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "aomAztArcherFireExpMagicResistance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		],
+		"upgrades": [
+			"aomAztArcherBlow"
+		],
+		"horde": 6
+	},
+	"aomAztArcherBlow": {
+		"name": {
+			"singular": "Blowgunner",
+			"plural": "Blowgunners"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 1,
+		"cost": {
+			"gold": 110
+		},
+		"speed": 6,
+		"hitPoints": 10,
+		"attack": 6,
+		"defense": 4,
+		"damage": {
+			"min": 3,
+			"max": 5
+		},
+		"doubleWide": false,
+		"growth": 12,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_spell_after_attack": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "poison",
+				"val": 20,
+				"addInfo": [
+					0
+				],
+				"description": "{Poison Dart}\n20% chance on attack to\npoison the target",
+				"icon": "aom/azt/abicons/poisonDart.png"
+			},
+			"b1_no_distance_penalty": {
+				"type": "NO_DISTANCE_PENALTY",
+				"val": 0,
+				"description": "{Far Sight}\nNo penalty for shooting at\ndistant targets",
+				"icon": "aom/azt/abicons/farSight.png"
+			},
+			"promote": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztPromote",
+				"val": 150,
+				"icon": "aom/azt/abicons/promote.png",
+				"description": "{Battlefield Promotion}\nAt damage of 150% of its HP\nbecomes Cihuacoatl"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztArcherBlow/battle.json",
+			"map": "aom/azt/aomAztArcherBlow/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztArcherBlow/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztArcherBlow/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztArcherBlow/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztArcherBlow/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 7,
+				"projectile": "aom/azt/missile/bdart2.json",
+				"offset": {
+					"upperX": 13,
+					"upperY": -84,
+					"middleX": 81,
+					"middleY": -57,
+					"lowerX": 15,
+					"lowerY": -29
+				}
+			}
+		},
+		"shots": 16,
+		"aiValue": 414,
+		"fightValue": 414,
+		"sound": {
+			"attack": "aom/azt/aomAztArcherBlow_attack.wav",
+			"shoot": "aom/azt/aomAztArcherBlow_shoot.wav",
+			"defend": "aom/azt/aomAztArcherBlow_defend.wav",
+			"wince": "aom/azt/aomAztArcherBlow_wince.wav",
+			"killed": "aom/azt/aomAztArcherBlow_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "aomAztArcherBlowExpMagicResistance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		],
+		"upgrades": [
+			"aomAztArcherFire"
+		],
+		"horde": 6
+	},
+	"aomAztJaguar": {
+		"name": {
+			"singular": "Jaguar Rider",
+			"plural": "Jaguar Riders"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 2,
+		"cost": {
+			"gold": 150
+		},
+		"speed": 8,
+		"hitPoints": 17,
+		"attack": 7,
+		"defense": 5,
+		"damage": {
+			"min": 3,
+			"max": 6
+		},
+		"doubleWide": true,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "blackKnight",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztJaguar/battle.json",
+			"map": "aom/azt/aomAztJaguar/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztJaguar/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztJaguar/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztJaguar/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztJaguar/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 240,
+		"fightValue": 219,
+		"upgrades": [
+			"aomAztJaguarHeavy",
+			"aomAztJaguarPounce"
+		],
+		"sound": {
+			"attack": "aom/azt/aomAztJaguar_attack.wav",
+			"defend": "aom/azt/aomAztJaguar_defend.wav",
+			"wince": "aom/azt/aomAztJaguar_wince.wav",
+			"killed": "aom/azt/aomAztJaguar_killed.wav",
+			"move": "aom/azt/aomAztJaguar_move.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztJaguarExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		]
+	},
+	"aomAztJaguarHeavy": {
+		"name": {
+			"singular": "Heavy Jaguar Rider",
+			"plural": "Heavy Jaguar Riders"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 2,
+		"cost": {
+			"gold": 220
+		},
+		"speed": 7,
+		"hitPoints": 20,
+		"attack": 8,
+		"defense": 9,
+		"damage": {
+			"min": 4,
+			"max": 6
+		},
+		"doubleWide": true,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_general_damage_reduction": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"subtype": "damageTypeRanged",
+				"val": 30,
+				"description": "{Quilted Armor}\nRanged damage taken -30%",
+				"icon": "aom/azt/abicons/quilted.png",
+				"stacking": "aomAztJaguarHeavyExpGeneralDamageReduction"
+			},
+			"promote": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztPromote",
+				"val": 150,
+				"icon": "aom/azt/abicons/promote.png",
+				"description": "{Battlefield Promotion}\nAt damage of 150% of its HP\nbecomes Iztaccihuatl"
+			},
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "blackKnight",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztJaguarHeavy/battle.json",
+			"map": "aom/azt/aomAztJaguarHeavy/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztJaguarHeavy/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztJaguarHeavy/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztJaguarHeavy/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztJaguarHeavy/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 295,
+		"fightValue": 269,
+		"sound": {
+			"attack": "aom/azt/aomAztJaguarHeavy_attack.wav",
+			"defend": "aom/azt/aomAztJaguarHeavy_defend.wav",
+			"wince": "aom/azt/aomAztJaguarHeavy_wince.wav",
+			"killed": "aom/azt/aomAztJaguarHeavy_killed.wav",
+			"move": "aom/azt/aomAztJaguarHeavy_move.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "GENERAL_DAMAGE_REDUCTION",
+					"subtype": "damageTypeRanged",
+					"stacking": "aomAztJaguarHeavyExpGeneralDamageReduction"
+				},
+				"values": [
+					32,
+					34,
+					36,
+					38,
+					40,
+					42,
+					44,
+					46,
+					48,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztJaguarHeavyExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		],
+		"upgrades": [
+			"aomAztJaguarPounce"
+		]
+	},
+	"aomAztJaguarPounce": {
+		"name": {
+			"singular": "Jaguar Pouncer",
+			"plural": "Jaguar Pouncers"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 2,
+		"cost": {
+			"gold": 220
+		},
+		"speed": 9,
+		"hitPoints": 17,
+		"attack": 9,
+		"defense": 5,
+		"damage": {
+			"min": 3,
+			"max": 6
+		},
+		"doubleWide": true,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_jousting": {
+				"type": "JOUSTING",
+				"val": 5
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztLeap",
+				"val": 50,
+				"description": "{Pounce}\nAfter moving, enemies around\nthe target take 50% damage",
+				"icon": "aom/azt/abicons/leap.png"
+			},
+			"promote": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztPromote",
+				"val": 150,
+				"icon": "aom/azt/abicons/promote.png",
+				"description": "{Battlefield Promotion}\nAt damage of 150% of its HP\nbecomes Popocatepetl"
+			},
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "blackKnight",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztJaguarPounce/battle.json",
+			"map": "aom/azt/aomAztJaguarPounce/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztJaguarPounce/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztJaguarPounce/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztJaguarPounce/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztJaguarPounce/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 309,
+		"fightValue": 281,
+		"sound": {
+			"attack": "aom/azt/aomAztJaguarPounce_attack.wav",
+			"defend": "aom/azt/aomAztJaguarPounce_defend.wav",
+			"wince": "aom/azt/aomAztJaguarPounce_wince.wav",
+			"killed": "aom/azt/aomAztJaguarPounce_killed.wav",
+			"move": "aom/azt/aomAztJaguarPounce_move.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztJaguarPounceExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		],
+		"upgrades": [
+			"aomAztJaguarHeavy"
+		]
+	},
+	"aomAztChaneque": {
+		"name": {
+			"singular": "Chaneque",
+			"plural": "Chaneques"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 3,
+		"cost": {
+			"gold": 250
+		},
+		"speed": 5,
+		"hitPoints": 23,
+		"attack": 8,
+		"defense": 6,
+		"damage": {
+			"min": 5,
+			"max": 7
+		},
+		"doubleWide": false,
+		"growth": 6,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztChaneque/battle.json",
+			"map": "aom/azt/aomAztChaneque/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztChaneque/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztChaneque/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztChaneque/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztChaneque/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 5,
+				"projectile": "aom/azt/missile/azlaser.json",
+				"offset": {
+					"upperX": 0,
+					"upperY": -52,
+					"middleX": 13,
+					"middleY": -48,
+					"lowerX": 4,
+					"lowerY": -44
+				}
+			}
+		},
+		"shots": 10,
+		"aiValue": 357,
+		"fightValue": 296,
+		"upgrades": [
+			"aomAztChanequeIdol",
+			"aomAztChanequeWild"
+		],
+		"sound": {
+			"attack": "aom/azt/aomAztChaneque_attack.wav",
+			"shoot": "aom/azt/aomAztChaneque_shoot.wav",
+			"defend": "aom/azt/aomAztChaneque_defend.wav",
+			"wince": "aom/azt/aomAztChaneque_wince.wav",
+			"killed": "aom/azt/aomAztChaneque_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					3,
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
+				]
+			},
+			{
+				"bonus": {
+					"type": "LUCK",
+					"stacking": "aomAztChanequeExpLuck"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		]
+	},
+	"aomAztChanequeIdol": {
+		"name": {
+			"singular": "Idol Chaneque",
+			"plural": "Idol Chaneques"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 3,
+		"cost": {
+			"gold": 330
+		},
+		"speed": 3,
+		"hitPoints": 23,
+		"attack": 9,
+		"defense": 10,
+		"damage": {
+			"min": 5,
+			"max": 7
+		},
+		"doubleWide": false,
+		"growth": 6,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_no_melee_penalty": {
+				"type": "NO_MELEE_PENALTY",
+				"val": 0
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztIdol",
+				"val": 30,
+				"description": "{Living Idol}\nShot damage +30% if it did\nnot move last round",
+				"icon": "aom/azt/abicons/idol.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztChanequeIdol/battle.json",
+			"map": "aom/azt/aomAztChanequeIdol/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztChanequeIdol/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztChanequeIdol/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztChanequeIdol/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztChanequeIdol/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 5,
+				"projectile": "aom/azt/missile/azlaser.json",
+				"offset": {
+					"upperX": 0,
+					"upperY": -52,
+					"middleX": 13,
+					"middleY": -48,
+					"lowerX": 4,
+					"lowerY": -44
+				}
+			}
+		},
+		"shots": 16,
+		"aiValue": 502,
+		"fightValue": 416,
+		"sound": {
+			"attack": "aom/azt/aomAztChanequeIdol_attack.wav",
+			"shoot": "aom/azt/aomAztChanequeIdol_shoot.wav",
+			"defend": "aom/azt/aomAztChanequeIdol_defend.wav",
+			"wince": "aom/azt/aomAztChanequeIdol_wince.wav",
+			"killed": "aom/azt/aomAztChanequeIdol_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					3,
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
+				]
+			},
+			{
+				"bonus": {
+					"type": "LUCK",
+					"stacking": "aomAztChanequeIdolExpLuck"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		],
+		"upgrades": [
+			"aomAztChanequeWild"
+		]
+	},
+	"aomAztChanequeWild": {
+		"name": {
+			"singular": "Wild Chaneque",
+			"plural": "Wild Chaneques"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 3,
+		"cost": {
+			"gold": 330
+		},
+		"speed": 8,
+		"hitPoints": 24,
+		"attack": 10,
+		"defense": 6,
+		"damage": {
+			"min": 5,
+			"max": 8
+		},
+		"doubleWide": false,
+		"growth": 6,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztSpikes",
+				"val": 100,
+				"description": "{Spiky Departure}\nOn death leaves spike traps\nthe enemy cannot see",
+				"icon": "aom/azt/abicons/spikes.png",
+				"addInfo": {
+					"turns": -1
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztChanequeWild/battle.json",
+			"map": "aom/azt/aomAztChanequeWild/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztChanequeWild/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztChanequeWild/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztChanequeWild/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztChanequeWild/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 5,
+				"projectile": "aom/azt/missile/azlaser.json",
+				"offset": {
+					"upperX": 0,
+					"upperY": -52,
+					"middleX": 13,
+					"middleY": -48,
+					"lowerX": 4,
+					"lowerY": -44
+				}
+			}
+		},
+		"shots": 12,
+		"aiValue": 471,
+		"fightValue": 391,
+		"sound": {
+			"attack": "aom/azt/aomAztChanequeWild_attack.wav",
+			"shoot": "aom/azt/aomAztChanequeWild_shoot.wav",
+			"defend": "aom/azt/aomAztChanequeWild_defend.wav",
+			"wince": "aom/azt/aomAztChanequeWild_wince.wav",
+			"killed": "aom/azt/aomAztChanequeWild_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "aomAztChanequeWildExpMagicResistance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		],
+		"upgrades": [
+			"aomAztChanequeIdol"
+		]
+	},
+	"aomAztMaquiz": {
+		"name": {
+			"singular": "Maquizcoatl",
+			"plural": "Maquizcoatls"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 4,
+		"cost": {
+			"gold": 340
+		},
+		"speed": 6,
+		"hitPoints": 30,
+		"attack": 10,
+		"defense": 7,
+		"damage": {
+			"min": 6,
+			"max": 9
+		},
+		"doubleWide": true,
+		"growth": 5,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_two_hex_attack_breath": {
+				"type": "TWO_HEX_ATTACK_BREATH",
+				"val": 0
+			},
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "boneDragon",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztMaquiz/battle.json",
+			"map": "aom/azt/aomAztMaquiz/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztMaquiz/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztMaquiz/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztMaquiz/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztMaquiz/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 457,
+		"fightValue": 381,
+		"upgrades": [
+			"aomAztMaquizSun",
+			"aomAztMaquizSmoke"
+		],
+		"sound": {
+			"attack": "aom/azt/aomAztMaquiz_attack.wav",
+			"defend": "aom/azt/aomAztMaquiz_defend.wav",
+			"wince": "aom/azt/aomAztMaquiz_wince.wav",
+			"killed": "aom/azt/aomAztMaquiz_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "SPELL_DAMAGE_REDUCTION",
+					"subtype": "any"
+				},
+				"values": [
+					4,
+					8,
+					12,
+					16,
+					20,
+					24,
+					28,
+					32,
+					36,
+					40
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztMaquizExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		]
+	},
+	"aomAztMaquizSun": {
+		"name": {
+			"singular": "Gold Maquizcoatl",
+			"plural": "Gold Maquizcoatls"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 4,
+		"cost": {
+			"gold": 430
+		},
+		"speed": 7,
+		"hitPoints": 30,
+		"attack": 12,
+		"defense": 8,
+		"damage": {
+			"min": 6,
+			"max": 9
+		},
+		"doubleWide": true,
+		"growth": 5,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_two_hex_attack_breath": {
+				"type": "TWO_HEX_ATTACK_BREATH",
+				"val": 0
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztHex",
+				"val": 3,
+				"description": "{Scorching Breath}\nTarget defense -3 for 3\nrounds",
+				"icon": "aom/azt/abicons/melt.png",
+				"addInfo": {
+					"effect": "melt",
+					"turns": 3
+				}
+			},
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "boneDragon",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztMaquizSun/battle.json",
+			"map": "aom/azt/aomAztMaquizSun/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztMaquizSun/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztMaquizSun/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztMaquizSun/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztMaquizSun/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 504,
+		"fightValue": 420,
+		"sound": {
+			"attack": "aom/azt/aomAztMaquizSun_attack.wav",
+			"defend": "aom/azt/aomAztMaquizSun_defend.wav",
+			"wince": "aom/azt/aomAztMaquizSun_wince.wav",
+			"killed": "aom/azt/aomAztMaquizSun_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "SPELL_DAMAGE_REDUCTION",
+					"subtype": "any"
+				},
+				"values": [
+					4,
+					8,
+					12,
+					16,
+					20,
+					24,
+					28,
+					32,
+					36,
+					40
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztMaquizSunExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		],
+		"upgrades": [
+			"aomAztMaquizSmoke"
+		]
+	},
+	"aomAztMaquizSmoke": {
+		"name": {
+			"singular": "Smoke Maquizcoatl",
+			"plural": "Smoke Maquizcoatls"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 4,
+		"cost": {
+			"gold": 430
+		},
+		"speed": 7,
+		"hitPoints": 30,
+		"attack": 11,
+		"defense": 9,
+		"damage": {
+			"min": 6,
+			"max": 9
+		},
+		"doubleWide": true,
+		"growth": 5,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_two_hex_attack_breath": {
+				"type": "TWO_HEX_ATTACK_BREATH",
+				"val": 0
+			},
+			"b1_spell_after_attack": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "poison",
+				"val": 25,
+				"addInfo": [
+					0
+				],
+				"description": "{Poison Breath}\n25% chance on attack to\npoison the target",
+				"icon": "aom/azt/abicons/poisonBreath.png"
+			},
+			"b2_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztBurst",
+				"val": 0,
+				"description": "{Death Burst}\nOn death poisons the\nsurrounding enemies",
+				"icon": "aom/azt/abicons/burst.png"
+			},
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "boneDragon",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztMaquizSmoke/battle.json",
+			"map": "aom/azt/aomAztMaquizSmoke/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztMaquizSmoke/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztMaquizSmoke/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztMaquizSmoke/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztMaquizSmoke/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 498,
+		"fightValue": 415,
+		"sound": {
+			"attack": "aom/azt/aomAztMaquizSmoke_attack.wav",
+			"defend": "aom/azt/aomAztMaquizSmoke_defend.wav",
+			"wince": "aom/azt/aomAztMaquizSmoke_wince.wav",
+			"killed": "aom/azt/aomAztMaquizSmoke_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "SPELL_DAMAGE_REDUCTION",
+					"subtype": "any"
+				},
+				"values": [
+					4,
+					8,
+					12,
+					16,
+					20,
+					24,
+					28,
+					32,
+					36,
+					40
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztMaquizSmokeExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		],
+		"upgrades": [
+			"aomAztMaquizSun"
+		]
+	},
+	"aomAztAhuizotl": {
+		"name": {
+			"singular": "Ahuizotl",
+			"plural": "Ahuizotls"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 5,
+		"cost": {
+			"gold": 580
+		},
+		"speed": 8,
+		"hitPoints": 52,
+		"attack": 13,
+		"defense": 11,
+		"damage": {
+			"min": 11,
+			"max": 15
+		},
+		"doubleWide": true,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {},
+		"graphics": {
+			"animation": "aom/azt/aomAztAhuizotl/battle.json",
+			"map": "aom/azt/aomAztAhuizotl/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztAhuizotl/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztAhuizotl/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztAhuizotl/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztAhuizotl/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 882,
+		"fightValue": 861,
+		"upgrades": [
+			"aomAztAhuizDeep",
+			"aomAztAhuizThorn"
+		],
+		"sound": {
+			"attack": "aom/azt/aomAztAhuizotl_attack.wav",
+			"defend": "aom/azt/aomAztAhuizotl_defend.wav",
+			"wince": "aom/azt/aomAztAhuizotl_wince.wav",
+			"killed": "aom/azt/aomAztAhuizotl_killed.wav",
+			"move": "aom/azt/aomAztAhuizotl_move.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztAhuizotlExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE",
+					"stacking": "aomAztAhuizotlExpDoubleDamageChance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomAztAhuizDeep": {
+		"name": {
+			"singular": "Deep Ahuizotl",
+			"plural": "Deep Ahuizotls"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 5,
+		"cost": {
+			"gold": 740
+		},
+		"speed": 8,
+		"hitPoints": 68,
+		"attack": 15,
+		"defense": 14,
+		"damage": {
+			"min": 14,
+			"max": 19
+		},
+		"doubleWide": true,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_spell_after_attack": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "bind",
+				"val": 20,
+				"addInfo": [
+					1
+				],
+				"description": "{Tail Whip}\n20% chance on attack to bind\nthe target with its tail",
+				"icon": "aom/azt/abicons/tailWhip.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztAhuizDeep/battle.json",
+			"map": "aom/azt/aomAztAhuizDeep/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztAhuizDeep/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztAhuizDeep/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztAhuizDeep/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztAhuizDeep/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 1431,
+		"fightValue": 1397,
+		"sound": {
+			"attack": "aom/azt/aomAztAhuizDeep_attack.wav",
+			"defend": "aom/azt/aomAztAhuizDeep_defend.wav",
+			"wince": "aom/azt/aomAztAhuizDeep_wince.wav",
+			"killed": "aom/azt/aomAztAhuizDeep_killed.wav",
+			"move": "aom/azt/aomAztAhuizDeep_move.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztAhuizDeepExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE",
+					"stacking": "aomAztAhuizDeepExpDoubleDamageChance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		],
+		"upgrades": [
+			"aomAztAhuizThorn"
+		]
+	},
+	"aomAztAhuizThorn": {
+		"name": {
+			"singular": "Thorntail Ahuizotl",
+			"plural": "Thorntail Ahuizotls"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 5,
+		"cost": {
+			"gold": 740
+		},
+		"speed": 9,
+		"hitPoints": 52,
+		"attack": 14,
+		"defense": 11,
+		"damage": {
+			"min": 11,
+			"max": 15
+		},
+		"doubleWide": true,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_blocks_retaliation": {
+				"type": "BLOCKS_RETALIATION",
+				"val": 0,
+				"description": "{Ambush Attack}\nStrikes from underwater; the\ntarget cannot retaliate",
+				"icon": "aom/azt/abicons/ambushWater.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztAhuizThorn/battle.json",
+			"map": "aom/azt/aomAztAhuizThorn/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztAhuizThorn/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztAhuizThorn/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztAhuizThorn/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztAhuizThorn/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 1548,
+		"fightValue": 1511,
+		"sound": {
+			"attack": "aom/azt/aomAztAhuizThorn_attack.wav",
+			"defend": "aom/azt/aomAztAhuizThorn_defend.wav",
+			"wince": "aom/azt/aomAztAhuizThorn_wince.wav",
+			"killed": "aom/azt/aomAztAhuizThorn_killed.wav",
+			"move": "aom/azt/aomAztAhuizThorn_move.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztAhuizThornExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "aomAztAhuizThornExpMagicResistance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		],
+		"upgrades": [
+			"aomAztAhuizDeep"
+		]
+	},
+	"aomAztButterfly": {
+		"name": {
+			"singular": "Black Butterfly",
+			"plural": "Black Butterflies"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 5,
+		"cost": {
+			"gold": 600
+		},
+		"speed": 10,
+		"hitPoints": 64,
+		"attack": 13,
+		"defense": 10,
+		"damage": {
+			"min": 14,
+			"max": 19
+		},
+		"doubleWide": true,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztButterfly/battle.json",
+			"map": "aom/azt/aomAztButterfly/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztButterfly/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztButterfly/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztButterfly/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztButterfly/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 1229,
+		"fightValue": 1200,
+		"upgrades": [
+			"aomAztButterflyBlade",
+			"aomAztButterflyStar"
+		],
+		"sound": {
+			"attack": "aom/azt/aomAztButterfly_attack.wav",
+			"defend": "aom/azt/aomAztButterfly_defend.wav",
+			"wince": "aom/azt/aomAztButterfly_wince.wav",
+			"killed": "aom/azt/aomAztButterfly_killed.wav",
+			"move": "aom/azt/aomAztButterfly_move.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztButterflyExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "aomAztButterflyExpMagicResistance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomAztButterflyBlade": {
+		"name": {
+			"singular": "Blade Butterfly",
+			"plural": "Blade Butterflies"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 5,
+		"cost": {
+			"gold": 760
+		},
+		"speed": 11,
+		"hitPoints": 67,
+		"attack": 15,
+		"defense": 11,
+		"damage": {
+			"min": 14,
+			"max": 20
+		},
+		"doubleWide": true,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"b0_attacks_all_adjacent": {
+				"type": "ATTACKS_ALL_ADJACENT",
+				"val": 0,
+				"description": "{Blade Whirl}\nAttacks all adjacent enemies",
+				"icon": "aom/azt/abicons/bladeWhirl.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztButterflyBlade/battle.json",
+			"map": "aom/azt/aomAztButterflyBlade/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztButterflyBlade/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztButterflyBlade/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztButterflyBlade/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztButterflyBlade/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 1326,
+		"fightValue": 1295,
+		"sound": {
+			"attack": "aom/azt/aomAztButterflyBlade_attack.wav",
+			"defend": "aom/azt/aomAztButterflyBlade_defend.wav",
+			"wince": "aom/azt/aomAztButterflyBlade_wince.wav",
+			"killed": "aom/azt/aomAztButterflyBlade_killed.wav",
+			"move": "aom/azt/aomAztButterflyBlade_move.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztButterflyBladeExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "aomAztButterflyBladeExpMagicResistance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		],
+		"upgrades": [
+			"aomAztButterflyStar"
+		]
+	},
+	"aomAztButterflyStar": {
+		"name": {
+			"singular": "Star Butterfly",
+			"plural": "Star Butterflies"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 5,
+		"cost": {
+			"gold": 760
+		},
+		"speed": 12,
+		"hitPoints": 64,
+		"attack": 16,
+		"defense": 13,
+		"damage": {
+			"min": 14,
+			"max": 19
+		},
+		"doubleWide": true,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"b0_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztHex",
+				"val": 15,
+				"description": "{Star Blade}\nTarget bleeds 15% of the\ndamage per round, 2 rounds",
+				"icon": "aom/azt/abicons/starBlade.png",
+				"addInfo": {
+					"effect": "bleed",
+					"turns": 2
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztButterflyStar/battle.json",
+			"map": "aom/azt/aomAztButterflyStar/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztButterflyStar/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztButterflyStar/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztButterflyStar/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztButterflyStar/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 1368,
+		"fightValue": 1335,
+		"sound": {
+			"attack": "aom/azt/aomAztButterflyStar_attack.wav",
+			"defend": "aom/azt/aomAztButterflyStar_defend.wav",
+			"wince": "aom/azt/aomAztButterflyStar_wince.wav",
+			"killed": "aom/azt/aomAztButterflyStar_killed.wav",
+			"move": "aom/azt/aomAztButterflyStar_move.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztButterflyStarExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE",
+					"stacking": "aomAztButterflyStarExpDoubleDamageChance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		],
+		"upgrades": [
+			"aomAztButterflyBlade"
+		]
+	},
+	"aomAztSoulGuide": {
+		"name": {
+			"singular": "Soul Guide",
+			"plural": "Soul Guides"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 6,
+		"cost": {
+			"gold": 1100
+		},
+		"speed": 6,
+		"hitPoints": 155,
+		"attack": 16,
+		"defense": 16,
+		"damage": {
+			"min": 19,
+			"max": 27
+		},
+		"doubleWide": false,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztHex",
+				"val": 30,
+				"description": "{Abyssal Torch}\nCorrupts 2 rounds: 30% HP of\nthe dead rise as wraiths",
+				"icon": "aom/azt/abicons/torch.png",
+				"addInfo": {
+					"effect": "corrupt",
+					"turns": 2,
+					"souls": 30
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztSoulGuide/battle.json",
+			"map": "aom/azt/aomAztSoulGuide/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztSoulGuide/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztSoulGuide/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztSoulGuide/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztSoulGuide/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 2370,
+		"fightValue": 2024,
+		"upgrades": [
+			"aomAztSoulFire",
+			"aomAztSoulChain"
+		],
+		"sound": {
+			"attack": "aom/azt/aomAztSoulGuide_attack.wav",
+			"defend": "aom/azt/aomAztSoulGuide_defend.wav",
+			"wince": "aom/azt/aomAztSoulGuide_wince.wav",
+			"killed": "aom/azt/aomAztSoulGuide_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					3,
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztSoulGuideExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE",
+					"stacking": "aomAztSoulGuideExpDoubleDamageChance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomAztSoulFire": {
+		"name": {
+			"singular": "Netherfire Guide",
+			"plural": "Netherfire Guides"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 6,
+		"cost": {
+			"gold": 1350,
+			"sulfur": 1
+		},
+		"speed": 7,
+		"hitPoints": 157,
+		"attack": 18,
+		"defense": 17,
+		"damage": {
+			"min": 22,
+			"max": 30
+		},
+		"doubleWide": false,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztHex",
+				"val": 30,
+				"description": "{Abyssal Torch}\nCorrupts 2 rounds: 30% HP of\nthe dead rise as wraiths",
+				"icon": "aom/azt/abicons/torch.png",
+				"addInfo": {
+					"effect": "corrupt",
+					"turns": 2,
+					"souls": 30
+				}
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztExtra",
+				"val": 25,
+				"description": "{Netherfire}\n+25% fire damage against\ncorrupted enemies",
+				"icon": "aom/azt/abicons/netherFire.png",
+				"addInfo": {
+					"school": "fire",
+					"marked": "AOM_AZT_CORRUPT",
+					"log": 2
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztSoulFire/battle.json",
+			"map": "aom/azt/aomAztSoulFire/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztSoulFire/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztSoulFire/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztSoulFire/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztSoulFire/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 3294,
+		"fightValue": 2813,
+		"sound": {
+			"attack": "aom/azt/aomAztSoulFire_attack.wav",
+			"defend": "aom/azt/aomAztSoulFire_defend.wav",
+			"wince": "aom/azt/aomAztSoulFire_wince.wav",
+			"killed": "aom/azt/aomAztSoulFire_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					3,
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztSoulFireExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE",
+					"stacking": "aomAztSoulFireExpDoubleDamageChance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		],
+		"upgrades": [
+			"aomAztSoulChain"
+		]
+	},
+	"aomAztSoulChain": {
+		"name": {
+			"singular": "Bone-Chain Guide",
+			"plural": "Bone-Chain Guides"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 6,
+		"cost": {
+			"gold": 1350,
+			"sulfur": 1
+		},
+		"speed": 7,
+		"hitPoints": 173,
+		"attack": 17,
+		"defense": 20,
+		"damage": {
+			"min": 19,
+			"max": 27
+		},
+		"doubleWide": false,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztHex",
+				"val": 30,
+				"description": "{Chain of Corruption}\nCorrupts target + 1 neighbor\n2 rounds; dead feed wraiths",
+				"icon": "aom/azt/abicons/chain.png",
+				"addInfo": {
+					"effect": "corrupt",
+					"turns": 2,
+					"souls": 30,
+					"chain": true
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztSoulChain/battle.json",
+			"map": "aom/azt/aomAztSoulChain/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztSoulChain/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztSoulChain/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztSoulChain/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztSoulChain/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 3456,
+		"fightValue": 2952,
+		"sound": {
+			"attack": "aom/azt/aomAztSoulChain_attack.wav",
+			"defend": "aom/azt/aomAztSoulChain_defend.wav",
+			"wince": "aom/azt/aomAztSoulChain_wince.wav",
+			"killed": "aom/azt/aomAztSoulChain_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					3,
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztSoulChainExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE",
+					"stacking": "aomAztSoulChainExpDoubleDamageChance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		],
+		"upgrades": [
+			"aomAztSoulFire"
+		]
+	},
+	"aomAztTitan": {
+		"name": {
+			"singular": "Primal Cipactli",
+			"plural": "Primal Cipactli"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 7,
+		"cost": {
+			"gold": 3600,
+			"crystal": 1
+		},
+		"speed": 8,
+		"hitPoints": 253,
+		"attack": 26,
+		"defense": 22,
+		"damage": {
+			"min": 42,
+			"max": 57
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_mind_immunity": {
+				"type": "MIND_IMMUNITY",
+				"val": 0
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztTitan/battle.json",
+			"map": "aom/azt/aomAztTitan/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztTitan/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztTitan/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztTitan/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztTitan/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 6641,
+		"fightValue": 4894,
+		"upgrades": [
+			"aomAztTitanEarth",
+			"aomAztTitanSun"
+		],
+		"sound": {
+			"attack": "aom/azt/aomAztTitan_attack.wav",
+			"defend": "aom/azt/aomAztTitan_defend.wav",
+			"wince": "aom/azt/aomAztTitan_wince.wav",
+			"killed": "aom/azt/aomAztTitan_killed.wav",
+			"move": "aom/azt/aomAztTitan_move.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztTitanExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "aomAztTitanExpMagicResistance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION",
+					"stacking": "aomAztTitanExpEnemyDefenceReduction"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomAztTitanEarth": {
+		"name": {
+			"singular": "Earth Cipactli",
+			"plural": "Earth Cipactli"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 7,
+		"cost": {
+			"gold": 5000,
+			"crystal": 3
+		},
+		"speed": 8,
+		"hitPoints": 322,
+		"attack": 28,
+		"defense": 29,
+		"damage": {
+			"min": 42,
+			"max": 57
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_mind_immunity": {
+				"type": "MIND_IMMUNITY",
+				"val": 0
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztHex",
+				"val": 20,
+				"description": "{Earthquake}\n20%: stuns target and nearby\nenemies for 1 round",
+				"icon": "aom/azt/abicons/quake.png",
+				"addInfo": {
+					"effect": "stun",
+					"area": true
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztTitanEarth/battle.json",
+			"map": "aom/azt/aomAztTitanEarth/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztTitanEarth/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztTitanEarth/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztTitanEarth/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztTitanEarth/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 9952,
+		"fightValue": 7335,
+		"sound": {
+			"attack": "aom/azt/aomAztTitanEarth_attack.wav",
+			"defend": "aom/azt/aomAztTitanEarth_defend.wav",
+			"wince": "aom/azt/aomAztTitanEarth_wince.wav",
+			"killed": "aom/azt/aomAztTitanEarth_killed.wav",
+			"move": "aom/azt/aomAztTitanEarth_move.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztTitanEarthExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE",
+					"stacking": "aomAztTitanEarthExpDoubleDamageChance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "aomAztTitanEarthExpMagicResistance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		],
+		"upgrades": [
+			"aomAztTitanSun"
+		]
+	},
+	"aomAztTitanSun": {
+		"name": {
+			"singular": "Sunblaze Cipactli",
+			"plural": "Sunblaze Cipactli"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 7,
+		"cost": {
+			"gold": 5000,
+			"crystal": 3
+		},
+		"speed": 9,
+		"hitPoints": 292,
+		"attack": 31,
+		"defense": 24,
+		"damage": {
+			"min": 48,
+			"max": 60
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_mind_immunity": {
+				"type": "MIND_IMMUNITY",
+				"val": 0
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztExtra",
+				"val": 20,
+				"description": "{Blazing Sun}\nAttacks add 20% fire damage",
+				"icon": "aom/azt/abicons/sun.png",
+				"addInfo": {
+					"school": "fire",
+					"log": 1
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztTitanSun/battle.json",
+			"map": "aom/azt/aomAztTitanSun/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztTitanSun/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztTitanSun/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztTitanSun/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztTitanSun/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 9767,
+		"fightValue": 7199,
+		"sound": {
+			"attack": "aom/azt/aomAztTitanSun_attack.wav",
+			"defend": "aom/azt/aomAztTitanSun_defend.wav",
+			"wince": "aom/azt/aomAztTitanSun_wince.wav",
+			"killed": "aom/azt/aomAztTitanSun_killed.wav",
+			"move": "aom/azt/aomAztTitanSun_move.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "SPELL_DAMAGE_REDUCTION",
+					"subtype": "any"
+				},
+				"values": [
+					4,
+					8,
+					12,
+					16,
+					20,
+					24,
+					28,
+					32,
+					36,
+					40
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztTitanSunExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE",
+					"stacking": "aomAztTitanSunExpDoubleDamageChance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "aomAztTitanSunExpMagicResistance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		],
+		"upgrades": [
+			"aomAztTitanEarth"
+		]
+	},
+	"aomAztSpearman": {
+		"name": {
+			"singular": "Captor Spearman",
+			"plural": "Captor Spearmen"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 1,
+		"cost": {
+			"gold": 65
+		},
+		"speed": 5,
+		"hitPoints": 11,
+		"attack": 4,
+		"defense": 6,
+		"damage": {
+			"min": 2,
+			"max": 4
+		},
+		"doubleWide": false,
+		"growth": 12,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_charge_immunity": {
+				"type": "CHARGE_IMMUNITY",
+				"val": 0
+			},
+			"b1_hates_trait": {
+				"type": "HATES_TRAIT",
+				"subtype": "JOUSTING",
+				"val": 50,
+				"description": "{Spear Wall}\nDamage vs charging cavalry\n+50%",
+				"icon": "aom/azt/abicons/spearWall.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztSpearman/battle.json",
+			"map": "aom/azt/aomAztSpearman/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztSpearman/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztSpearman/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztSpearman/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztSpearman/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 128,
+		"fightValue": 128,
+		"sound": {
+			"attack": "aom/azt/aomAztSpearman_attack.wav",
+			"defend": "aom/azt/aomAztSpearman_defend.wav",
+			"wince": "aom/azt/aomAztSpearman_wince.wav",
+			"killed": "aom/azt/aomAztSpearman_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "GENERAL_DAMAGE_REDUCTION",
+					"subtype": "damageTypeMelee"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztSpearmanExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		]
+	},
+	"aomAztCoyote": {
+		"name": {
+			"singular": "Coyote Warrior",
+			"plural": "Coyote Warriors"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 2,
+		"cost": {
+			"gold": 140
+		},
+		"speed": 8,
+		"hitPoints": 16,
+		"attack": 7,
+		"defense": 4,
+		"damage": {
+			"min": 3,
+			"max": 5
+		},
+		"doubleWide": false,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_hates_trait": {
+				"type": "HATES_TRAIT",
+				"subtype": "SHOOTER",
+				"val": 30,
+				"description": "{Hunter's Shot}\nDamage vs shooters +30%",
+				"icon": "aom/azt/abicons/hunt.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztCoyote/battle.json",
+			"map": "aom/azt/aomAztCoyote/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztCoyote/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztCoyote/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztCoyote/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztCoyote/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 218,
+		"fightValue": 199,
+		"sound": {
+			"attack": "aom/azt/aomAztCoyote_attack.wav",
+			"defend": "aom/azt/aomAztCoyote_defend.wav",
+			"wince": "aom/azt/aomAztCoyote_wince.wav",
+			"killed": "aom/azt/aomAztCoyote_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztCoyoteExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		]
+	},
+	"aomAztRabbits": {
+		"name": {
+			"singular": "Centzon Totochtin",
+			"plural": "Centzon Totochtin"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 2,
+		"cost": {
+			"gold": 120
+		},
+		"speed": 8,
+		"hitPoints": 14,
+		"attack": 5,
+		"defense": 5,
+		"damage": {
+			"min": 2,
+			"max": 4
+		},
+		"doubleWide": true,
+		"growth": 9,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztRevel",
+				"val": 50,
+				"description": "{Endless Revelry}\n50% of damage dealt turns\ninto new rabbits (temporary)",
+				"icon": "aom/azt/abicons/revel.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztRabbits/battle.json",
+			"map": "aom/azt/aomAztRabbits/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztRabbits/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztRabbits/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztRabbits/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztRabbits/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 234,
+		"fightValue": 213,
+		"sound": {
+			"attack": "aom/azt/aomAztRabbits_attack.wav",
+			"defend": "aom/azt/aomAztRabbits_defend.wav",
+			"wince": "aom/azt/aomAztRabbits_wince.wav",
+			"killed": "aom/azt/aomAztRabbits_killed.wav",
+			"move": "aom/azt/aomAztRabbits_move.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztRabbitsExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		]
+	},
+	"aomAztOcelotl": {
+		"name": {
+			"singular": "Ocelot Warrior",
+			"plural": "Ocelot Warriors"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 3,
+		"cost": {
+			"gold": 260
+		},
+		"speed": 6,
+		"hitPoints": 34,
+		"attack": 10,
+		"defense": 7,
+		"damage": {
+			"min": 7,
+			"max": 10
+		},
+		"doubleWide": false,
+		"growth": 6,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_jousting": {
+				"type": "JOUSTING",
+				"val": 5
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztExtra",
+				"val": 50,
+				"description": "{Ambush}\nFirst attack in each battle\ndeals +50% damage",
+				"icon": "aom/azt/abicons/ambush.png",
+				"addInfo": {
+					"once": true,
+					"log": 3
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztOcelotl/battle.json",
+			"map": "aom/azt/aomAztOcelotl/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztOcelotl/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztOcelotl/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztOcelotl/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztOcelotl/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 449,
+		"fightValue": 372,
+		"sound": {
+			"attack": "aom/azt/aomAztOcelotl_attack.wav",
+			"defend": "aom/azt/aomAztOcelotl_defend.wav",
+			"wince": "aom/azt/aomAztOcelotl_wince.wav",
+			"killed": "aom/azt/aomAztOcelotl_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztOcelotlExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		]
+	},
+	"aomAztShorn": {
+		"name": {
+			"singular": "Shorn One",
+			"plural": "Shorn Ones"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 3,
+		"cost": {
+			"gold": 270
+		},
+		"speed": 5,
+		"hitPoints": 35,
+		"attack": 11,
+		"defense": 8,
+		"damage": {
+			"min": 6,
+			"max": 10
+		},
+		"doubleWide": false,
+		"growth": 6,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_morale": {
+				"type": "MORALE",
+				"val": -1,
+				"propagator": "BATTLE_WIDE",
+				"propagationUpdater": "BONUS_OWNER_UPDATER",
+				"limiters": [
+					"OPPOSITE_SIDE"
+				],
+				"stacking": "aomAztShornMorale",
+				"description": "{Fearsome Roar}\nEnemy army morale -1",
+				"icon": "aom/azt/abicons/warcry.png"
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztHex",
+				"val": 25,
+				"description": "{Intimidate}\nTarget deals -25% damage for\n2 rounds",
+				"icon": "aom/azt/abicons/fear.png",
+				"addInfo": {
+					"effect": "fear",
+					"turns": 2
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztShorn/battle.json",
+			"map": "aom/azt/aomAztShorn/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztShorn/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztShorn/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztShorn/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztShorn/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 468,
+		"fightValue": 388,
+		"sound": {
+			"attack": "aom/azt/aomAztShorn_attack.wav",
+			"defend": "aom/azt/aomAztShorn_defend.wav",
+			"wince": "aom/azt/aomAztShorn_wince.wav",
+			"killed": "aom/azt/aomAztShorn_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE",
+					"stacking": "aomAztShornExpDoubleDamageChance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomAztOtomi": {
+		"name": {
+			"singular": "Otomi Warrior",
+			"plural": "Otomi Warriors"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 4,
+		"cost": {
+			"gold": 450
+		},
+		"speed": 4,
+		"hitPoints": 60,
+		"attack": 11,
+		"defense": 13,
+		"damage": {
+			"min": 8,
+			"max": 12
+		},
+		"doubleWide": false,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_enemy_defence_reduction": {
+				"type": "ENEMY_DEFENCE_REDUCTION",
+				"val": 40,
+				"description": "{Armor Breaker}\nIgnores 40% of the target's\ndefense",
+				"icon": "aom/azt/abicons/armorBreak.png",
+				"stacking": "aomAztOtomiExpEnemyDefenceReduction"
+			},
+			"b1_aom_azt_ram": {
+				"type": "AOM_AZT_RAM",
+				"val": 150,
+				"description": "{Wall Breaker}\nIn sieges, rams the gate,\nwalls and towers",
+				"icon": "aom/azt/abicons/ram.png"
+			},
+			"b2_spellcaster": {
+				"type": "SPELLCASTER",
+				"val": 3,
+				"subtype": "aomAztRamStrike",
+				"hidden": true
+			},
+			"b3_casts": {
+				"type": "CASTS",
+				"val": 99,
+				"hidden": true
+			},
+			"b4_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztRamAI",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztOtomi/battle.json",
+			"map": "aom/azt/aomAztOtomi/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztOtomi/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztOtomi/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztOtomi/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztOtomi/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 712,
+		"fightValue": 593,
+		"sound": {
+			"attack": "aom/azt/aomAztOtomi_attack.wav",
+			"defend": "aom/azt/aomAztOtomi_defend.wav",
+			"wince": "aom/azt/aomAztOtomi_wince.wav",
+			"killed": "aom/azt/aomAztOtomi_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION",
+					"stacking": "aomAztOtomiExpEnemyDefenceReduction"
+				},
+				"values": [
+					42,
+					44,
+					46,
+					48,
+					50,
+					52,
+					54,
+					56,
+					58,
+					60
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztOtomiExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		]
+	},
+	"aomAztTzitzimitl": {
+		"name": {
+			"singular": "Tzitzimitl",
+			"plural": "Tzitzimime"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 4,
+		"cost": {
+			"gold": 460
+		},
+		"speed": 8,
+		"hitPoints": 42,
+		"attack": 13,
+		"defense": 8,
+		"damage": {
+			"min": 8,
+			"max": 12
+		},
+		"doubleWide": false,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_life_drain": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "lifeDrain",
+				"val": 20
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztHex",
+				"val": 10,
+				"description": "{Starfall}\n10% chance on attack to stun\nthe target for 1 round",
+				"icon": "aom/azt/abicons/starfall.png",
+				"addInfo": {
+					"effect": "stun"
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztTzitzimitl/battle.json",
+			"map": "aom/azt/aomAztTzitzimitl/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztTzitzimitl/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztTzitzimitl/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztTzitzimitl/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztTzitzimitl/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 838,
+		"fightValue": 698,
+		"sound": {
+			"attack": "aom/azt/aomAztTzitzimitl_attack.wav",
+			"defend": "aom/azt/aomAztTzitzimitl_defend.wav",
+			"wince": "aom/azt/aomAztTzitzimitl_wince.wav",
+			"killed": "aom/azt/aomAztTzitzimitl_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztTzitzimitlExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		]
+	},
+	"aomAztOwl": {
+		"name": {
+			"singular": "Death Owl",
+			"plural": "Death Owls"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 5,
+		"cost": {
+			"gold": 780
+		},
+		"speed": 9,
+		"hitPoints": 75,
+		"attack": 15,
+		"defense": 12,
+		"damage": {
+			"min": 15,
+			"max": 20
+		},
+		"doubleWide": true,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"flying": {
+				"type": "FLYING"
+			},
+			"b0_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztOmen",
+				"val": 10,
+				"description": "{Omen of Death}\nEach owl: 10% chance to slay\none humanoid enemy",
+				"icon": "aom/azt/abicons/omen.png",
+				"addInfo": {
+					"situation": "melee"
+				}
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztOwl/battle.json",
+			"map": "aom/azt/aomAztOwl/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztOwl/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztOwl/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztOwl/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztOwl/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 1429,
+		"fightValue": 1395,
+		"sound": {
+			"attack": "aom/azt/aomAztOwl_attack.wav",
+			"defend": "aom/azt/aomAztOwl_defend.wav",
+			"wince": "aom/azt/aomAztOwl_wince.wav",
+			"killed": "aom/azt/aomAztOwl_killed.wav",
+			"move": "aom/azt/aomAztOwl_move.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					3,
+					6,
+					9,
+					12,
+					15,
+					18,
+					21,
+					24,
+					27,
+					30
+				]
+			},
+			{
+				"bonus": {
+					"type": "MORALE",
+					"stacking": "aomAztOwlExpMorale"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "DOUBLE_DAMAGE_CHANCE",
+					"stacking": "aomAztOwlExpDoubleDamageChance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	},
+	"aomAztGiant": {
+		"name": {
+			"singular": "Ancient Giant",
+			"plural": "Ancient Giants"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 6,
+		"cost": {
+			"gold": 1400
+		},
+		"speed": 5,
+		"hitPoints": 140,
+		"attack": 17,
+		"defense": 15,
+		"damage": {
+			"min": 20,
+			"max": 28
+		},
+		"doubleWide": false,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_catapult": {
+				"type": "CATAPULT",
+				"subtype": "cyclopsShot",
+				"val": 0
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztGiant/battle.json",
+			"map": "aom/azt/aomAztGiant/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztGiant/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztGiant/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztGiant/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztGiant/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 21,
+				"projectile": "aom/azt/missile/boulder2.json",
+				"offset": {
+					"upperX": 26,
+					"upperY": -109,
+					"middleX": 22,
+					"middleY": -94,
+					"lowerX": -20,
+					"lowerY": -93
+				}
+			}
+		},
+		"shots": 8,
+		"aiValue": 2464,
+		"fightValue": 2104,
+		"upgrades": [
+			"aomAztGiantBuilder"
+		],
+		"sound": {
+			"attack": "aom/azt/aomAztGiant_attack.wav",
+			"shoot": "aom/azt/aomAztGiant_shoot.wav",
+			"defend": "aom/azt/aomAztGiant_defend.wav",
+			"wince": "aom/azt/aomAztGiant_wince.wav",
+			"killed": "aom/azt/aomAztGiant_killed.wav",
+			"move": "aom/azt/aomAztGiant_move.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "aomAztGiantExpMagicResistance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "LUCK",
+					"stacking": "aomAztGiantExpLuck"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		]
+	},
+	"aomAztGiantBuilder": {
+		"name": {
+			"singular": "Builder Giant",
+			"plural": "Builder Giants"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 6,
+		"cost": {
+			"gold": 1700
+		},
+		"speed": 5,
+		"hitPoints": 165,
+		"attack": 19,
+		"defense": 16,
+		"damage": {
+			"min": 24,
+			"max": 32
+		},
+		"doubleWide": false,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_no_distance_penalty": {
+				"type": "NO_DISTANCE_PENALTY",
+				"val": 0
+			},
+			"b1_catapult": {
+				"type": "CATAPULT",
+				"subtype": "cyclopsShot",
+				"val": 0
+			},
+			"b2_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztWallGuard",
+				"val": 3,
+				"description": "{Wall Guard}\nDefending, walls resist\nsiege shots for 3 rounds",
+				"icon": "aom/azt/abicons/wallGuard.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztGiantBuilder/battle.json",
+			"map": "aom/azt/aomAztGiantBuilder/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztGiantBuilder/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztGiantBuilder/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztGiantBuilder/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztGiantBuilder/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 21,
+				"projectile": "aom/azt/missile/boulder2.json",
+				"offset": {
+					"upperX": 26,
+					"upperY": -109,
+					"middleX": 22,
+					"middleY": -94,
+					"lowerX": -20,
+					"lowerY": -93
+				}
+			}
+		},
+		"shots": 8,
+		"aiValue": 2545,
+		"fightValue": 2173,
+		"sound": {
+			"attack": "aom/azt/aomAztGiantBuilder_attack.wav",
+			"shoot": "aom/azt/aomAztGiantBuilder_shoot.wav",
+			"defend": "aom/azt/aomAztGiantBuilder_defend.wav",
+			"wince": "aom/azt/aomAztGiantBuilder_wince.wav",
+			"killed": "aom/azt/aomAztGiantBuilder_killed.wav",
+			"move": "aom/azt/aomAztGiantBuilder_move.wav"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ENEMY_DEFENCE_REDUCTION"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "aomAztGiantBuilderExpMagicResistance"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			},
+			{
+				"bonus": {
+					"type": "LUCK",
+					"stacking": "aomAztGiantBuilderExpLuck"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		]
+	},
+	"aomAztEagle": {
+		"name": {
+			"singular": "Eagle Warrior",
+			"plural": "Eagle Warriors"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 1,
+		"cost": {
+			"gold": 150
+		},
+		"speed": 6,
+		"hitPoints": 13,
+		"attack": 9,
+		"defense": 5,
+		"damage": {
+			"min": 4,
+			"max": 6
+		},
+		"doubleWide": false,
+		"growth": 0,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_no_distance_penalty": {
+				"type": "NO_DISTANCE_PENALTY",
+				"val": 0
+			},
+			"armadillo": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztArmadillo",
+				"val": 1,
+				"icon": "aom/azt/abicons/armadillo.png",
+				"description": "{Siege Armadillo}\nIn sieges, summons a Siege\nArmadillo at battle start"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztEagle/battle.json",
+			"map": "aom/azt/aomAztEagle/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztEagle/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztEagle/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztEagle/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztEagle/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 3,
+				"projectile": "aom/azt/missile/azdartF.json",
+				"offset": {
+					"upperX": -2,
+					"upperY": -45,
+					"middleX": -37,
+					"middleY": -55,
+					"lowerX": -16,
+					"lowerY": -69
+				}
+			}
+		},
+		"shots": 16,
+		"aiValue": 512,
+		"fightValue": 512,
+		"special": true,
+		"sound": {
+			"attack": "aom/azt/aomAztEagle_attack.wav",
+			"shoot": "aom/azt/aomAztEagle_shoot.wav",
+			"defend": "aom/azt/aomAztEagle_defend.wav",
+			"wince": "aom/azt/aomAztEagle_wince.wav",
+			"killed": "aom/azt/aomAztEagle_killed.wav",
+			"move": "SWRDMOVE.wav"
+		}
+	},
+	"aomAztTlacaelel": {
+		"name": {
+			"singular": "Cihuacoatl",
+			"plural": "Cihuacoatl"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 1,
+		"cost": {
+			"gold": 150
+		},
+		"speed": 6,
+		"hitPoints": 15,
+		"attack": 9,
+		"defense": 6,
+		"damage": {
+			"min": 4,
+			"max": 6
+		},
+		"doubleWide": false,
+		"growth": 0,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_no_melee_penalty": {
+				"type": "NO_MELEE_PENALTY",
+				"val": 0
+			},
+			"b1_spell_after_attack": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "poison",
+				"val": 20,
+				"addInfo": [
+					0
+				],
+				"description": "{Poison Dart}\n20% chance on attack to\npoison the target",
+				"icon": "aom/azt/abicons/poisonDart.png"
+			},
+			"armadillo": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztArmadillo",
+				"val": 1,
+				"icon": "aom/azt/abicons/armadillo.png",
+				"description": "{Siege Armadillo}\nIn sieges, summons a Siege\nArmadillo at battle start"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztTlacaelel/battle.json",
+			"map": "aom/azt/aomAztTlacaelel/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztTlacaelel/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztTlacaelel/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztTlacaelel/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztTlacaelel/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 9,
+				"projectile": "aom/azt/missile/azfireball.json",
+				"offset": {
+					"upperX": 1,
+					"upperY": -78,
+					"middleX": 6,
+					"middleY": -76,
+					"lowerX": 1,
+					"lowerY": -74
+				}
+			}
+		},
+		"shots": 16,
+		"aiValue": 391,
+		"fightValue": 391,
+		"special": true,
+		"sound": {
+			"attack": "aom/azt/aomAztTlacaelel_attack.wav",
+			"shoot": "aom/azt/aomAztTlacaelel_shoot.wav",
+			"defend": "aom/azt/aomAztTlacaelel_defend.wav",
+			"wince": "aom/azt/aomAztTlacaelel_wince.wav",
+			"killed": "aom/azt/aomAztTlacaelel_killed.wav",
+			"move": "SWRDMOVE.wav"
+		}
+	},
+	"aomAztIzta": {
+		"name": {
+			"singular": "Iztaccihuatl",
+			"plural": "Iztaccihuatl"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 2,
+		"cost": {
+			"gold": 290
+		},
+		"speed": 8,
+		"hitPoints": 24,
+		"attack": 8,
+		"defense": 9,
+		"damage": {
+			"min": 5,
+			"max": 7
+		},
+		"doubleWide": true,
+		"growth": 0,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_blocks_retaliation": {
+				"type": "BLOCKS_RETALIATION",
+				"val": 0
+			},
+			"armadillo": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztArmadillo",
+				"val": 1,
+				"icon": "aom/azt/abicons/armadillo.png",
+				"description": "{Siege Armadillo}\nIn sieges, summons a Siege\nArmadillo at battle start"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztIzta/battle.json",
+			"map": "aom/azt/aomAztIzta/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztIzta/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztIzta/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztIzta/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztIzta/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 461,
+		"fightValue": 420,
+		"special": true,
+		"sound": {
+			"attack": "aom/azt/aomAztIzta_attack.wav",
+			"defend": "aom/azt/aomAztIzta_defend.wav",
+			"wince": "aom/azt/aomAztIzta_wince.wav",
+			"killed": "aom/azt/aomAztIzta_killed.wav",
+			"move": "aom/azt/aomAztIzta_move.wav"
+		}
+	},
+	"aomAztPopo": {
+		"name": {
+			"singular": "Popocatepetl",
+			"plural": "Popocatepetl"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 2,
+		"cost": {
+			"gold": 290
+		},
+		"speed": 8,
+		"hitPoints": 24,
+		"attack": 12,
+		"defense": 7,
+		"damage": {
+			"min": 6,
+			"max": 9
+		},
+		"doubleWide": false,
+		"growth": 0,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_hates_trait": {
+				"type": "HATES_TRAIT",
+				"val": 50,
+				"subtype": "SHOOTER",
+				"description": "{Hunter's Shot}\nDamage vs shooters +50%",
+				"icon": "aom/azt/abicons/hunt.png"
+			},
+			"b1_jousting": {
+				"type": "JOUSTING",
+				"val": 5
+			},
+			"armadillo": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztArmadillo",
+				"val": 1,
+				"icon": "aom/azt/abicons/armadillo.png",
+				"description": "{Siege Armadillo}\nIn sieges, summons a Siege\nArmadillo at battle start"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztPopo/battle.json",
+			"map": "aom/azt/aomAztPopo/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztPopo/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztPopo/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztPopo/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztPopo/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 418,
+		"fightValue": 381,
+		"special": true,
+		"sound": {
+			"attack": "aom/azt/aomAztPopo_attack.wav",
+			"defend": "aom/azt/aomAztPopo_defend.wav",
+			"wince": "aom/azt/aomAztPopo_wince.wav",
+			"killed": "aom/azt/aomAztPopo_killed.wav",
+			"move": "SWRDMOVE.wav"
+		}
+	},
+	"aomAztAvatarSun": {
+		"name": {
+			"singular": "Sun Avatar",
+			"plural": "Sun Avatars"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 5,
+		"cost": {
+			"gold": 900
+		},
+		"speed": 8,
+		"hitPoints": 85,
+		"attack": 17,
+		"defense": 15,
+		"damage": {
+			"min": 18,
+			"max": 24
+		},
+		"doubleWide": false,
+		"growth": 0,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_enemy_defence_reduction": {
+				"type": "ENEMY_DEFENCE_REDUCTION",
+				"val": 30
+			},
+			"b1_spell_school_immunity": {
+				"type": "SPELL_SCHOOL_IMMUNITY",
+				"val": 0,
+				"subtype": "fire"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztAvatarSun/battle.json",
+			"map": "aom/azt/aomAztAvatarSun/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztAvatarSun/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztAvatarSun/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztAvatarSun/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztAvatarSun/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 2050,
+		"fightValue": 2001,
+		"special": true,
+		"sound": {
+			"attack": "aom/azt/aomAztAvatarSun_attack.wav",
+			"defend": "aom/azt/aomAztAvatarSun_defend.wav",
+			"wince": "aom/azt/aomAztAvatarSun_wince.wav",
+			"killed": "aom/azt/aomAztAvatarSun_killed.wav",
+			"move": "SWRDMOVE.wav"
+		}
+	},
+	"aomAztAvatarNight": {
+		"name": {
+			"singular": "Night Avatar",
+			"plural": "Night Avatars"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 5,
+		"cost": {
+			"gold": 900
+		},
+		"speed": 10,
+		"hitPoints": 68,
+		"attack": 17,
+		"defense": 12,
+		"damage": {
+			"min": 15,
+			"max": 20
+		},
+		"doubleWide": false,
+		"growth": 0,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_blocks_retaliation": {
+				"type": "BLOCKS_RETALIATION",
+				"val": 0
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztAvatarNight/battle.json",
+			"map": "aom/azt/aomAztAvatarNight/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztAvatarNight/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztAvatarNight/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztAvatarNight/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztAvatarNight/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 2194,
+		"fightValue": 2141,
+		"special": true,
+		"sound": {
+			"attack": "aom/azt/aomAztAvatarNight_attack.wav",
+			"defend": "aom/azt/aomAztAvatarNight_defend.wav",
+			"wince": "aom/azt/aomAztAvatarNight_wince.wav",
+			"killed": "aom/azt/aomAztAvatarNight_killed.wav",
+			"move": "SWRDMOVE.wav"
+		}
+	},
+	"aomAztAvatarWind": {
+		"name": {
+			"singular": "Wind Avatar",
+			"plural": "Wind Avatars"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 5,
+		"cost": {
+			"gold": 900
+		},
+		"speed": 7,
+		"hitPoints": 70,
+		"attack": 15,
+		"defense": 12,
+		"damage": {
+			"min": 14,
+			"max": 20
+		},
+		"doubleWide": false,
+		"growth": 0,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_no_distance_penalty": {
+				"type": "NO_DISTANCE_PENALTY",
+				"val": 0
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztAvatarWind/battle.json",
+			"map": "aom/azt/aomAztAvatarWind/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztAvatarWind/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztAvatarWind/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztAvatarWind/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztAvatarWind/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 14,
+				"projectile": "aom/azt/missile/azchain.json",
+				"offset": {
+					"upperX": 7,
+					"upperY": -79,
+					"middleX": 53,
+					"middleY": -62,
+					"lowerX": 12,
+					"lowerY": -44
+				}
+			}
+		},
+		"shots": 24,
+		"aiValue": 1919,
+		"fightValue": 1873,
+		"special": true,
+		"sound": {
+			"attack": "aom/azt/aomAztAvatarWind_attack.wav",
+			"shoot": "aom/azt/aomAztAvatarWind_shoot.wav",
+			"defend": "aom/azt/aomAztAvatarWind_defend.wav",
+			"wince": "aom/azt/aomAztAvatarWind_wince.wav",
+			"killed": "aom/azt/aomAztAvatarWind_killed.wav",
+			"move": "SWRDMOVE.wav"
+		}
+	},
+	"aomAztAsh": {
+		"name": {
+			"singular": "Ash Wraith",
+			"plural": "Ash Wraiths"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 3,
+		"cost": {
+			"gold": 200
+		},
+		"speed": 7,
+		"hitPoints": 25,
+		"attack": 8,
+		"defense": 7,
+		"damage": {
+			"min": 4,
+			"max": 7
+		},
+		"doubleWide": false,
+		"growth": 0,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_undead": {
+				"type": "UNDEAD",
+				"val": 0
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztTrail",
+				"val": 2,
+				"description": "{Corruption Trail}\nAfter moving: 2 damage per\nwraith to adjacent enemies",
+				"icon": "aom/azt/abicons/trail.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztAsh/battle.json",
+			"map": "aom/azt/aomAztAsh/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztAsh/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztAsh/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztAsh/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztAsh/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 371,
+		"fightValue": 307,
+		"special": true,
+		"sound": {
+			"attack": "aom/azt/aomAztAsh_attack.wav",
+			"defend": "aom/azt/aomAztAsh_defend.wav",
+			"wince": "aom/azt/aomAztAsh_wince.wav",
+			"killed": "aom/azt/aomAztAsh_killed.wav",
+			"move": "SWRDMOVE.wav"
+		}
+	},
+	"aomAztScorpion": {
+		"name": {
+			"singular": "Emperor Scorpion",
+			"plural": "Emperor Scorpions"
+		},
+		"description": "",
+		"faction": "aomAztec",
+		"level": 2,
+		"cost": {
+			"gold": 150
+		},
+		"speed": 6,
+		"hitPoints": 18,
+		"attack": 7,
+		"defense": 6,
+		"damage": {
+			"min": 3,
+			"max": 6
+		},
+		"doubleWide": true,
+		"growth": 0,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_spell_after_attack": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "poison",
+				"val": 20,
+				"addInfo": [
+					0
+				],
+				"description": "{Venom Sting}\n20% chance on attack to\npoison the target",
+				"icon": "aom/azt/abicons/sting.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztScorpion/battle.json",
+			"map": "aom/azt/aomAztScorpion/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztScorpion/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztScorpion/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztScorpion/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztScorpion/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 215,
+		"fightValue": 196,
+		"special": true,
+		"sound": {
+			"attack": "aom/azt/aomAztScorpion_attack.wav",
+			"defend": "aom/azt/aomAztScorpion_defend.wav",
+			"wince": "aom/azt/aomAztScorpion_wince.wav",
+			"killed": "aom/azt/aomAztScorpion_killed.wav",
+			"move": "aom/azt/aomAztScorpion_move.wav"
+		}
+	},
+	"aomAztAyotochtli": {
+		"name": {
+			"singular": "Siege Armadillo",
+			"plural": "Siege Armadillos"
+		},
+		"description": "A giant armored armadillo that curls into a ball and rolls into the walls. Only summoned by heroized warriors at the start of a siege; it leaves when the battle ends.",
+		"faction": "aomAztec",
+		"level": 4,
+		"cost": {
+			"gold": 600
+		},
+		"speed": 4,
+		"hitPoints": 80,
+		"attack": 7,
+		"defense": 14,
+		"damage": {
+			"min": 6,
+			"max": 9
+		},
+		"doubleWide": false,
+		"growth": 0,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"b0_aom_azt_ram": {
+				"type": "AOM_AZT_RAM",
+				"val": 200,
+				"description": "{Rolling Ram}\nIn sieges, rams the gate,\nwalls, towers and keep",
+				"icon": "aom/azt/abicons/ram.png"
+			},
+			"b1_spellcaster": {
+				"type": "SPELLCASTER",
+				"val": 3,
+				"subtype": "aomAztRamStrike",
+				"hidden": true
+			},
+			"b2_casts": {
+				"type": "CASTS",
+				"val": 99,
+				"hidden": true
+			},
+			"b3_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztRamAI",
+				"val": 1,
+				"hidden": true
+			},
+			"b4_hate": {
+				"type": "HATE",
+				"val": 100,
+				"subtype": "core:ballista"
+			},
+			"b5_hate": {
+				"type": "HATE",
+				"val": 100,
+				"subtype": "core:catapult"
+			},
+			"b6_hate": {
+				"type": "HATE",
+				"val": 100,
+				"subtype": "core:firstAidTent"
+			},
+			"b7_hate": {
+				"type": "HATE",
+				"val": 100,
+				"subtype": "core:ammoCart"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztAyotochtli/battle.json",
+			"map": "aom/azt/aomAztAyotochtli/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztAyotochtli/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztAyotochtli/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztAyotochtli/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztAyotochtli/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 450,
+		"fightValue": 375,
+		"special": true,
+		"sound": {
+			"attack": "aom/azt/aomAztAyotochtli_attack.wav",
+			"defend": "aom/azt/aomAztAyotochtli_defend.wav",
+			"wince": "aom/azt/aomAztAyotochtli_wince.wav",
+			"killed": "aom/azt/aomAztAyotochtli_killed.wav",
+			"move": "aom/azt/aomAztAyotochtli_move.wav"
+		}
+	},
+	"aomAztAnaconda": {
+		"name": {
+			"singular": "Anaconda",
+			"plural": "Anacondas"
+		},
+		"description": "An anaconda raised by Rising Serpents. It bursts out of the ground and only bites enemies beside it; struck by an attack or a damage spell, it burrows back underground.",
+		"faction": "aomAztec",
+		"level": 2,
+		"cost": {
+			"gold": 100
+		},
+		"speed": 0,
+		"hitPoints": 15,
+		"attack": 8,
+		"defense": 6,
+		"damage": {
+			"min": 2,
+			"max": 5
+		},
+		"doubleWide": true,
+		"growth": 0,
+		"special": true,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"noRetaliation": {
+				"type": "NO_RETALIATION"
+			},
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "boneDragon",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztAnaconda/battle.json",
+			"map": "aom/azt/aomAztAnaconda/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztAnaconda/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztAnaconda/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztAnaconda/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztAnaconda/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 120,
+		"fightValue": 109,
+		"sound": {
+			"attack": "aom/azt/aomAztAnaconda_attack.wav",
+			"defend": "aom/azt/aomAztAnaconda_defend.wav",
+			"wince": "aom/azt/aomAztAnaconda_wince.wav",
+			"killed": "aom/azt/aomAztAnaconda_killed.wav",
+			"move": "SWRDMOVE.wav"
+		}
+	},
+	"aomAztCaptive": {
+		"name": {
+			"singular": "Captive",
+			"plural": "Captives"
+		},
+		"description": "An enemy soldier taken alive in the Flower War; it cannot fight, but serves as a human wall: adjacent friendly troops take 20% less attack damage. Offered to a major god in a Descent, it brings down an avatar; sacrificed at the Flower Altar, each is worth 50 experience.",
+		"faction": "aomAztec",
+		"level": 1,
+		"cost": {
+			"gold": 100
+		},
+		"speed": 3,
+		"hitPoints": 10,
+		"attack": 0,
+		"defense": 0,
+		"damage": {
+			"min": 0,
+			"max": 0
+		},
+		"doubleWide": false,
+		"growth": 0,
+		"special": true,
+		"advMapAmount": {
+			"min": 1,
+			"max": 4
+		},
+		"abilities": {
+			"idle": {
+				"type": "NOT_ACTIVE",
+				"val": 0
+			},
+			"noRet": {
+				"type": "NO_RETALIATION",
+				"val": 0
+			},
+			"noMorale": {
+				"type": "NO_MORALE",
+				"val": 0
+			},
+			"noLuck": {
+				"type": "NO_LUCK",
+				"val": 0
+			},
+			"humanWall": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"subtype": "damageTypeAll",
+				"val": 20,
+				"propagator": "BATTLE_WIDE",
+				"propagationUpdater": "BONUS_OWNER_UPDATER",
+				"limiters": [
+					"allOf",
+					[
+						"noneOf",
+						"OPPOSITE_SIDE"
+					],
+					{
+						"type": "UNIT_ADJACENT",
+						"creature": "aomAztCaptive"
+					}
+				],
+				"icon": "aom/azt/abicons/humanWall.png",
+				"description": "{Human Wall}\nAdjacent allies take 20%\nless damage from attacks"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztCaptive/battle.json",
+			"map": "aom/azt/aomAztCaptive/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztCaptive/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztCaptive/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztCaptive/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztCaptive/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 400,
+		"fightValue": 400,
+		"sound": {
+			"attack": "aom/azt/aomAztSpearman_attack.wav",
+			"defend": "aom/azt/aomAztSpearman_defend.wav",
+			"wince": "aom/azt/aomAztSpearman_wince.wav",
+			"killed": "aom/azt/aomAztSpearman_killed.wav",
+			"move": "SWRDMOVE.wav"
+		}
+	},
+	"aomAztGiantBoss": {
+		"name": {
+			"singular": "Giant Progenitor",
+			"plural": "Giant Progenitors"
+		},
+		"description": "King of the giants of the First Sun. All people of that age were giants, until the jaguars devoured them; he alone survived, guarding his fallen temple.",
+		"faction": "aomAztec",
+		"level": 6,
+		"cost": {
+			"gold": 7000
+		},
+		"speed": 5,
+		"hitPoints": 560,
+		"attack": 24,
+		"defense": 22,
+		"damage": {
+			"min": 40,
+			"max": 56
+		},
+		"doubleWide": false,
+		"growth": 0,
+		"advMapAmount": {
+			"min": 1,
+			"max": 1
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_catapult": {
+				"type": "CATAPULT",
+				"subtype": "cyclopsShot",
+				"val": 0
+			},
+			"boss_crush": {
+				"type": "ENEMY_DEFENCE_REDUCTION",
+				"val": 30,
+				"description": "{Primal Might}\nIgnores 30% of the target's\ndefense",
+				"icon": "aom/azt/abicons/giantCrush.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztGiantBoss/battle.json",
+			"map": "aom/azt/aomAztGiantBoss/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztGiantBoss/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztGiantBoss/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztGiantBoss/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztGiantBoss/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 21,
+				"projectile": "aom/azt/missile/boulder2.json",
+				"offset": {
+					"upperX": 26,
+					"upperY": -109,
+					"middleX": 22,
+					"middleY": -94,
+					"lowerX": -20,
+					"lowerY": -93
+				}
+			}
+		},
+		"shots": 8,
+		"aiValue": 11959,
+		"fightValue": 10213,
+		"sound": {
+			"attack": "aom/azt/aomAztGiant_attack.wav",
+			"shoot": "aom/azt/aomAztGiant_shoot.wav",
+			"defend": "aom/azt/aomAztGiant_defend.wav",
+			"wince": "aom/azt/aomAztGiant_wince.wav",
+			"killed": "aom/azt/aomAztGiant_killed.wav",
+			"move": "aom/azt/aomAztGiant_move.wav"
+		},
+		"special": true
+	},
+	"aomAztAvatarWindBoss": {
+		"name": {
+			"singular": "Storm Avatar",
+			"plural": "Storm Avatars"
+		},
+		"description": "A wind avatar left behind when the Second Sun was blown away by great winds. It still whirls around the monkey forest.",
+		"faction": "aomAztec",
+		"level": 5,
+		"cost": {
+			"gold": 4500
+		},
+		"speed": 9,
+		"hitPoints": 280,
+		"attack": 20,
+		"defense": 16,
+		"damage": {
+			"min": 28,
+			"max": 40
+		},
+		"doubleWide": false,
+		"growth": 0,
+		"advMapAmount": {
+			"min": 1,
+			"max": 1
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"b0_no_distance_penalty": {
+				"type": "NO_DISTANCE_PENALTY",
+				"val": 0
+			},
+			"boss_twin": {
+				"type": "ADDITIONAL_ATTACK",
+				"val": 1,
+				"description": "{Twin Wind Blades}\nAttacks twice each round",
+				"icon": "aom/azt/abicons/twinBlade.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztAvatarWindBoss/battle.json",
+			"map": "aom/azt/aomAztAvatarWindBoss/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztAvatarWindBoss/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztAvatarWindBoss/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztAvatarWindBoss/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztAvatarWindBoss/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 14,
+				"projectile": "aom/azt/missile/azchain.json",
+				"offset": {
+					"upperX": 7,
+					"upperY": -79,
+					"middleX": 53,
+					"middleY": -62,
+					"lowerX": 12,
+					"lowerY": -44
+				}
+			}
+		},
+		"shots": 24,
+		"aiValue": 8119,
+		"fightValue": 7924,
+		"special": true,
+		"sound": {
+			"attack": "aom/azt/aomAztAvatarWind_attack.wav",
+			"shoot": "aom/azt/aomAztAvatarWind_shoot.wav",
+			"defend": "aom/azt/aomAztAvatarWind_defend.wav",
+			"wince": "aom/azt/aomAztAvatarWind_wince.wav",
+			"killed": "aom/azt/aomAztAvatarWind_killed.wav",
+			"move": "SWRDMOVE.wav"
+		}
+	},
+	"aomAztAshBoss": {
+		"name": {
+			"singular": "Fire-Rain Ash King",
+			"plural": "Fire-Rain Ash Kings"
+		},
+		"description": "The Third Sun was destroyed by a rain of fire from the sky. Those who burned turned to ash, and this one is the hottest ember of them all.",
+		"faction": "aomAztec",
+		"level": 3,
+		"cost": {
+			"gold": 1000
+		},
+		"speed": 8,
+		"hitPoints": 150,
+		"attack": 14,
+		"defense": 12,
+		"damage": {
+			"min": 12,
+			"max": 21
+		},
+		"doubleWide": false,
+		"growth": 0,
+		"advMapAmount": {
+			"min": 1,
+			"max": 1
+		},
+		"abilities": {
+			"b0_undead": {
+				"type": "UNDEAD",
+				"val": 0
+			},
+			"b1_combat_event_trigger": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "aomAztTrail",
+				"val": 2,
+				"description": "{Corruption Trail}\nAfter moving: 2 damage per\nwraith to adjacent enemies",
+				"icon": "aom/azt/abicons/trail.png"
+			},
+			"boss_fireImm": {
+				"type": "SPELL_SCHOOL_IMMUNITY",
+				"val": 0,
+				"subtype": "fire",
+				"description": "{Fire-Rain Body}\nImmune to fire spells",
+				"icon": "aom/azt/abicons/ashBody.png"
+			},
+			"boss_fireShield": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"val": 25,
+				"stacking": "fireShield",
+				"subtype": "fireShield",
+				"description": "{Ember Shield}\nMelee attackers take 25% of\nthe damage back as fire",
+				"icon": "aom/azt/abicons/emberShield.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztAshBoss/battle.json",
+			"map": "aom/azt/aomAztAshBoss/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztAshBoss/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztAshBoss/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztAshBoss/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztAshBoss/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 2719,
+		"fightValue": 2251,
+		"special": true,
+		"sound": {
+			"attack": "aom/azt/aomAztAsh_attack.wav",
+			"defend": "aom/azt/aomAztAsh_defend.wav",
+			"wince": "aom/azt/aomAztAsh_wince.wav",
+			"killed": "aom/azt/aomAztAsh_killed.wav",
+			"move": "SWRDMOVE.wav"
+		}
+	},
+	"aomAztAhuizotlBoss": {
+		"name": {
+			"singular": "Ahuizotl King",
+			"plural": "Ahuizotl Kings"
+		},
+		"description": "When the Fourth Sun drowned in the great flood, its people became fish. The Ahuizotl King swims through the sunken city and drags anyone on the shore into the water.",
+		"faction": "aomAztec",
+		"level": 5,
+		"cost": {
+			"gold": 2900
+		},
+		"speed": 9,
+		"hitPoints": 260,
+		"attack": 20,
+		"defense": 18,
+		"damage": {
+			"min": 28,
+			"max": 38
+		},
+		"doubleWide": true,
+		"growth": 0,
+		"advMapAmount": {
+			"min": 1,
+			"max": 1
+		},
+		"abilities": {
+			"boss_drown": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"val": 10,
+				"addInfo": {
+					"situation": "melee"
+				},
+				"subtype": "deathStare",
+				"description": "{Drag Under}\n10% chance in melee to drown\none target creature",
+				"icon": "aom/azt/abicons/drown.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztAhuizotlBoss/battle.json",
+			"map": "aom/azt/aomAztAhuizotlBoss/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztAhuizotlBoss/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztAhuizotlBoss/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztAhuizotlBoss/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztAhuizotlBoss/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 5351,
+		"fightValue": 5223,
+		"sound": {
+			"attack": "aom/azt/aomAztAhuizotl_attack.wav",
+			"defend": "aom/azt/aomAztAhuizotl_defend.wav",
+			"wince": "aom/azt/aomAztAhuizotl_wince.wav",
+			"killed": "aom/azt/aomAztAhuizotl_killed.wav",
+			"move": "aom/azt/aomAztAhuizotl_move.wav"
+		},
+		"special": true
+	},
+	"aomAztOtomiBoss": {
+		"name": {
+			"singular": "Otomi Warlord",
+			"plural": "Otomi Warlords"
+		},
+		"description": "An old warlord of the Flower War who has fought all his life only to take enemies alive.",
+		"faction": "aomAztec",
+		"level": 4,
+		"cost": {
+			"gold": 2250
+		},
+		"speed": 5,
+		"hitPoints": 300,
+		"attack": 18,
+		"defense": 20,
+		"damage": {
+			"min": 20,
+			"max": 30
+		},
+		"doubleWide": false,
+		"growth": 0,
+		"advMapAmount": {
+			"min": 1,
+			"max": 1
+		},
+		"abilities": {
+			"b0_enemy_defence_reduction": {
+				"type": "ENEMY_DEFENCE_REDUCTION",
+				"val": 40,
+				"description": "{Armor Breaker}\nIgnores 40% of the target's\ndefense",
+				"icon": "aom/azt/abicons/armorBreak.png",
+				"stacking": "aomAztOtomiExpEnemyDefenceReduction"
+			},
+			"boss_seize": {
+				"type": "BLOCKS_RETALIATION",
+				"val": 0,
+				"description": "{Seize Alive}\nTargets cannot retaliate",
+				"icon": "aom/azt/abicons/seize.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztOtomiBoss/battle.json",
+			"map": "aom/azt/aomAztOtomiBoss/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztOtomiBoss/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztOtomiBoss/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztOtomiBoss/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztOtomiBoss/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"aiValue": 4319,
+		"fightValue": 3598,
+		"sound": {
+			"attack": "aom/azt/aomAztOtomi_attack.wav",
+			"defend": "aom/azt/aomAztOtomi_defend.wav",
+			"wince": "aom/azt/aomAztOtomi_wince.wav",
+			"killed": "aom/azt/aomAztOtomi_killed.wav",
+			"move": "SWRDMOVE.wav"
+		},
+		"special": true
+	},
+	"aomAztMictlan": {
+		"name": {
+			"singular": "Lord of Mictlan",
+			"plural": "Lord of Mictlan"
+		},
+		"faction": "aomAztec",
+		"level": 7,
+		"special": true,
+		"excludeFromRandomization": true,
+		"description": "Master of Mictlan, the skull-faced god of death. The grail spell Gate of the Dead calls him to the battlefield for three rounds; while he is there, fallen enemies rise as Ash Wraiths. Summoned only by the spell; cannot be recruited.",
+		"cost": {
+			"gold": 3000
+		},
+		"speed": 7,
+		"hitPoints": 300,
+		"attack": 25,
+		"defense": 25,
+		"damage": {
+			"min": 40,
+			"max": 55
+		},
+		"doubleWide": false,
+		"growth": 0,
+		"advMapAmount": {
+			"min": 0,
+			"max": 0
+		},
+		"aiValue": 7000,
+		"fightValue": 5159,
+		"abilities": {
+			"undead": {
+				"type": "UNDEAD",
+				"val": 0
+			},
+			"mind": {
+				"type": "MIND_IMMUNITY",
+				"val": 0
+			},
+			"laugh": {
+				"type": "COMBAT_EVENT_TRIGGER",
+				"subtype": "deathStare",
+				"val": 10,
+				"addInfo": {
+					"situation": "melee"
+				},
+				"description": "{Laugh of the Dead}\n10% chance in melee to take\none enemy creature outright",
+				"icon": "aom/azt/abicons/laugh.png"
+			}
+		},
+		"graphics": {
+			"animation": "aom/azt/aomAztMictlan/battle.json",
+			"map": "aom/azt/aomAztMictlan/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromRight": "aom/azt/aomAztMictlan/map/atkR.png",
+			"mapAttackFromLeft": "aom/azt/aomAztMictlan/map/atkL.png",
+			"iconLarge": "aom/azt/aomAztMictlan/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztMictlan/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "aom/azt/aomAztSoulGuide_attack.wav",
+			"defend": "aom/azt/aomAztSoulGuide_defend.wav",
+			"wince": "aom/azt/aomAztSoulGuide_wince.wav",
+			"killed": "aom/azt/aomAztSoulGuide_killed.wav",
+			"move": "SWRDMOVE.wav"
+		}
+	},
+	"aomAztCommander": {
+		"name": {
+			"singular": "Warleader Kamina",
+			"plural": "Warleader Kamina"
+		},
+		"faction": "aomAztec",
+		"level": 0,
+		"special": true,
+		"cost": {
+			"gold": 550
+		},
+		"speed": 6,
+		"hitPoints": 40,
+		"attack": 5,
+		"defense": 5,
+		"damage": {
+			"min": 12,
+			"max": 12
+		},
+		"doubleWide": false,
+		"fightValue": 866,
+		"aiValue": 866,
+		"growth": 1,
+		"description": "The warrior woman who leads the charge in the Flower War, marching with your hero as commander. Leading the captives, she steadies the whole army; when comrades fall, she lights the New Fire and raises the rest again. An axolotl follows her, biting enemies and licking her comrades' wounds.",
+		"graphics": {
+			"animation": "aom/azt/aomAztCommander/battle.json",
+			"iconLarge": "aom/azt/aomAztCommander/iconLarge.png",
+			"iconSmall": "aom/azt/aomAztCommander/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					67.5,
+					45,
+					22.5,
+					0,
+					-22.5,
+					-45,
+					-67.5,
+					-90
+				],
+				"attackClimaxFrame": 5,
+				"projectile": "aom/azt/missile/azdartF.json",
+				"offset": {
+					"upperX": 16,
+					"upperY": -57,
+					"middleX": 41,
+					"middleY": -41,
+					"lowerX": -2,
+					"lowerY": -30
+				}
+			}
+		},
+		"sound": {
+			"attack": "aom/azt/aomAztIzta_attack.wav",
+			"defend": "aom/azt/aomAztIzta_defend.wav",
+			"wince": "aom/azt/aomAztIzta_wince.wav",
+			"killed": "aom/azt/aomAztIzta_killed.wav",
+			"move": "aom/azt/aomAztIzta_move.wav",
+			"shoot": "aom/azt/aomAztIzta_attack.wav"
+		},
+		"abilities": {
+			"castsAmount": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"spellpower": {
+				"type": "CREATURE_SPELL_POWER",
+				"val": 100
+			}
+		}
+	}
+}

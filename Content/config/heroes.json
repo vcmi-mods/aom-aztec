@@ -1,0 +1,2670 @@
+{
+	"aomAztHuitzilopochtli": {
+		"class": "aomAztSunClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Huitzilo",
+			"biography": "God of the sun and of war, born fully armed, who drove off his four hundred star brothers the moment he came into the world. Every dawn is a battle he has won.",
+			"specialty": {
+				"name": "Fifth Sun",
+				"tooltip": "Fifth Sun",
+				"description": "The first Descent in each battle costs no captives and the avatar fights 1 more round;\nat battle start the whole army gets Attack +1 for every 20 captives carried (up to +5).\n\n{Affinity}: god powers of Huitzilopochtli are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztHuitzilopochtli_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztHuitzilopochtli_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztHuitzilopochtli_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztHuitzilopochtli_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "tactics",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztNest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztNest",
+					"val": 25
+				},
+				"affinity_aomAztAgave": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztAgave",
+					"val": 25
+				},
+				"affinity_aomAztSwallow": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztSwallow",
+					"val": 25
+				},
+				"affinity_aomAztPurge": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPurge",
+					"val": 25
+				},
+				"affinity_aomAztPillar": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPillar",
+					"val": 25
+				},
+				"affinity_aomAztVolcano": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztVolcano",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"spec": {
+					"type": "AOM_AZT_SPEC",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		}
+	},
+	"aomAztMalinalxochitl": {
+		"class": "aomAztSunClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Malinal",
+			"biography": "Sister of Huitzilopochtli, a sorceress who commands snakes and scorpions. Abandoned in the wilds by her brother, she founded her own city at Malinalco.",
+			"specialty": {
+				"name": "Weakness Master",
+				"tooltip": "Spell bonus: Weakness",
+				"description": "Casts Weakness with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\n{Affinity}: god powers of Huitzilopochtli are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztMalinalxochitl_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztMalinalxochitl_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztMalinalxochitl_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztMalinalxochitl_small.png"
+		},
+		"skills": [
+			{
+				"skill": "sorcery",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "weakness",
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztNest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztNest",
+					"val": 25
+				},
+				"affinity_aomAztAgave": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztAgave",
+					"val": 25
+				},
+				"affinity_aomAztSwallow": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztSwallow",
+					"val": 25
+				},
+				"affinity_aomAztPurge": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPurge",
+					"val": 25
+				},
+				"affinity_aomAztPillar": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPillar",
+					"val": 25
+				},
+				"affinity_aomAztVolcano": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztVolcano",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"weakness"
+		]
+	},
+	"aomAztCoatlicue": {
+		"class": "aomAztSunClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Coatlicue",
+			"biography": "Mother Earth, robed in a skirt of serpents. She gives birth to all things and devours the dead; no child is ever harmed in her arms.",
+			"specialty": {
+				"name": "Rising Serpents",
+				"tooltip": "Spell bonus: Rising Serpents",
+				"description": "Casts Rising Serpents with 50% more anacondas.\n\n{Affinity}: god powers of Huitzilopochtli are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztCoatlicue_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztCoatlicue_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztCoatlicue_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztCoatlicue_small.png"
+		},
+		"skills": [
+			{
+				"skill": "armorer",
+				"level": "basic"
+			},
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztNest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztNest",
+					"val": 25
+				},
+				"affinity_aomAztAgave": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztAgave",
+					"val": 25
+				},
+				"affinity_aomAztSwallow": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztSwallow",
+					"val": 25
+				},
+				"affinity_aomAztPurge": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPurge",
+					"val": 25
+				},
+				"affinity_aomAztPillar": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPillar",
+					"val": 25
+				},
+				"affinity_aomAztVolcano": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztVolcano",
+					"val": 25
+				},
+				"snakes": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztSnakes",
+					"val": 50
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"aomAztSnakes"
+		]
+	},
+	"aomAztTlaloc": {
+		"class": "aomAztSunClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Tlaloc",
+			"biography": "God of rain and thunder, who dwells in a paradise on the mountain tops. He sends the gentle rain, and also hail and lightning.",
+			"specialty": {
+				"name": "Lightning Master",
+				"tooltip": "Spell bonus: Lightning Bolt",
+				"description": "Casts Lightning Bolt with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\n{Affinity}: god powers of Huitzilopochtli are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztTlaloc_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztTlaloc_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztTlaloc_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztTlaloc_small.png"
+		},
+		"skills": [
+			{
+				"skill": "airMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "lightningBolt",
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztNest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztNest",
+					"val": 25
+				},
+				"affinity_aomAztAgave": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztAgave",
+					"val": 25
+				},
+				"affinity_aomAztSwallow": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztSwallow",
+					"val": 25
+				},
+				"affinity_aomAztPurge": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPurge",
+					"val": 25
+				},
+				"affinity_aomAztPillar": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPillar",
+					"val": 25
+				},
+				"affinity_aomAztVolcano": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztVolcano",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"lightningBolt"
+		]
+	},
+	"aomAztTenoch": {
+		"class": "aomAztSunClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Tenoch",
+			"biography": "The priest-chief who led the Mexica on their long wandering, until he saw an eagle on a cactus in the lake and founded Tenochtitlan there.",
+			"specialty": {
+				"name": "+350 Gold",
+				"tooltip": "Resource bonus: +350 Gold per day",
+				"description": "Adds 350 gold to the kingdom each day.\n\n{Affinity}: god powers of Huitzilopochtli are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztTenoch_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztTenoch_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztTenoch_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztTenoch_small.png"
+		},
+		"skills": [
+			{
+				"skill": "estates",
+				"level": "basic"
+			},
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"gold": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "gold",
+					"val": 350,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztNest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztNest",
+					"val": 25
+				},
+				"affinity_aomAztAgave": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztAgave",
+					"val": 25
+				},
+				"affinity_aomAztSwallow": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztSwallow",
+					"val": 25
+				},
+				"affinity_aomAztPurge": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPurge",
+					"val": 25
+				},
+				"affinity_aomAztPillar": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPillar",
+					"val": 25
+				},
+				"affinity_aomAztVolcano": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztVolcano",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		}
+	},
+	"aomAztItzcoatl": {
+		"class": "aomAztSunClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Itzcoatl",
+			"biography": "Obsidian Serpent, the king who forged the Triple Alliance. He overthrew the Tepanecs and made the Mexica masters of the valley for the first time.",
+			"specialty": {
+				"name": "Maquizcoatls",
+				"tooltip": "Creature bonus: Maquizcoatls",
+				"description": "Increases the Speed of Maquizcoatls and their upgrades by 1, and their Attack and Defense skills by 20% for every 4 levels attained.\n\n{Affinity}: god powers of Huitzilopochtli are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztItzcoatl_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztItzcoatl_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztItzcoatl_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztItzcoatl_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomAztMaquiz",
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztNest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztNest",
+					"val": 25
+				},
+				"affinity_aomAztAgave": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztAgave",
+					"val": 25
+				},
+				"affinity_aomAztSwallow": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztSwallow",
+					"val": 25
+				},
+				"affinity_aomAztPurge": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPurge",
+					"val": 25
+				},
+				"affinity_aomAztPillar": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPillar",
+					"val": 25
+				},
+				"affinity_aomAztVolcano": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztVolcano",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		}
+	},
+	"aomAztAhuitzotl": {
+		"class": "aomAztSunClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Ahuitzotl",
+			"biography": "The emperor named after the lake monster. Undefeated through his reign, he pushed the empire to the southern coast.",
+			"specialty": {
+				"name": "Ahuizotls",
+				"tooltip": "Creature bonus: Ahuizotls",
+				"description": "Increases the Speed of Ahuizotls and their upgrades by 1, and their Attack and Defense skills by 20% for every 5 levels attained.\n\n{Affinity}: god powers of Huitzilopochtli are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztAhuitzotl_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztAhuitzotl_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztAhuitzotl_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztAhuitzotl_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "armorer",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomAztAhuizotl",
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztNest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztNest",
+					"val": 25
+				},
+				"affinity_aomAztAgave": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztAgave",
+					"val": 25
+				},
+				"affinity_aomAztSwallow": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztSwallow",
+					"val": 25
+				},
+				"affinity_aomAztPurge": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPurge",
+					"val": 25
+				},
+				"affinity_aomAztPillar": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPillar",
+					"val": 25
+				},
+				"affinity_aomAztVolcano": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztVolcano",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		}
+	},
+	"aomAztPopocatepetl": {
+		"class": "aomAztSunClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Popo",
+			"biography": "The Smoking Mountain warrior, who came back from war to marry the princess Iztaccihuatl. They say he still holds up his torch beside the mountain where his beloved sleeps.",
+			"specialty": {
+				"name": "+1 Sulfur",
+				"tooltip": "Resource bonus: +1 Sulfur per day",
+				"description": "Adds 1 sulfur to the kingdom each day.\n\n{Affinity}: god powers of Huitzilopochtli are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztPopocatepetl_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztPopocatepetl_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztPopocatepetl_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztPopocatepetl_small.png"
+		},
+		"skills": [
+			{
+				"skill": "leadership",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztNest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztNest",
+					"val": 25
+				},
+				"affinity_aomAztAgave": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztAgave",
+					"val": 25
+				},
+				"affinity_aomAztSwallow": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztSwallow",
+					"val": 25
+				},
+				"affinity_aomAztPurge": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPurge",
+					"val": 25
+				},
+				"affinity_aomAztPillar": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPillar",
+					"val": 25
+				},
+				"affinity_aomAztVolcano": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztVolcano",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"sulfur": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "sulfur",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		}
+	},
+	"aomAztTezcatlipoca": {
+		"class": "aomAztSmokeClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Tezca",
+			"biography": "God of night and sorcery, holding a smoking obsidian mirror that sees into every heart. He prowls the darkness in the shape of a jaguar.",
+			"specialty": {
+				"name": "Smoking Mirror",
+				"tooltip": "Smoking Mirror",
+				"description": "At battle start an obsidian image of your strongest stack appears beside it (one third of its number);\nthe image shatters when hit by an attack or a damage spell.\n\n{Affinity}: god powers of Tezcatlipoca are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztTezcatlipoca_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztTezcatlipoca_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztTezcatlipoca_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztTezcatlipoca_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "sorcery",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztNest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztNest",
+					"val": 25
+				},
+				"affinity_aomAztStarfall": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztStarfall",
+					"val": 25
+				},
+				"affinity_aomAztPurge": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPurge",
+					"val": 25
+				},
+				"affinity_aomAztCorrupt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztCorrupt",
+					"val": 25
+				},
+				"affinity_aomAztVolcano": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztVolcano",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"spec": {
+					"type": "AOM_AZT_SPEC",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"slow"
+		]
+	},
+	"aomAztHuehuecoyotl": {
+		"class": "aomAztSmokeClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Huehue",
+			"biography": "Old Coyote, god of song, dance and trickery. His pranks often bring bad luck to others, yet he himself always lands on his feet.",
+			"specialty": {
+				"name": "Chaneques",
+				"tooltip": "Creature bonus: Chaneques",
+				"description": "Increases the Speed of Chaneques and their upgrades by 1, and their Attack and Defense skills by 20% for every 3 levels attained.\n\n{Affinity}: god powers of Tezcatlipoca are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztHuehuecoyotl_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztHuehuecoyotl_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztHuehuecoyotl_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztHuehuecoyotl_small.png"
+		},
+		"skills": [
+			{
+				"skill": "luck",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomAztChaneque",
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztNest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztNest",
+					"val": 25
+				},
+				"affinity_aomAztStarfall": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztStarfall",
+					"val": 25
+				},
+				"affinity_aomAztPurge": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPurge",
+					"val": 25
+				},
+				"affinity_aomAztCorrupt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztCorrupt",
+					"val": 25
+				},
+				"affinity_aomAztVolcano": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztVolcano",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"fortune"
+		]
+	},
+	"aomAztItzpapalotl": {
+		"class": "aomAztSmokeClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Itzpapa",
+			"biography": "The Obsidian Butterfly, whose wings are edged with stone blades. She rules the demons who fell from the sky, and her curses come true.",
+			"specialty": {
+				"name": "Curse Master",
+				"tooltip": "Spell bonus: Curse",
+				"description": "Casts Curse with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\n{Affinity}: god powers of Tezcatlipoca are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztItzpapalotl_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztItzpapalotl_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztItzpapalotl_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztItzpapalotl_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "sorcery",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "curse",
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztNest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztNest",
+					"val": 25
+				},
+				"affinity_aomAztStarfall": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztStarfall",
+					"val": 25
+				},
+				"affinity_aomAztPurge": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPurge",
+					"val": 25
+				},
+				"affinity_aomAztCorrupt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztCorrupt",
+					"val": 25
+				},
+				"affinity_aomAztVolcano": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztVolcano",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"curse"
+		]
+	},
+	"aomAztMictlantecutli": {
+		"class": "aomAztSmokeClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Mictlan",
+			"biography": "King of Mictlan, the underworld, skull-faced and attended by owls. Every soul must in the end come before him.",
+			"specialty": {
+				"name": "Death Ripple Master",
+				"tooltip": "Spell bonus: Death Ripple",
+				"description": "Casts Death Ripple with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\n{Affinity}: god powers of Tezcatlipoca are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztMictlantecutli_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztMictlantecutli_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztMictlantecutli_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztMictlantecutli_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "sorcery",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "deathRipple",
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztNest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztNest",
+					"val": 25
+				},
+				"affinity_aomAztStarfall": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztStarfall",
+					"val": 25
+				},
+				"affinity_aomAztPurge": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPurge",
+					"val": 25
+				},
+				"affinity_aomAztCorrupt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztCorrupt",
+					"val": 25
+				},
+				"affinity_aomAztVolcano": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztVolcano",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"deathRipple"
+		]
+	},
+	"aomAztCopil": {
+		"class": "aomAztSmokeClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Copil",
+			"biography": "Son of Malinalxochitl, who learned all his mother's sorcery and swore to avenge her on Huitzilopochtli.",
+			"specialty": {
+				"name": "Eagle Eye",
+				"tooltip": "Skill bonus: Eagle Eye",
+				"description": "Receives a 5% per level bonus to Eagle Eye skill percentage.\n\n{Affinity}: god powers of Tezcatlipoca are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztCopil_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztCopil_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztCopil_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztCopil_small.png"
+		},
+		"skills": [
+			{
+				"skill": "eagleEye",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "eagleEye",
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztNest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztNest",
+					"val": 25
+				},
+				"affinity_aomAztStarfall": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztStarfall",
+					"val": 25
+				},
+				"affinity_aomAztPurge": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPurge",
+					"val": 25
+				},
+				"affinity_aomAztCorrupt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztCorrupt",
+					"val": 25
+				},
+				"affinity_aomAztVolcano": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztVolcano",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"magicArrow"
+		]
+	},
+	"aomAztKamina": {
+		"class": "aomAztSmokeClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Kamina",
+			"biography": "A bull-headed warrior woman who charges first behind her great shield. She knows every path in the jungle and always finds the prey before the enemy does.",
+			"specialty": {
+				"name": "Scouting",
+				"tooltip": "Skill bonus: Scouting",
+				"description": "Receives a 5% per level bonus to Scouting skill percentage.\n\n{Affinity}: god powers of Tezcatlipoca are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztKamina_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztKamina_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztKamina_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztKamina_small.png"
+		},
+		"skills": [
+			{
+				"skill": "scouting",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "scouting",
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztNest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztNest",
+					"val": 25
+				},
+				"affinity_aomAztStarfall": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztStarfall",
+					"val": 25
+				},
+				"affinity_aomAztPurge": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPurge",
+					"val": 25
+				},
+				"affinity_aomAztCorrupt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztCorrupt",
+					"val": 25
+				},
+				"affinity_aomAztVolcano": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztVolcano",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"bloodlust"
+		]
+	},
+	"aomAztTlacaelel": {
+		"class": "aomAztSmokeClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Tlacaelel",
+			"biography": "Chief minister to three emperors and champion of the Flower War. He rewrote the history of the Mexica and set the sun god above all others.",
+			"specialty": {
+				"name": "Intelligence",
+				"tooltip": "Skill bonus: Intelligence",
+				"description": "Receives a 5% per level bonus to Intelligence skill percentage.\n\n{Affinity}: god powers of Tezcatlipoca are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztTlacaelel_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztTlacaelel_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztTlacaelel_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztTlacaelel_small.png"
+		},
+		"skills": [
+			{
+				"skill": "intelligence",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "intelligence",
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztNest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztNest",
+					"val": 25
+				},
+				"affinity_aomAztStarfall": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztStarfall",
+					"val": 25
+				},
+				"affinity_aomAztPurge": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPurge",
+					"val": 25
+				},
+				"affinity_aomAztCorrupt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztCorrupt",
+					"val": 25
+				},
+				"affinity_aomAztVolcano": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztVolcano",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"precision"
+		]
+	},
+	"aomAztMoctezuma": {
+		"class": "aomAztSmokeClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Moctezuma",
+			"biography": "King of the empire's last golden age, a firm believer in omens and sorcerers. When the comet crossed the night sky, he already sensed the empire's fate.",
+			"specialty": {
+				"name": "Mysticism",
+				"tooltip": "Skill bonus: Mysticism",
+				"description": "Receives a 5% per level bonus to Mysticism skill percentage.\n\n{Affinity}: god powers of Tezcatlipoca are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztMoctezuma_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztMoctezuma_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztMoctezuma_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztMoctezuma_small.png"
+		},
+		"skills": [
+			{
+				"skill": "mysticism",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "mysticism",
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztNest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztNest",
+					"val": 25
+				},
+				"affinity_aomAztStarfall": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztStarfall",
+					"val": 25
+				},
+				"affinity_aomAztPurge": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPurge",
+					"val": 25
+				},
+				"affinity_aomAztCorrupt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztCorrupt",
+					"val": 25
+				},
+				"affinity_aomAztVolcano": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztVolcano",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"disguise"
+		]
+	},
+	"aomAztQuetzalcoatl": {
+		"class": "aomAztFeatherClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Quetzal",
+			"biography": "The Feathered Serpent, god of wind and learning. He brought maize, the calendar and writing to mankind, and the wind sweeps the road before him.",
+			"specialty": {
+				"name": "Tailwind",
+				"tooltip": "Tailwind",
+				"description": "Whole army Speed +2 for the first two rounds.\n\n{Affinity}: god powers of Quetzalcoatl are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztQuetzalcoatl_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztQuetzalcoatl_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztQuetzalcoatl_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztQuetzalcoatl_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "airMagic",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztAgave": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztAgave",
+					"val": 25
+				},
+				"affinity_aomAztSwallow": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztSwallow",
+					"val": 25
+				},
+				"affinity_aomAztStarfall": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztStarfall",
+					"val": 25
+				},
+				"affinity_aomAztCorrupt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztCorrupt",
+					"val": 25
+				},
+				"affinity_aomAztPillar": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPillar",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"spec": {
+					"type": "AOM_AZT_SPEC",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"haste"
+		]
+	},
+	"aomAztPatecatl": {
+		"class": "aomAztFeatherClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Patecatl",
+			"biography": "God of medicine and of the maguey, who knows the use of every herb. Under his care wounds close quickly.",
+			"specialty": {
+				"name": "First Aid",
+				"tooltip": "Skill bonus: First Aid",
+				"description": "Receives a 5% per level bonus to First Aid skill percentage.\n\n{Affinity}: god powers of Quetzalcoatl are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztPatecatl_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztPatecatl_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztPatecatl_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztPatecatl_small.png"
+		},
+		"skills": [
+			{
+				"skill": "firstAid",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "firstAidTent",
+				"min": 1,
+				"max": 1
+			}
+		],
+		"specialty": {
+			"secondary": "firstAid",
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztAgave": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztAgave",
+					"val": 25
+				},
+				"affinity_aomAztSwallow": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztSwallow",
+					"val": 25
+				},
+				"affinity_aomAztStarfall": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztStarfall",
+					"val": 25
+				},
+				"affinity_aomAztCorrupt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztCorrupt",
+					"val": 25
+				},
+				"affinity_aomAztPillar": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPillar",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"dispel"
+		]
+	},
+	"aomAztCoyolxauhqui": {
+		"class": "aomAztFeatherClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Coyolxauh",
+			"biography": "Goddess of the moon, her face adorned with bells. She led the four hundred stars against the sun; her severed head became the moon in the night sky.",
+			"specialty": {
+				"name": "Ice Bolt Master",
+				"tooltip": "Spell bonus: Ice Bolt",
+				"description": "Casts Ice Bolt with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\n{Affinity}: god powers of Quetzalcoatl are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztCoyolxauhqui_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztCoyolxauhqui_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztCoyolxauhqui_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztCoyolxauhqui_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "waterMagic",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "iceBolt",
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztAgave": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztAgave",
+					"val": 25
+				},
+				"affinity_aomAztSwallow": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztSwallow",
+					"val": 25
+				},
+				"affinity_aomAztStarfall": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztStarfall",
+					"val": 25
+				},
+				"affinity_aomAztCorrupt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztCorrupt",
+					"val": 25
+				},
+				"affinity_aomAztPillar": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPillar",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"iceBolt"
+		]
+	},
+	"aomAztXolotl": {
+		"class": "aomAztFeatherClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Xolotl",
+			"biography": "Twin brother of Quetzalcoatl, the dog-headed guide of souls. He leads the dead through the underworld and brings the lost back to the living.",
+			"specialty": {
+				"name": "Cure Master",
+				"tooltip": "Spell bonus: Cure",
+				"description": "Casts Cure with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units).\n\n{Affinity}: god powers of Quetzalcoatl are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztXolotl_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztXolotl_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztXolotl_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztXolotl_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "firstAid",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "firstAidTent",
+				"min": 1,
+				"max": 1
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "cure",
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztAgave": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztAgave",
+					"val": 25
+				},
+				"affinity_aomAztSwallow": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztSwallow",
+					"val": 25
+				},
+				"affinity_aomAztStarfall": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztStarfall",
+					"val": 25
+				},
+				"affinity_aomAztCorrupt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztCorrupt",
+					"val": 25
+				},
+				"affinity_aomAztPillar": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPillar",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"cure"
+		]
+	},
+	"aomAztTopiltzin": {
+		"class": "aomAztFeatherClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Topiltzin",
+			"biography": "Priest-king of the Toltecs, held to be the Feathered Serpent in human form. He sailed away to the east, promising one day to return.",
+			"specialty": {
+				"name": "Learning",
+				"tooltip": "Skill bonus: Learning",
+				"description": "Receives a 5% per level bonus to Learning skill percentage.\n\n{Affinity}: god powers of Quetzalcoatl are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztTopiltzin_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztTopiltzin_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztTopiltzin_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztTopiltzin_small.png"
+		},
+		"skills": [
+			{
+				"skill": "learning",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "learning",
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztAgave": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztAgave",
+					"val": 25
+				},
+				"affinity_aomAztSwallow": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztSwallow",
+					"val": 25
+				},
+				"affinity_aomAztStarfall": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztStarfall",
+					"val": 25
+				},
+				"affinity_aomAztCorrupt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztCorrupt",
+					"val": 25
+				},
+				"affinity_aomAztPillar": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPillar",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"bless"
+		]
+	},
+	"aomAztNezahualcoyotl": {
+		"class": "aomAztFeatherClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Nezahual",
+			"biography": "The poet-king of Texcoco; even the name Fasting Coyote could not hide his genius. His gardens and aqueducts are praised to this day.",
+			"specialty": {
+				"name": "Diplomacy",
+				"tooltip": "Skill bonus: Diplomacy",
+				"description": "Receives a 5% per level bonus to Diplomacy skill percentage.\n\n{Affinity}: god powers of Quetzalcoatl are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztNezahualcoyotl_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztNezahualcoyotl_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztNezahualcoyotl_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztNezahualcoyotl_small.png"
+		},
+		"skills": [
+			{
+				"skill": "diplomacy",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "diplomacy",
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztAgave": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztAgave",
+					"val": 25
+				},
+				"affinity_aomAztSwallow": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztSwallow",
+					"val": 25
+				},
+				"affinity_aomAztStarfall": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztStarfall",
+					"val": 25
+				},
+				"affinity_aomAztCorrupt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztCorrupt",
+					"val": 25
+				},
+				"affinity_aomAztPillar": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPillar",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"airShield"
+		]
+	},
+	"aomAztIztaccihuatl": {
+		"class": "aomAztFeatherClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Izta",
+			"biography": "The princess who rides a jaguar, for whom the White Woman mountain is named. On the battlefield her jaguar is more fearsome than any warrior.",
+			"specialty": {
+				"name": "Jaguar Riders",
+				"tooltip": "Creature bonus: Jaguar Riders",
+				"description": "Increases the Speed of Jaguar Riders and their upgrades by 1, and their Attack and Defense skills by 20% for every 2 levels attained.\n\n{Affinity}: god powers of Quetzalcoatl are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztIztaccihuatl_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztIztaccihuatl_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztIztaccihuatl_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztIztaccihuatl_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomAztJaguar",
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztAgave": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztAgave",
+					"val": 25
+				},
+				"affinity_aomAztSwallow": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztSwallow",
+					"val": 25
+				},
+				"affinity_aomAztStarfall": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztStarfall",
+					"val": 25
+				},
+				"affinity_aomAztCorrupt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztCorrupt",
+					"val": 25
+				},
+				"affinity_aomAztPillar": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPillar",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"heroized_aomAztIzta_attack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack",
+					"val": 5,
+					"valueType": "PERCENT_TO_TARGET_TYPE",
+					"targetSourceType": "CREATURE_ABILITY",
+					"updater": {
+						"type": "TIMES_HERO_LEVEL",
+						"stepSize": 2
+					},
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomAztIzta",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"heroized_aomAztIzta_defence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence",
+					"val": 5,
+					"valueType": "PERCENT_TO_TARGET_TYPE",
+					"targetSourceType": "CREATURE_ABILITY",
+					"updater": {
+						"type": "TIMES_HERO_LEVEL",
+						"stepSize": 2
+					},
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomAztIzta",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"heroized_aomAztIzta_speed": {
+					"type": "STACKS_SPEED",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomAztIzta",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"heroized_aomAztPopo_attack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack",
+					"val": 5,
+					"valueType": "PERCENT_TO_TARGET_TYPE",
+					"targetSourceType": "CREATURE_ABILITY",
+					"updater": {
+						"type": "TIMES_HERO_LEVEL",
+						"stepSize": 2
+					},
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomAztPopo",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"heroized_aomAztPopo_defence": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence",
+					"val": 5,
+					"valueType": "PERCENT_TO_TARGET_TYPE",
+					"targetSourceType": "CREATURE_ABILITY",
+					"updater": {
+						"type": "TIMES_HERO_LEVEL",
+						"stepSize": 2
+					},
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomAztPopo",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"heroized_aomAztPopo_speed": {
+					"type": "STACKS_SPEED",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomAztPopo",
+							"includeUpgrades": false
+						}
+					]
+				}
+			}
+		},
+		"spellbook": [
+			"stoneSkin"
+		]
+	},
+	"aomAztCuauhtemoc": {
+		"class": "aomAztFeatherClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Cuauhtemoc",
+			"biography": "The last emperor, the Descending Eagle. He held the besieged city to the very end and never yielded.",
+			"specialty": {
+				"name": "Resistance",
+				"tooltip": "Skill bonus: Resistance",
+				"description": "Receives a 5% per level bonus to Resistance skill percentage.\n\n{Affinity}: god powers of Quetzalcoatl are stronger; see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/azt/heroes/portrait/aomAztCuauhtemoc_large.png",
+			"small": "aom/azt/heroes/portrait/aomAztCuauhtemoc_small.png",
+			"specialtyLarge": "aom/azt/heroes/specialty/aomAztCuauhtemoc_large.png",
+			"specialtySmall": "aom/azt/heroes/specialty/aomAztCuauhtemoc_small.png"
+		},
+		"skills": [
+			{
+				"skill": "resistance",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomAztArcher",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomAztJaguar",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomAztChaneque",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "resistance",
+			"bonuses": {
+				"aomAztGod": {
+					"type": "AOM_AZT_GOD",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomAztAgave": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztAgave",
+					"val": 25
+				},
+				"affinity_aomAztSwallow": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztSwallow",
+					"val": 25
+				},
+				"affinity_aomAztStarfall": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztStarfall",
+					"val": 25
+				},
+				"affinity_aomAztCorrupt": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztCorrupt",
+					"val": 25
+				},
+				"affinity_aomAztPillar": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomAztPillar",
+					"val": 25
+				},
+				"descent": {
+					"type": "COMBAT_EVENT_TRIGGER",
+					"subtype": "aomAztDescent",
+					"val": 1,
+					"hidden": true,
+					"stacking": "aomAztDescent"
+				},
+				"captives": {
+					"type": "IMPROVED_NECROMANCY",
+					"subtype": "aomAztCaptive",
+					"val": 1,
+					"hidden": true
+				},
+				"captiveRate": {
+					"type": "UNDEAD_RAISE_PERCENTAGE",
+					"val": 6,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"shield"
+		]
+	}
+}

@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/azt/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomAztSunFireRain_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomAztSunFireRain_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomAztSunFireRain_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomAztSunFireRain_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomAztSunFireRain_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomAztSunFireRain_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomAztSunFireRain_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomAztSunFireRain_7.png"
+		}
+	]
+}

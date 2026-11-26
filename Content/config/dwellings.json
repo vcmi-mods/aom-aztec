@@ -1,0 +1,344 @@
+{
+	"core:creatureGeneratorCommon": {
+		"types": {
+			"aomAztDwell1": {
+				"name": "Warrior Hut",
+				"creatures": [
+					[
+						"aomAztArcher"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-aztec/aomAztDwell1",
+				"sounds": {
+					"ambient": [
+						"LOOPARCH"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/azt/map/aomAztDwell1.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomAztDwell2": {
+				"name": "Noble's Hut",
+				"creatures": [
+					[
+						"aomAztJaguar"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-aztec/aomAztDwell2",
+				"sounds": {
+					"ambient": [
+						"LOOPWOLF"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/azt/map/aomAztDwell2.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomAztDwell3": {
+				"name": "Chaneque Grove",
+				"creatures": [
+					[
+						"aomAztChaneque"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-aztec/aomAztDwell3",
+				"sounds": {
+					"ambient": [
+						"LOOPANIM"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/azt/map/aomAztDwell3.def",
+						"mask": [
+							"VVV",
+							"VVB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomAztDwell4": {
+				"name": "Serpent Temple",
+				"creatures": [
+					[
+						"aomAztMaquiz"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-aztec/aomAztDwell4",
+				"sounds": {
+					"ambient": [
+						"LOOPHYDR"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/azt/map/aomAztDwell4.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomAztDwell5": {
+				"name": "Ahuizotl Lake",
+				"creatures": [
+					[
+						"aomAztAhuizotl"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-aztec/aomAztDwell5",
+				"sounds": {
+					"ambient": [
+						"LOOPCAVE"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/azt/map/aomAztDwell5.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomAztDwell6": {
+				"name": "Butterfly Shrine",
+				"creatures": [
+					[
+						"aomAztButterfly"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-aztec/aomAztDwell6",
+				"sounds": {
+					"ambient": [
+						"LOOPPEGA"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/azt/map/aomAztDwell6.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomAztDwell7": {
+				"name": "Underworld Passage",
+				"creatures": [
+					[
+						"aomAztSoulGuide"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-aztec/aomAztDwell7",
+				"sounds": {
+					"ambient": [
+						"LOOPDEAD"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/azt/map/aomAztDwell7.def",
+						"mask": [
+							"VVV",
+							"VBV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomAztDwell8": {
+				"name": "Cipactli Gate",
+				"creatures": [
+					[
+						"aomAztTitan"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-aztec/aomAztDwell8",
+				"sounds": {
+					"ambient": [
+						"LOOPDRAG"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/azt/map/aomAztDwell8.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomAztDwellCamp": {
+				"name": "Warrior Camp",
+				"creatures": [
+					[
+						"aomAztSpearman"
+					],
+					[
+						"aomAztCoyote"
+					],
+					[
+						"aomAztOcelotl"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-aztec/aomAztDwellCamp",
+				"sounds": {
+					"ambient": [
+						"LOOPCAMP"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/azt/map/aomAztDwellCamp.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			},
+			"aomAztDwellCellar": {
+				"name": "Pulque Cellar",
+				"creatures": [
+					[
+						"aomAztRabbits"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-aztec/aomAztDwellCellar",
+				"sounds": {
+					"ambient": [
+						"LOOPTAV"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/azt/map/aomAztDwellCellar.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			}
+		}
+	}
+}

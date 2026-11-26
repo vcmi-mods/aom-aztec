@@ -1,0 +1,352 @@
+{
+	"AOM_AZT_EXTRA": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "The flames of %s add %d damage.",
+			"2": "The netherfire of %s adds %d damage.",
+			"3": "%s strike from ambush for %d extra damage.",
+			"4": "%s pounce, dealing %d damage to the enemies around.",
+			"5": "%s burst on death; %d enemy stacks are poisoned.",
+			"6": "%s fall, leaving %d spike traps.",
+			"7": "The corruption trail of %s deals %d damage.",
+			"8": "%s revel on; %d more appear."
+		}
+	},
+	"AOM_AZT_REVEL_HP": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_WALLGUARD": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Wall Guard}\nBuilder Giants guard the\nwalls against siege shots",
+		"valueDescriptions": {
+			"100001": "%s guard the walls; the siege shot of %s fails to break them.",
+			"100002": "%s guard the walls: for %d rounds enemy siege shots cannot break them."
+		},
+		"graphics": {
+			"icon": "aom/azt/abicons/wallGuard.png"
+		}
+	},
+	"AOM_AZT_RAM": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Wall Breaker}\nIn sieges, next to the wall:\nrams the gate, walls, towers",
+		"valueDescriptions": {
+			"100001": "%s ram the wall for %d damage."
+		},
+		"graphics": {
+			"icon": "aom/azt/abicons/ram.png"
+		}
+	},
+	"AOM_AZT_AMBUSH_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_LEAP_MOVED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_IDOL_MOVED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_ASH": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_IDOL": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Living Idol}\nStanding still: shot damage\n+${val}%",
+		"valueDescriptions": {
+			"100001": "%s stand still and the idol blesses them: shot damage +%d%."
+		},
+		"graphics": {
+			"icon": "aom/azt/abicons/idol.png"
+		}
+	},
+	"AOM_AZT_MELTED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Scorched}\nArmor melted: Defense\n-${val}",
+		"valueDescriptions": {
+			"100001": "%s and others, %d stacks, are scorched; their defense drops."
+		},
+		"graphics": {
+			"icon": "aom/azt/abicons/melt.png"
+		}
+	},
+	"AOM_AZT_FEAR": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Intimidated}\nDamage dealt -${val}%",
+		"valueDescriptions": {
+			"100001": "%s and others, %d stacks, are intimidated and deal less damage."
+		},
+		"graphics": {
+			"icon": "aom/azt/abicons/fear.png"
+		}
+	},
+	"AOM_AZT_BLEED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Bleeding}\nTakes ${val} damage at the\nstart of each round",
+		"valueDescriptions": {
+			"100001": "%s and others, %d stacks, start bleeding.",
+			"100002": "%s takes %d bleeding damage, %d perish."
+		},
+		"graphics": {
+			"icon": "aom/azt/abicons/starBlade.png"
+		}
+	},
+	"AOM_AZT_STUNNED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Stunned}\nLoses its next action",
+		"valueDescriptions": {
+			"100001": "%s and others, %d stacks, are stunned."
+		},
+		"graphics": {
+			"icon": "aom/azt/abicons/stun.png"
+		}
+	},
+	"AOM_AZT_CORRUPT": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Corruption}\nOn death ${val}% of its\nhealth rises as Ash Wraiths",
+		"valueDescriptions": {
+			"100001": "%s and others, %d stacks, are corrupted.",
+			"100002": "%d %s rise from the ashes."
+		},
+		"graphics": {
+			"icon": "aom/azt/abicons/torch.png"
+		}
+	},
+	"AOM_AZT_GOD": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_RELIC": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_RELIC_ARMOR": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_SNAKE_GONE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_SITE": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "The sacred agave heals %d stacks for %d health each.",
+			"2": "Water from the Pillar of Tlaloc strikes %s for %d damage, %d perish.",
+			"3": "%s step out of the site and join the battle (%d).",
+			"4": "Lava from the Mictlan Volcano falls on %s for %d damage, %d perish.",
+			"5": "%s take %d damage, %d perish.",
+			"6": "The site crumbles; %d enemy stacks around it take %d damage each."
+		}
+	},
+	"AOM_AZT_BLOODPACT": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "The blood pact ends; all %s die (%d)."
+		}
+	},
+	"AOM_AZT_SLEEP": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "%s wake from their sleep."
+		}
+	},
+	"AOM_AZT_SWALLOW": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "The earth monster spits out %s for %d damage, %d perish."
+		}
+	},
+	"AOM_AZT_PURGE": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "The butterfly purge destroys %d %s."
+		}
+	},
+	"AOM_AZT_MIRROR_SEEN": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "The smoking mirror reflects %s and casts it again."
+		}
+	},
+	"AOM_AZT_SNAKE": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "%d stacks of anacondas burst from the ground, %d each.",
+			"2": "Disturbed, the anacondas burrow back underground.",
+			"3": "The anacondas burrow back underground.",
+			"4": "The obsidian image shatters.",
+			"5": "The Lord of Mictlan returns to the underworld.",
+			"6": "%s follow the Lord of Mictlan back to the underworld."
+		}
+	},
+	"AOM_AZT_SPELLDOT": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "%s burn for %d damage, %d perish.",
+			"2": "%s take %d damage, %d perish."
+		}
+	},
+	"AOM_AZT_GLORY": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_GLORY_LEAD": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_GLORY_RELIC": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_RELIC_EARTH": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_SPEC": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_DESCENT_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_DESCENT_LOCK": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_DESCENT_TURN": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_BACK_EAGLE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_BACK_TLACAELEL": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_BACK_IZTA": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_BACK_POPO": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_BACK_HP": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_DESCENT": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "Descent: %d captives are offered, %s are possessed by their god and become %s (%d) for %d rounds.",
+			"2": "The Descent ends; %s return to their own form.",
+			"3": "The enemy is routed; %d avatar stacks return to their own form.",
+			"4": "Fifth Sun: %d captives in the army, whole army Attack +%d.",
+			"5": "The smoking mirror shows an obsidian image of %s (%d).",
+			"6": "Tailwind: whole army Speed +2 for the first two rounds.",
+			"7": "Descent (first of the battle, no captives needed): %s are possessed by their god and become %s (%d) for %d rounds."
+		}
+	},
+	"AOM_AZT_PROMO": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "Battlefield Promotion: %s become %s (%d).",
+			"2": "%s call up %s (%d)."
+		}
+	},
+	"AOM_AZT_PROMO_READY": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_SCHOOL": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_SUN5": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_TREASURE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_MICTLAN": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "The Gate of the Dead opens: %s (%d) walk out of the underworld, and %d enemy stacks are corrupted by its breath.",
+			"2": "%s and %s follow the Lord of Mictlan out of the underworld."
+		}
+	},
+	"AOM_AZT_ESCORT": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Escort of Captives}\nMarching with captives:\nDefense +${val}",
+		"graphics": {
+			"icon": "aom/azt/abicons/escort.png"
+		},
+		"valueDescriptions": {
+			"100001": "Kamina leads %d captives into battle: whole army Defense +%d."
+		}
+	},
+	"AOM_AZT_NEWFIRE": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "%s have fallen; Kamina lights the New Fire: the other stacks recover %d% of their health."
+		}
+	},
+	"AOM_AZT_NEWFIRE_SEEN": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_CHOMP": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "The axolotl licks the wounds of %s (%d health)."
+		}
+	},
+	"AOM_AZT_SUN_JAGUAR": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_SUN_WIND": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_SUN_FIRERAIN": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_AZT_SUN_WATER": {
+		"hidden": true,
+		"creatureNature": false
+	}
+}

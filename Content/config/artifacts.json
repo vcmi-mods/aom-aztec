@@ -1,0 +1,426 @@
+{
+	"aomAztSunJaguar": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 3000,
+		"text": {
+			"name": "Jaguar Sun Stone",
+			"description": "{Jaguar Sun Stone}\n\nA fragment of a sun stone found in the Jaguar Sun Giant Graveyard; it has no power of its own. Bring it to an Aztec town to set it into the Calendar Stone (the artifact is taken), and your kingdom permanently gains: Aztec troops Attack +1.\nOnce all four sun stones are set, the Fifth Sun rises: weekly growth of level 5-7 dwellings in Aztec towns +1 more.",
+			"event": "When the Giant Progenitor falls, a stone rolls out from under his throne of bones, carved with a curled-up jaguar. This is the Jaguar Sun Stone, a fragment left by the first sun."
+		},
+		"graphics": {
+			"image": "aom/azt/artifacts/backpack/aomAztSunJaguar.png",
+			"scenarioBonus": "aom/azt/artifacts/bonus/aomAztSunJaguar.png",
+			"map": "aom/azt/artifacts/map/aomAztSunJaguar.json"
+		}
+	},
+	"aomAztSunWind": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 3000,
+		"text": {
+			"name": "Wind Sun Stone",
+			"description": "{Wind Sun Stone}\n\nA fragment of a sun stone found in the Wind Sun Monkey Forest; it has no power of its own. Bring it to an Aztec town to set it into the Calendar Stone (the artifact is taken), and your kingdom permanently gains: Aztec troops Speed +1.\nOnce all four sun stones are set, the Fifth Sun rises: weekly growth of level 5-7 dwellings in Aztec towns +1 more.",
+			"event": "The storm dies down and the monkeys scatter into the forest. In the middle of the clearing lies a wind-worn stone carved with the mask of the wind god. You pick up the Wind Sun Stone."
+		},
+		"graphics": {
+			"image": "aom/azt/artifacts/backpack/aomAztSunWind.png",
+			"scenarioBonus": "aom/azt/artifacts/bonus/aomAztSunWind.png",
+			"map": "aom/azt/artifacts/map/aomAztSunWind.json"
+		}
+	},
+	"aomAztSunFireRain": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 3000,
+		"text": {
+			"name": "Fire Rain Sun Stone",
+			"description": "{Fire Rain Sun Stone}\n\nA fragment of a sun stone found in the Fire Rain Sun Scorched Land; it has no power of its own. Bring it to an Aztec town to set it into the Calendar Stone (the artifact is taken), and your kingdom permanently gains: Aztec troops take -25% fire spell damage, Aztec heroes' fire spells deal +10% damage.\nOnce all four sun stones are set, the Fifth Sun rises: weekly growth of level 5-7 dwellings in Aztec towns +1 more.",
+			"event": "The ash on the scorched earth is still warm. From where the Ash King fell you dig out a red-hot stone, and the Fire Rain Sun Stone slowly darkens in your hand."
+		},
+		"graphics": {
+			"image": "aom/azt/artifacts/backpack/aomAztSunFireRain.png",
+			"scenarioBonus": "aom/azt/artifacts/bonus/aomAztSunFireRain.png",
+			"map": "aom/azt/artifacts/map/aomAztSunFireRain.json"
+		}
+	},
+	"aomAztSunWater": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 3000,
+		"text": {
+			"name": "Water Sun Stone",
+			"description": "{Water Sun Stone}\n\nA fragment of a sun stone found in the Water Sun Sunken City; it has no power of its own. Bring it to an Aztec town to set it into the Calendar Stone (the artifact is taken), and your kingdom permanently gains: weekly growth of level 1-4 dwellings in Aztec towns +1.\nOnce all four sun stones are set, the Fifth Sun rises: weekly growth of level 5-7 dwellings in Aztec towns +1 more.",
+			"event": "The water over the sunken city drops a little, and a weed-covered stone appears on top of a temple. You fish out the Water Sun Stone."
+		},
+		"graphics": {
+			"image": "aom/azt/artifacts/backpack/aomAztSunWater.png",
+			"scenarioBonus": "aom/azt/artifacts/bonus/aomAztSunWater.png",
+			"map": "aom/azt/artifacts/map/aomAztSunWater.json"
+		}
+	},
+	"aomAztXiuhcoatl": {
+		"text": {
+			"name": "Xiuhcoatl",
+			"description": "{Xiuhcoatl}\n\nAttack +3, fire spell damage +10%.\n\nPart of the Treasure of Tenochtitlan.",
+			"event": "A serpent-shaped war club inlaid with turquoise lies in the volcanic ash, its jaws still spitting little flames. This is Xiuhcoatl, the fire serpent that Huitzilopochtli held in his hand from the moment he was born."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "RIGHT_HAND",
+		"class": "MAJOR",
+		"value": 9000,
+		"bonuses": {
+			"attack": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"subtype": "attack"
+			},
+			"fire": {
+				"type": "SPELL_DAMAGE",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "fire"
+			}
+		},
+		"graphics": {
+			"image": "aom/azt/artifacts/backpack/aomAztXiuhcoatl.png",
+			"map": "aom/azt/artifacts/map/aomAztXiuhcoatl.json",
+			"scenarioBonus": "aom/azt/artifacts/bonus/aomAztXiuhcoatl.png"
+		}
+	},
+	"aomAztHummingbird": {
+		"text": {
+			"name": "Hummingbird Beak",
+			"description": "{Hummingbird Beak}\n\nMelee damage of your troops +10%.\n\nPart of the Treasure of Tenochtitlan.",
+			"event": "A war helm shaped like a hummingbird's head, its long golden beak sharp as a knife, its feathers turning green and blue in the sun. The name Huitzilopochtli means \"hummingbird of the south\". This is the Hummingbird Beak."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "HEAD",
+		"class": "MAJOR",
+		"value": 8000,
+		"bonuses": {
+			"melee": {
+				"type": "PERCENTAGE_DAMAGE_BOOST",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "damageTypeMelee"
+			}
+		},
+		"graphics": {
+			"image": "aom/azt/artifacts/backpack/aomAztHummingbird.png",
+			"map": "aom/azt/artifacts/map/aomAztHummingbird.json",
+			"scenarioBonus": "aom/azt/artifacts/bonus/aomAztHummingbird.png"
+		}
+	},
+	"aomAztAtlatl": {
+		"text": {
+			"name": "Atlatl of Ehecatl",
+			"description": "{Atlatl of Ehecatl}\n\nRanged damage of your troops +10%.\n\nPart of the Treasure of Tenochtitlan.",
+			"event": "A wooden spear-thrower carved with whirlwinds stands by the road, two feathered darts beside it. You try a throw, and the wind carries the dart far away. This is the atlatl of Ehecatl, god of wind."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MAJOR",
+		"value": 7000,
+		"bonuses": {
+			"ranged": {
+				"type": "PERCENTAGE_DAMAGE_BOOST",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "damageTypeRanged"
+			}
+		},
+		"graphics": {
+			"image": "aom/azt/artifacts/backpack/aomAztAtlatl.png",
+			"map": "aom/azt/artifacts/map/aomAztAtlatl.json",
+			"scenarioBonus": "aom/azt/artifacts/bonus/aomAztAtlatl.png"
+		}
+	},
+	"aomAztWindJewel": {
+		"text": {
+			"name": "Wind Jewel",
+			"description": "{Wind Jewel}\n\nSpeed of your troops +1.\n\nPart of the Treasure of Tenochtitlan.",
+			"event": "A cut conch shell hung on a thin cord; hold it to your ear and you hear the wind howling. The Aztecs call it ehecailacacozcatl, and the Feathered Serpent wears it on his breast. This is the Wind Jewel."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "NECK",
+		"class": "MAJOR",
+		"value": 7000,
+		"bonuses": {
+			"speed": {
+				"type": "STACKS_SPEED",
+				"val": 1,
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"graphics": {
+			"image": "aom/azt/artifacts/backpack/aomAztWindJewel.png",
+			"map": "aom/azt/artifacts/map/aomAztWindJewel.json",
+			"scenarioBonus": "aom/azt/artifacts/bonus/aomAztWindJewel.png"
+		}
+	},
+	"aomAztXocolatl": {
+		"text": {
+			"name": "Xocolatl",
+			"description": "{Xocolatl}\n\nHealth of your troops +2.\n\nPart of the Treasure of Tenochtitlan.",
+			"event": "A painted clay cup brimming with frothy cocoa, cocoa beans and vanilla flowers beside it. Only nobles and brave warriors may drink it, and those who do never tire in battle. This is xocolatl."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4000,
+		"bonuses": {
+			"hp": {
+				"type": "STACK_HEALTH",
+				"val": 2,
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"graphics": {
+			"image": "aom/azt/artifacts/backpack/aomAztXocolatl.png",
+			"map": "aom/azt/artifacts/map/aomAztXocolatl.json",
+			"scenarioBonus": "aom/azt/artifacts/bonus/aomAztXocolatl.png"
+		}
+	},
+	"aomAztMaguey": {
+		"text": {
+			"name": "Mayahuel's Maguey",
+			"description": "{Mayahuel's Maguey}\n\nMorale of your troops +1.\n\nPart of the Treasure of Tenochtitlan.",
+			"event": "A flowering maguey in a pot, with a gourd of agave wine hanging beside it. The wine of Mayahuel, goddess of the maguey, makes even the most timid soldier charge ahead. This is Mayahuel's Maguey."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4000,
+		"bonuses": {
+			"morale": {
+				"type": "MORALE",
+				"val": 1,
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"graphics": {
+			"image": "aom/azt/artifacts/backpack/aomAztMaguey.png",
+			"map": "aom/azt/artifacts/map/aomAztMaguey.json",
+			"scenarioBonus": "aom/azt/artifacts/bonus/aomAztMaguey.png"
+		}
+	},
+	"aomAztBoneShards": {
+		"text": {
+			"name": "Bones of Mictlan",
+			"description": "{Bones of Mictlan}\n\nCapture of Aztec heroes +5%.\n\nPart of the Treasure of Tenochtitlan.",
+			"event": "A bundle of white bone shards tied with red cord, glowing faintly blue in the dark. Legend says the Feathered Serpent stole these bones from Mictlan and made the people of the Fifth Sun from them. These are the Bones of Mictlan."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "RING",
+		"class": "MAJOR",
+		"value": 6000,
+		"bonuses": {
+			"capture": {
+				"type": "UNDEAD_RAISE_PERCENTAGE",
+				"val": 5,
+				"valueType": "BASE_NUMBER",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"parameters": [
+							"IMPROVED_NECROMANCY",
+							"aomAztCaptive"
+						]
+					}
+				]
+			}
+		},
+		"graphics": {
+			"image": "aom/azt/artifacts/backpack/aomAztBoneShards.png",
+			"map": "aom/azt/artifacts/map/aomAztBoneShards.json",
+			"scenarioBonus": "aom/azt/artifacts/bonus/aomAztBoneShards.png"
+		}
+	},
+	"aomAztTzompantli": {
+		"text": {
+			"name": "Huey Tzompantli",
+			"description": "{Huey Tzompantli}\n\nDefense +3, enemy troops morale -1.\n\nPart of the Treasure of Tenochtitlan.",
+			"event": "A breastplate made from a skull rack, rows of carved stone skulls glaring at you. Enemies who see it from afar go weak at the knees. This is the Huey Tzompantli."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "TORSO",
+		"class": "MAJOR",
+		"value": 8000,
+		"bonuses": {
+			"defence": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"subtype": "defence"
+			},
+			"fear": {
+				"type": "MORALE",
+				"val": -1,
+				"valueType": "BASE_NUMBER",
+				"propagator": "BATTLE_WIDE",
+				"propagationUpdater": "BONUS_OWNER_UPDATER",
+				"limiters": [
+					"OPPOSITE_SIDE"
+				],
+				"description": "Enemy holds the Huey Tzompantli: -1"
+			}
+		},
+		"graphics": {
+			"image": "aom/azt/artifacts/backpack/aomAztTzompantli.png",
+			"map": "aom/azt/artifacts/map/aomAztTzompantli.json",
+			"scenarioBonus": "aom/azt/artifacts/bonus/aomAztTzompantli.png"
+		}
+	},
+	"aomAztTenochTreasure": {
+		"text": {
+			"name": "Treasure of Tenochtitlan",
+			"description": "{Treasure of Tenochtitlan}\n\nAttack +3, Defense +3; your troops deal +10% melee and ranged damage, Speed +1, health +2, morale +1; enemy troops morale -1; fire spell damage +10%.\nFlower War: capture +20% more (in total), Descents cost 25% fewer captives, avatars fight 1 more round.\n\nCombined from Xiuhcoatl, Hummingbird Beak, Atlatl of Ehecatl, Wind Jewel, Xocolatl, Mayahuel's Maguey, Bones of Mictlan and Huey Tzompantli.\n(The parts are consumed when combined)",
+			"event": "The eight relics form a circle before you; turquoise, feathers and gold flare up together and merge into a golden sun crown set with a jade mask. Far away you seem to hear the drums of the Templo Mayor. You have the Treasure of Tenochtitlan."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "RELIC",
+		"value": 70000,
+		"components": [
+			"aomAztXiuhcoatl",
+			"aomAztHummingbird",
+			"aomAztAtlatl",
+			"aomAztWindJewel",
+			"aomAztXocolatl",
+			"aomAztMaguey",
+			"aomAztBoneShards",
+			"aomAztTzompantli"
+		],
+		"fusedComponents": true,
+		"bonuses": {
+			"Xiuhcoatl_attack": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"subtype": "attack"
+			},
+			"Xiuhcoatl_fire": {
+				"type": "SPELL_DAMAGE",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "fire"
+			},
+			"Hummingbird_melee": {
+				"type": "PERCENTAGE_DAMAGE_BOOST",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "damageTypeMelee"
+			},
+			"Atlatl_ranged": {
+				"type": "PERCENTAGE_DAMAGE_BOOST",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"subtype": "damageTypeRanged"
+			},
+			"WindJewel_speed": {
+				"type": "STACKS_SPEED",
+				"val": 1,
+				"valueType": "BASE_NUMBER"
+			},
+			"Xocolatl_hp": {
+				"type": "STACK_HEALTH",
+				"val": 2,
+				"valueType": "BASE_NUMBER"
+			},
+			"Maguey_morale": {
+				"type": "MORALE",
+				"val": 1,
+				"valueType": "BASE_NUMBER"
+			},
+			"BoneShards_capture": {
+				"type": "UNDEAD_RAISE_PERCENTAGE",
+				"val": 5,
+				"valueType": "BASE_NUMBER",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"parameters": [
+							"IMPROVED_NECROMANCY",
+							"aomAztCaptive"
+						]
+					}
+				]
+			},
+			"Tzompantli_defence": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"subtype": "defence"
+			},
+			"Tzompantli_fear": {
+				"type": "MORALE",
+				"val": -1,
+				"valueType": "BASE_NUMBER",
+				"propagator": "BATTLE_WIDE",
+				"propagationUpdater": "BONUS_OWNER_UPDATER",
+				"limiters": [
+					"OPPOSITE_SIDE"
+				],
+				"description": "Enemy holds the Treasure of Tenochtitlan: -1"
+			},
+			"capture": {
+				"type": "UNDEAD_RAISE_PERCENTAGE",
+				"val": 15,
+				"valueType": "BASE_NUMBER",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"parameters": [
+							"IMPROVED_NECROMANCY",
+							"aomAztCaptive"
+						]
+					}
+				],
+				"stacking": "aomAztTreasureCapture"
+			},
+			"descent": {
+				"type": "AOM_AZT_TREASURE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"stacking": "aomAztTreasure"
+			}
+		},
+		"graphics": {
+			"image": "aom/azt/artifacts/backpack/aomAztTenochTreasure.png",
+			"map": "aom/azt/artifacts/map/aomAztTenochTreasure.json",
+			"scenarioBonus": "aom/azt/artifacts/bonus/aomAztTenochTreasure.png"
+		}
+	}
+}

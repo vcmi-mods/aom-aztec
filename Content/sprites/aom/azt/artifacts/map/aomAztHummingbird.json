@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/azt/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomAztHummingbird_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomAztHummingbird_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomAztHummingbird_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomAztHummingbird_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomAztHummingbird_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomAztHummingbird_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomAztHummingbird_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomAztHummingbird_7.png"
+		}
+	]
+}

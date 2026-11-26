@@ -1,0 +1,9 @@
+{
+	"basepath": "aom/azt/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "ship_00.png"
+		}
+	]
+}

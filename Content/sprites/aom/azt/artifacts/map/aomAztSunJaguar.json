@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/azt/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomAztSunJaguar_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomAztSunJaguar_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomAztSunJaguar_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomAztSunJaguar_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomAztSunJaguar_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomAztSunJaguar_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomAztSunJaguar_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomAztSunJaguar_7.png"
+		}
+	]
+}

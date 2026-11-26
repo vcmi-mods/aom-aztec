@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/azt/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomAztTzompantli_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomAztTzompantli_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomAztTzompantli_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomAztTzompantli_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomAztTzompantli_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomAztTzompantli_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomAztTzompantli_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomAztTzompantli_7.png"
+		}
+	]
+}

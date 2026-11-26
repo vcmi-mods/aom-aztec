@@ -1,0 +1,272 @@
+{
+	"aomAztSunClass": {
+		"name": "Sun Warrior",
+		"faction": "aomAztec",
+		"affinity": "might",
+		"commander": "aomAztCommander",
+		"primarySkills": {
+			"attack": 2,
+			"defence": 2,
+			"spellpower": 1,
+			"knowledge": 1
+		},
+		"lowLevelChance": {
+			"attack": 40,
+			"defence": 35,
+			"spellpower": 12,
+			"knowledge": 13
+		},
+		"highLevelChance": {
+			"attack": 30,
+			"defence": 30,
+			"spellpower": 20,
+			"knowledge": 20
+		},
+		"secondarySkills": {
+			"pathfinding": 4,
+			"archery": 5,
+			"logistics": 5,
+			"scouting": 4,
+			"diplomacy": 4,
+			"navigation": 8,
+			"leadership": 10,
+			"wisdom": 3,
+			"mysticism": 2,
+			"luck": 3,
+			"ballistics": 8,
+			"eagleEye": 2,
+			"necromancy": 0,
+			"estates": 6,
+			"fireMagic": 1,
+			"airMagic": 3,
+			"waterMagic": 4,
+			"earthMagic": 2,
+			"scholar": 1,
+			"tactics": 7,
+			"artillery": 5,
+			"learning": 4,
+			"offence": 7,
+			"armorer": 5,
+			"intelligence": 1,
+			"sorcery": 1,
+			"resistance": 5,
+			"firstAid": 2,
+			"aomAztGlory": 10,
+			"aomAztRelic": 10
+		},
+		"defaultTavern": 5,
+		"tavern": {
+			"castle": 5,
+			"rampart": 5,
+			"tower": 5,
+			"inferno": 5,
+			"necropolis": 5,
+			"dungeon": 5,
+			"stronghold": 5,
+			"fortress": 5,
+			"conflux": 5,
+			"aomAztec": 6
+		},
+		"animation": {
+			"battle": {
+				"male": "aom/azt/heroes/sun/battle.json",
+				"female": "aom/azt/heroes/sun_f/battle.json"
+			}
+		},
+		"mapObject": {
+			"templates": {
+				"normal": {
+					"animation": "aom/azt/heroes/sun/map.json"
+				},
+				"female": {
+					"animation": "aom/azt/heroes/sun_f/map.json"
+				}
+			},
+			"filters": {
+				"female": {
+					"female": true
+				}
+			}
+		}
+	},
+	"aomAztSmokeClass": {
+		"name": "Smoke Sorcerer",
+		"faction": "aomAztec",
+		"affinity": "magic",
+		"commander": "aomAztCommander",
+		"primarySkills": {
+			"attack": 0,
+			"defence": 1,
+			"spellpower": 2,
+			"knowledge": 2
+		},
+		"lowLevelChance": {
+			"attack": 10,
+			"defence": 15,
+			"spellpower": 45,
+			"knowledge": 30
+		},
+		"highLevelChance": {
+			"attack": 20,
+			"defence": 20,
+			"spellpower": 30,
+			"knowledge": 30
+		},
+		"secondarySkills": {
+			"pathfinding": 5,
+			"archery": 5,
+			"logistics": 5,
+			"scouting": 2,
+			"diplomacy": 4,
+			"navigation": 2,
+			"leadership": 2,
+			"wisdom": 8,
+			"mysticism": 6,
+			"luck": 9,
+			"ballistics": 4,
+			"eagleEye": 7,
+			"necromancy": 0,
+			"estates": 3,
+			"fireMagic": 1,
+			"airMagic": 2,
+			"waterMagic": 4,
+			"earthMagic": 4,
+			"scholar": 8,
+			"tactics": 1,
+			"artillery": 1,
+			"learning": 4,
+			"offence": 1,
+			"armorer": 3,
+			"intelligence": 7,
+			"sorcery": 6,
+			"resistance": 1,
+			"firstAid": 7,
+			"aomAztGlory": 10,
+			"aomAztRelic": 10
+		},
+		"defaultTavern": 5,
+		"tavern": {
+			"castle": 5,
+			"rampart": 5,
+			"tower": 5,
+			"inferno": 5,
+			"necropolis": 5,
+			"dungeon": 5,
+			"stronghold": 5,
+			"fortress": 5,
+			"conflux": 5,
+			"aomAztec": 6
+		},
+		"animation": {
+			"battle": {
+				"male": "aom/azt/heroes/smoke/battle.json",
+				"female": "aom/azt/heroes/smoke_f/battle.json"
+			}
+		},
+		"mapObject": {
+			"templates": {
+				"normal": {
+					"animation": "aom/azt/heroes/smoke/map.json"
+				},
+				"female": {
+					"animation": "aom/azt/heroes/smoke_f/map.json"
+				}
+			},
+			"filters": {
+				"female": {
+					"female": true
+				}
+			}
+		}
+	},
+	"aomAztFeatherClass": {
+		"name": "Feather Priest",
+		"faction": "aomAztec",
+		"affinity": "magic",
+		"commander": "aomAztCommander",
+		"primarySkills": {
+			"attack": 1,
+			"defence": 0,
+			"spellpower": 2,
+			"knowledge": 2
+		},
+		"lowLevelChance": {
+			"attack": 15,
+			"defence": 15,
+			"spellpower": 35,
+			"knowledge": 35
+		},
+		"highLevelChance": {
+			"attack": 20,
+			"defence": 20,
+			"spellpower": 30,
+			"knowledge": 30
+		},
+		"secondarySkills": {
+			"pathfinding": 2,
+			"archery": 3,
+			"logistics": 4,
+			"scouting": 3,
+			"diplomacy": 7,
+			"navigation": 5,
+			"leadership": 2,
+			"wisdom": 7,
+			"mysticism": 4,
+			"luck": 5,
+			"ballistics": 4,
+			"eagleEye": 6,
+			"necromancy": 0,
+			"estates": 3,
+			"fireMagic": 2,
+			"airMagic": 4,
+			"waterMagic": 4,
+			"earthMagic": 3,
+			"scholar": 6,
+			"tactics": 2,
+			"artillery": 2,
+			"learning": 4,
+			"offence": 4,
+			"armorer": 3,
+			"intelligence": 6,
+			"sorcery": 5,
+			"resistance": 2,
+			"firstAid": 10,
+			"aomAztGlory": 10,
+			"aomAztRelic": 10
+		},
+		"defaultTavern": 5,
+		"tavern": {
+			"castle": 5,
+			"rampart": 5,
+			"tower": 5,
+			"inferno": 5,
+			"necropolis": 5,
+			"dungeon": 5,
+			"stronghold": 5,
+			"fortress": 5,
+			"conflux": 5,
+			"aomAztec": 6
+		},
+		"animation": {
+			"battle": {
+				"male": "aom/azt/heroes/feather/battle.json",
+				"female": "aom/azt/heroes/feather_f/battle.json"
+			}
+		},
+		"mapObject": {
+			"templates": {
+				"normal": {
+					"animation": "aom/azt/heroes/feather/map.json"
+				},
+				"female": {
+					"animation": "aom/azt/heroes/feather_f/map.json"
+				}
+			},
+			"filters": {
+				"female": {
+					"female": true
+				}
+			}
+		}
+	}
+}

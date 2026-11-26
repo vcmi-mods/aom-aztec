@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/azt/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomAztTenochTreasure_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomAztTenochTreasure_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomAztTenochTreasure_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomAztTenochTreasure_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomAztTenochTreasure_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomAztTenochTreasure_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomAztTenochTreasure_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomAztTenochTreasure_7.png"
+		}
+	]
+}

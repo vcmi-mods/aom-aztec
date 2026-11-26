@@ -1,0 +1,2048 @@
+{
+	"aomAztRamStrike": {
+		"targetType": "NO_TARGET",
+		"type": "ability",
+		"name": "Breach Strike",
+		"school": {},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"animation": {},
+		"targetCondition": {},
+		"gainChance": {},
+		"graphics": {
+			"iconBook": "aom/azt/spells/aomAztRamStrike_book",
+			"iconScroll": "aom/azt/spells/aomAztRamStrike_scroll",
+			"iconScenarioBonus": "aom/azt/spells/aomAztRamStrike_bonus",
+			"iconEffect": "aom/azt/spells/aomAztRamStrike_effect",
+			"iconImmune": "aom/azt/spells/aomAztRamStrike_effect"
+		},
+		"sounds": {
+			"cast": "aom/azt/aomAztOtomi_attack.wav"
+		},
+		"levels": {
+			"base": {
+				"description": "{Breach Strike}\n\nIn sieges, next to the wall, rams the wall beside it.",
+				"battleEffects": {
+					"ram": {
+						"type": "aomAztRam"
+					}
+				},
+				"power": 0,
+				"cost": 0,
+				"range": "X"
+			},
+			"none": {},
+			"basic": {
+				"description": "{Breach Strike}\n\nIn sieges, next to the wall, rams the gate or wall beside it (the gate first).",
+				"battleEffects": {
+					"ram": {
+						"type": "aomAztRam",
+						"canAttackGate": true
+					}
+				}
+			},
+			"advanced": {
+				"description": "{Breach Strike}\n\nIn sieges, next to the wall, rams the gate, wall or tower beside it (the gate first).",
+				"battleEffects": {
+					"ram": {
+						"type": "aomAztRam",
+						"canAttackGate": true,
+						"canAttackTowers": true
+					}
+				}
+			},
+			"expert": {
+				"description": "{Breach Strike}\n\nIn sieges, next to the wall, rams the gate, wall, tower or keep beside it (the gate first).",
+				"battleEffects": {
+					"ram": {
+						"type": "aomAztRam",
+						"canAttackGate": true,
+						"canAttackTowers": true,
+						"canAttackKeep": true
+					}
+				}
+			}
+		},
+		"flags": {
+			"nonMagical": true,
+			"indifferent": true,
+			"special": true
+		}
+	},
+	"aomAztSpikeTrigger": {
+		"targetType": "CREATURE",
+		"type": "combat",
+		"name": "Spike Trap",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 10,
+		"gainChance": {},
+		"animation": {
+			"hit": [
+				"aom/azt/fx/obSpikesHit.json"
+			]
+		},
+		"sounds": {
+			"cast": ""
+		},
+		"levels": {
+			"base": {
+				"power": 10,
+				"range": "0",
+				"description": "",
+				"cost": 0,
+				"battleEffects": {
+					"directDamage": {
+						"type": "damage"
+					}
+				},
+				"targetModifier": {
+					"smart": false
+				}
+			},
+			"none": {
+				"power": 10
+			},
+			"basic": {
+				"power": 10
+			},
+			"advanced": {
+				"power": 10
+			},
+			"expert": {
+				"power": 10
+			}
+		},
+		"flags": {
+			"damage": true,
+			"negative": true,
+			"special": true
+		},
+		"targetCondition": {}
+	},
+	"aomAztSpikeTrap": {
+		"targetType": "NO_TARGET",
+		"type": "combat",
+		"name": "Spike Trap",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"gainChance": {},
+		"animation": {},
+		"sounds": {
+			"cast": ""
+		},
+		"levels": {
+			"base": {
+				"power": 0,
+				"range": "X",
+				"description": "",
+				"cost": 0
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		},
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"targetCondition": {}
+	},
+	"aomAztBloodPact": {
+		"type": "combat",
+		"name": "Blood Pact",
+		"targetType": "CREATURE",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": true,
+			"water": false
+		},
+		"level": 3,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute",
+				"bonus.UNDEAD": "absolute",
+				"bonus.NON_LIVING": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/azt/fx/spBloodPact"
+			]
+		},
+		"sounds": {
+			"cast": "aom/azt/sp_aomAztBloodPact.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/azt/spells/aomAztBloodPact_book",
+			"iconScroll": "aom/azt/spells/aomAztBloodPact_scroll",
+			"iconScenarioBonus": "aom/azt/spells/aomAztBloodPact_bonus",
+			"iconEffect": "aom/azt/spells/aomAztBloodPact_effect",
+			"iconImmune": "aom/azt/spells/aomAztBloodPact_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"pact": {
+						"type": "aomAztTimed",
+						"bonus": {
+							"meleeD": {
+								"type": "PERCENTAGE_DAMAGE_BOOST",
+								"val": 100,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeMelee",
+								"turns": 4
+							},
+							"rangedD": {
+								"type": "PERCENTAGE_DAMAGE_BOOST",
+								"val": 100,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeRanged",
+								"turns": 4
+							},
+							"hp": {
+								"type": "STACK_HEALTH",
+								"val": 100,
+								"duration": "N_TURNS",
+								"valueType": "PERCENT_TO_BASE",
+								"turns": 4
+							},
+							"spd": {
+								"type": "STACKS_SPEED",
+								"val": 2,
+								"duration": "N_TURNS",
+								"turns": 4
+							},
+							"pact": {
+								"type": "COMBAT_EVENT_TRIGGER",
+								"subtype": "aomAztBloodPact",
+								"val": 1,
+								"duration": "ONE_BATTLE",
+								"stacking": "aomAztBloodPact",
+								"addInfo": {
+									"left": 3
+								}
+							}
+						},
+						"gods": [
+							1
+						],
+						"trialSelfVeto": 0.6
+					}
+				}
+			},
+			"none": {
+				"description": "{Blood Pact}\n\nOne of your stacks makes a blood pact with Huitzilopochtli: damage and health doubled, Speed +2, for 3 rounds; when the pact ends the whole stack dies.\n{Affinity}: Heroes whose major god is Huitzilopochtli: lasts one round longer.",
+				"cost": 15,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Blood Pact}\n\nOne of your stacks makes a blood pact with Huitzilopochtli: damage and health doubled, Speed +2, for 3 rounds; when the pact ends the whole stack dies.\n{Affinity}: Heroes whose major god is Huitzilopochtli: lasts one round longer.",
+				"cost": 12,
+				"power": 0
+			},
+			"advanced": {
+				"battleEffects": {
+					"pact": {
+						"bonus": {
+							"meleeD": {
+								"type": "PERCENTAGE_DAMAGE_BOOST",
+								"val": 100,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeMelee",
+								"turns": 4
+							},
+							"rangedD": {
+								"type": "PERCENTAGE_DAMAGE_BOOST",
+								"val": 100,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeRanged",
+								"turns": 4
+							},
+							"hp": {
+								"type": "STACK_HEALTH",
+								"val": 100,
+								"duration": "N_TURNS",
+								"valueType": "PERCENT_TO_BASE",
+								"turns": 4
+							},
+							"spd": {
+								"type": "STACKS_SPEED",
+								"val": 3,
+								"duration": "N_TURNS",
+								"turns": 4
+							},
+							"pact": {
+								"type": "COMBAT_EVENT_TRIGGER",
+								"subtype": "aomAztBloodPact",
+								"val": 1,
+								"duration": "ONE_BATTLE",
+								"stacking": "aomAztBloodPact",
+								"addInfo": {
+									"left": 3
+								}
+							}
+						},
+						"trialSelfVeto": 0.6
+					}
+				},
+				"description": "{Advanced Blood Pact}\n\nOne of your stacks makes a blood pact with Huitzilopochtli: damage and health doubled, Speed +3, for 3 rounds; when the pact ends the whole stack dies.\n{Affinity}: Heroes whose major god is Huitzilopochtli: lasts one round longer.",
+				"cost": 12,
+				"power": 0
+			},
+			"expert": {
+				"battleEffects": {
+					"pact": {
+						"bonus": {
+							"meleeD": {
+								"type": "PERCENTAGE_DAMAGE_BOOST",
+								"val": 100,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeMelee",
+								"turns": 5
+							},
+							"rangedD": {
+								"type": "PERCENTAGE_DAMAGE_BOOST",
+								"val": 100,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeRanged",
+								"turns": 5
+							},
+							"hp": {
+								"type": "STACK_HEALTH",
+								"val": 100,
+								"duration": "N_TURNS",
+								"valueType": "PERCENT_TO_BASE",
+								"turns": 5
+							},
+							"spd": {
+								"type": "STACKS_SPEED",
+								"val": 3,
+								"duration": "N_TURNS",
+								"turns": 5
+							},
+							"pact": {
+								"type": "COMBAT_EVENT_TRIGGER",
+								"subtype": "aomAztBloodPact",
+								"val": 1,
+								"duration": "ONE_BATTLE",
+								"stacking": "aomAztBloodPact",
+								"addInfo": {
+									"left": 4
+								}
+							}
+						},
+						"trialSelfVeto": 0.6
+					}
+				},
+				"description": "{Expert Blood Pact}\n\nOne of your stacks makes a blood pact with Huitzilopochtli: damage and health doubled, Speed +3, for 4 rounds; when the pact ends the whole stack dies.\n{Affinity}: Heroes whose major god is Huitzilopochtli: lasts one round longer.",
+				"cost": 12,
+				"power": 0
+			}
+		}
+	},
+	"aomAztTailwind": {
+		"type": "combat",
+		"name": "Tailwind",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": true,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 2,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/azt/fx/spTailwind"
+			]
+		},
+		"sounds": {
+			"cast": "aom/azt/sp_aomAztTailwind.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/azt/spells/aomAztTailwind_book",
+			"iconScroll": "aom/azt/spells/aomAztTailwind_scroll",
+			"iconScenarioBonus": "aom/azt/spells/aomAztTailwind_bonus",
+			"iconEffect": "aom/azt/spells/aomAztTailwind_effect",
+			"iconImmune": "aom/azt/spells/aomAztTailwind_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"wind": {
+						"type": "aomAztTimed",
+						"bonus": {
+							"spd": {
+								"type": "STACKS_SPEED",
+								"val": 2,
+								"duration": "N_TURNS"
+							}
+						},
+						"gods": [
+							3
+						],
+						"mass": "own",
+						"noScale": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Tailwind}\n\nQuetzalcoatl's tailwind sweeps the battlefield: all your troops Speed +2, for as many rounds as the hero's Power.\n{Affinity}: Heroes whose major god is Quetzalcoatl: lasts one round longer.",
+				"cost": 10,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Tailwind}\n\nQuetzalcoatl's tailwind sweeps the battlefield: all your troops Speed +2, for as many rounds as the hero's Power.\n{Affinity}: Heroes whose major god is Quetzalcoatl: lasts one round longer.",
+				"cost": 8,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced Tailwind}\n\nQuetzalcoatl's tailwind sweeps the battlefield: all your troops Speed +2, for as many rounds as the hero's Power.\n{Affinity}: Heroes whose major god is Quetzalcoatl: lasts one round longer.",
+				"cost": 8,
+				"power": 0
+			},
+			"expert": {
+				"battleEffects": {
+					"wind": {
+						"bonus": {
+							"spd": {
+								"type": "STACKS_SPEED",
+								"val": 3,
+								"duration": "N_TURNS"
+							}
+						}
+					}
+				},
+				"description": "{Expert Tailwind}\n\nQuetzalcoatl's tailwind sweeps the battlefield: all your troops Speed +3, for as many rounds as the hero's Power.\n{Affinity}: Heroes whose major god is Quetzalcoatl: lasts one round longer.",
+				"cost": 8,
+				"power": 0
+			}
+		}
+	},
+	"aomAztMirror": {
+		"type": "combat",
+		"name": "Smoking Mirror",
+		"targetType": "CREATURE",
+		"school": {
+			"air": true,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 3,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"animation": {
+			"affect": [
+				"aom/azt/fx/spMirror"
+			]
+		},
+		"sounds": {
+			"cast": "aom/azt/sp_aomAztMirror.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/azt/spells/aomAztMirror_book",
+			"iconScroll": "aom/azt/spells/aomAztMirror_scroll",
+			"iconScenarioBonus": "aom/azt/spells/aomAztMirror_bonus",
+			"iconEffect": "aom/azt/spells/aomAztMirror_effect",
+			"iconImmune": "aom/azt/spells/aomAztMirror_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"mirror": {
+						"type": "aomAztMirror",
+						"gods": [
+							2
+						]
+					}
+				}
+			},
+			"none": {
+				"description": "{Smoking Mirror}\n\nTezcatlipoca's obsidian mirror reflects the last spell the enemy hero cast in this battle and casts it once more at unskilled level: a positive spell on one of your stacks, a negative or damage spell on an enemy stack.\n{Affinity}: Heroes whose major god is Tezcatlipoca: a reflected damage spell deals +25% damage, other spells last one round longer.",
+				"cost": 15,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Smoking Mirror}\n\nTezcatlipoca's obsidian mirror reflects the last spell the enemy hero cast in this battle and casts it once more at Basic level: a positive spell on one of your stacks, a negative or damage spell on an enemy stack.\n{Affinity}: Heroes whose major god is Tezcatlipoca: a reflected damage spell deals +25% damage, other spells last one round longer.",
+				"cost": 12,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced Smoking Mirror}\n\nTezcatlipoca's obsidian mirror reflects the last spell the enemy hero cast in this battle and casts it once more at Advanced level: a positive spell on one of your stacks, a negative or damage spell on an enemy stack.\n{Affinity}: Heroes whose major god is Tezcatlipoca: a reflected damage spell deals +25% damage, other spells last one round longer.",
+				"cost": 12,
+				"power": 0
+			},
+			"expert": {
+				"description": "{Expert Smoking Mirror}\n\nTezcatlipoca's obsidian mirror reflects the last spell the enemy hero cast in this battle and casts it once more at Expert level: a positive spell on one of your stacks, a negative or damage spell on an enemy stack.\n{Affinity}: Heroes whose major god is Tezcatlipoca: a reflected damage spell deals +25% damage, other spells last one round longer.",
+				"cost": 12,
+				"power": 0
+			}
+		}
+	},
+	"aomAztLullaby": {
+		"type": "combat",
+		"name": "Coyote Lullaby",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": true
+		},
+		"level": 3,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"negative": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/azt/fx/spLullaby"
+			]
+		},
+		"sounds": {
+			"cast": "aom/azt/sp_aomAztLullaby.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/azt/spells/aomAztLullaby_book",
+			"iconScroll": "aom/azt/spells/aomAztLullaby_scroll",
+			"iconScenarioBonus": "aom/azt/spells/aomAztLullaby_bonus",
+			"iconEffect": "aom/azt/spells/aomAztLullaby_effect",
+			"iconImmune": "aom/azt/spells/aomAztLullaby_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0-1",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"sleep": {
+						"type": "aomAztTimed",
+						"bonus": {
+							"na": {
+								"type": "NOT_ACTIVE",
+								"val": 0,
+								"duration": "N_TURNS",
+								"subtype": "aomAztLullaby",
+								"turns": 2,
+								"stacking": "aomAztSleep"
+							},
+							"nr": {
+								"type": "NO_RETALIATION",
+								"val": 0,
+								"duration": "N_TURNS",
+								"turns": 2,
+								"stacking": "aomAztSleep"
+							},
+							"wake": {
+								"type": "COMBAT_EVENT_TRIGGER",
+								"val": 1,
+								"duration": "N_TURNS",
+								"subtype": "aomAztSleep",
+								"turns": 2,
+								"stacking": "aomAztSleep"
+							}
+						},
+						"gods": [
+							2,
+							3
+						],
+						"noScale": true,
+						"trialRatio": 0.12,
+						"filter": "sleepable"
+					}
+				}
+			},
+			"none": {
+				"description": "{Coyote Lullaby}\n\nHuehuecoyotl plays a lullaby: enemies on the target hex and the ring around it fall asleep for 2 rounds, unable to act or retaliate; an attack or a damage spell wakes them.\n{Affinity}: Heroes whose major god is Tezcatlipoca or Quetzalcoatl: lasts one round longer.",
+				"cost": 15,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Coyote Lullaby}\n\nHuehuecoyotl plays a lullaby: enemies on the target hex and the ring around it fall asleep for 2 rounds, unable to act or retaliate; an attack or a damage spell wakes them.\n{Affinity}: Heroes whose major god is Tezcatlipoca or Quetzalcoatl: lasts one round longer.",
+				"cost": 12,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced Coyote Lullaby}\n\nHuehuecoyotl plays a lullaby: enemies on the target hex and the ring around it fall asleep for 2 rounds, unable to act or retaliate; an attack or a damage spell wakes them.\n{Affinity}: Heroes whose major god is Tezcatlipoca or Quetzalcoatl: lasts one round longer.",
+				"cost": 12,
+				"power": 0
+			},
+			"expert": {
+				"range": "0-2",
+				"description": "{Expert Coyote Lullaby}\n\nHuehuecoyotl plays a lullaby: enemies on the target hex and two rings around it fall asleep for 2 rounds, unable to act or retaliate; an attack or a damage spell wakes them.\n{Affinity}: Heroes whose major god is Tezcatlipoca or Quetzalcoatl: lasts one round longer.",
+				"cost": 12,
+				"power": 0
+			}
+		}
+	},
+	"aomAztNest": {
+		"type": "combat",
+		"name": "Scorpion Nest",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 4,
+		"power": 10,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/azt/sp_aomAztNest.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/azt/spells/aomAztNest_book",
+			"iconScroll": "aom/azt/spells/aomAztNest_scroll",
+			"iconScenarioBonus": "aom/azt/spells/aomAztNest_bonus",
+			"iconEffect": "aom/azt/spells/aomAztNest_effect",
+			"iconImmune": "aom/azt/spells/aomAztNest_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"clearAffected": true
+				},
+				"battleEffects": {
+					"obstacle": {
+						"type": "aomAztObstacle",
+						"hidden": false,
+						"passable": false,
+						"trap": false,
+						"turnsRemaining": 3,
+						"gods": [
+							1,
+							2
+						],
+						"attacker": {
+							"animation": "aom/azt/fx/obNest",
+							"appearAnimation": "aom/azt/fx/obNestIn",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							],
+							"removalAnimation": "aom/azt/fx/stTransition"
+						},
+						"defender": {
+							"animation": "aom/azt/fx/obNest",
+							"appearAnimation": "aom/azt/fx/obNestIn",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							],
+							"removalAnimation": "aom/azt/fx/stTransition"
+						}
+					},
+					"site": {
+						"type": "aomAztSiteEffect",
+						"kind": "nest",
+						"factor": 1,
+						"turns": 3,
+						"gods": [
+							1,
+							2
+						],
+						"animation": "aom/azt/fx/spNestSpawn.json",
+						"creature": "aom-aztec:aomAztScorpion"
+					}
+				}
+			},
+			"none": {
+				"description": "{Scorpion Nest}\n\nAn infested nest is placed on the target empty hex (takes one hex, blocks movement) for 3 rounds: at the start of each round a stack of Emperor Scorpions hatches beside it to fight for you, total health (Power x10 + 10), for the rest of the battle.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Tezcatlipoca: 25% more summoned, lasts one round longer.",
+				"cost": 20,
+				"power": 10
+			},
+			"basic": {
+				"description": "{Basic Scorpion Nest}\n\nAn infested nest is placed on the target empty hex (takes one hex, blocks movement) for 3 rounds: at the start of each round a stack of Emperor Scorpions hatches beside it to fight for you, total health (Power x10 + 10), for the rest of the battle.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Tezcatlipoca: 25% more summoned, lasts one round longer.",
+				"cost": 16,
+				"power": 10
+			},
+			"advanced": {
+				"description": "{Advanced Scorpion Nest}\n\nAn infested nest is placed on the target empty hex (takes one hex, blocks movement) for 3 rounds: at the start of each round a stack of Emperor Scorpions hatches beside it to fight for you, total health (Power x10 + 20), for the rest of the battle.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Tezcatlipoca: 25% more summoned, lasts one round longer.",
+				"cost": 16,
+				"power": 20
+			},
+			"expert": {
+				"battleEffects": {
+					"obstacle": {
+						"type": "aomAztObstacle",
+						"hidden": false,
+						"passable": false,
+						"trap": false,
+						"turnsRemaining": 4,
+						"gods": [
+							1,
+							2
+						],
+						"attacker": {
+							"animation": "aom/azt/fx/obNest",
+							"appearAnimation": "aom/azt/fx/obNestIn",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							],
+							"removalAnimation": "aom/azt/fx/stTransition"
+						},
+						"defender": {
+							"animation": "aom/azt/fx/obNest",
+							"appearAnimation": "aom/azt/fx/obNestIn",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							],
+							"removalAnimation": "aom/azt/fx/stTransition"
+						}
+					},
+					"site": {
+						"type": "aomAztSiteEffect",
+						"kind": "nest",
+						"factor": 1,
+						"turns": 4,
+						"gods": [
+							1,
+							2
+						],
+						"animation": "aom/azt/fx/spNestSpawn.json",
+						"creature": "aom-aztec:aomAztScorpion"
+					}
+				},
+				"description": "{Expert Scorpion Nest}\n\nAn infested nest is placed on the target empty hex (takes one hex, blocks movement) for 4 rounds: at the start of each round a stack of Emperor Scorpions hatches beside it to fight for you, total health (Power x10 + 40), for the rest of the battle.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Tezcatlipoca: 25% more summoned, lasts one round longer.",
+				"cost": 16,
+				"power": 40
+			}
+		}
+	},
+	"aomAztAgave": {
+		"type": "combat",
+		"name": "Sacred Agave",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 2,
+		"power": 5,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/azt/sp_aomAztAgave.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/azt/spells/aomAztAgave_book",
+			"iconScroll": "aom/azt/spells/aomAztAgave_scroll",
+			"iconScenarioBonus": "aom/azt/spells/aomAztAgave_bonus",
+			"iconEffect": "aom/azt/spells/aomAztAgave_effect",
+			"iconImmune": "aom/azt/spells/aomAztAgave_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"clearAffected": true
+				},
+				"battleEffects": {
+					"obstacle": {
+						"type": "aomAztObstacle",
+						"hidden": false,
+						"passable": false,
+						"trap": false,
+						"turnsRemaining": 3,
+						"gods": [
+							1,
+							3
+						],
+						"attacker": {
+							"animation": "aom/azt/fx/obAgave",
+							"appearAnimation": "aom/azt/fx/obAgave",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							],
+							"removalAnimation": "aom/azt/fx/stTransition"
+						},
+						"defender": {
+							"animation": "aom/azt/fx/obAgave",
+							"appearAnimation": "aom/azt/fx/obAgave",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							],
+							"removalAnimation": "aom/azt/fx/stTransition"
+						}
+					},
+					"site": {
+						"type": "aomAztSiteEffect",
+						"kind": "agave",
+						"factor": 1,
+						"turns": 3,
+						"gods": [
+							1,
+							3
+						],
+						"animation": "aom/azt/fx/spAgaveHeal.json",
+						"radius": 2
+					}
+				}
+			},
+			"none": {
+				"description": "{Sacred Agave}\n\nA sacred agave grows on the target empty hex (takes one hex, blocks movement) for 3 rounds: at the start of each round, your stacks within two hexes of it each recover (Power x5 + 10) health.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Quetzalcoatl heal 25% more and it lasts one round longer.",
+				"cost": 10,
+				"power": 10
+			},
+			"basic": {
+				"description": "{Basic Sacred Agave}\n\nA sacred agave grows on the target empty hex (takes one hex, blocks movement) for 3 rounds: at the start of each round, your stacks within two hexes of it each recover (Power x5 + 10) health.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Quetzalcoatl heal 25% more and it lasts one round longer.",
+				"cost": 8,
+				"power": 10
+			},
+			"advanced": {
+				"battleEffects": {
+					"obstacle": {
+						"type": "aomAztObstacle",
+						"hidden": false,
+						"passable": false,
+						"trap": false,
+						"turnsRemaining": 4,
+						"gods": [
+							1,
+							3
+						],
+						"attacker": {
+							"animation": "aom/azt/fx/obAgave",
+							"appearAnimation": "aom/azt/fx/obAgave",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							],
+							"removalAnimation": "aom/azt/fx/stTransition"
+						},
+						"defender": {
+							"animation": "aom/azt/fx/obAgave",
+							"appearAnimation": "aom/azt/fx/obAgave",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							],
+							"removalAnimation": "aom/azt/fx/stTransition"
+						}
+					},
+					"site": {
+						"type": "aomAztSiteEffect",
+						"kind": "agave",
+						"factor": 1,
+						"turns": 4,
+						"gods": [
+							1,
+							3
+						],
+						"animation": "aom/azt/fx/spAgaveHeal.json",
+						"radius": 2
+					}
+				},
+				"description": "{Advanced Sacred Agave}\n\nA sacred agave grows on the target empty hex (takes one hex, blocks movement) for 4 rounds: at the start of each round, your stacks within two hexes of it each recover (Power x5 + 20) health.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Quetzalcoatl heal 25% more and it lasts one round longer.",
+				"cost": 8,
+				"power": 20
+			},
+			"expert": {
+				"battleEffects": {
+					"obstacle": {
+						"type": "aomAztObstacle",
+						"hidden": false,
+						"passable": false,
+						"trap": false,
+						"turnsRemaining": 5,
+						"gods": [
+							1,
+							3
+						],
+						"attacker": {
+							"animation": "aom/azt/fx/obAgave",
+							"appearAnimation": "aom/azt/fx/obAgave",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							],
+							"removalAnimation": "aom/azt/fx/stTransition"
+						},
+						"defender": {
+							"animation": "aom/azt/fx/obAgave",
+							"appearAnimation": "aom/azt/fx/obAgave",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							],
+							"removalAnimation": "aom/azt/fx/stTransition"
+						}
+					},
+					"site": {
+						"type": "aomAztSiteEffect",
+						"kind": "agave",
+						"factor": 1,
+						"turns": 5,
+						"gods": [
+							1,
+							3
+						],
+						"animation": "aom/azt/fx/spAgaveHeal.json",
+						"radius": 2
+					}
+				},
+				"description": "{Expert Sacred Agave}\n\nA sacred agave grows on the target empty hex (takes one hex, blocks movement) for 5 rounds: at the start of each round, your stacks within two hexes of it each recover (Power x5 + 30) health.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Quetzalcoatl heal 25% more and it lasts one round longer.",
+				"cost": 8,
+				"power": 30
+			}
+		}
+	},
+	"aomAztSwallow": {
+		"type": "combat",
+		"name": "Earth Monster",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 5,
+		"power": 10,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"negative": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/azt/fx/spSwallow"
+			]
+		},
+		"sounds": {
+			"cast": "aom/azt/sp_aomAztSwallow.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/azt/spells/aomAztSwallow_book",
+			"iconScroll": "aom/azt/spells/aomAztSwallow_scroll",
+			"iconScenarioBonus": "aom/azt/spells/aomAztSwallow_bonus",
+			"iconEffect": "aom/azt/spells/aomAztSwallow_effect",
+			"iconImmune": "aom/azt/spells/aomAztSwallow_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0-1",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"gulp": {
+						"type": "aomAztTimed",
+						"bonus": {
+							"na": {
+								"type": "NOT_ACTIVE",
+								"val": 0,
+								"duration": "N_TURNS",
+								"subtype": "aomAztSwallow",
+								"turns": 2,
+								"stacking": "aomAztSwallow"
+							},
+							"nr": {
+								"type": "NO_RETALIATION",
+								"val": 0,
+								"duration": "N_TURNS",
+								"turns": 2,
+								"stacking": "aomAztSwallow"
+							},
+							"shell": {
+								"type": "GENERAL_DAMAGE_REDUCTION",
+								"val": 100,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeAll",
+								"turns": 2,
+								"stacking": "aomAztSwallow"
+							},
+							"spit": {
+								"type": "COMBAT_EVENT_TRIGGER",
+								"val": 1,
+								"duration": "N_TURNS",
+								"subtype": "aomAztSwallow",
+								"turns": 2,
+								"stacking": "aomAztSwallow"
+							}
+						},
+						"gods": [
+							1,
+							3
+						],
+						"filter": "notSeventh",
+						"powerVal": {
+							"spit": 1
+						},
+						"hpCap": 10,
+						"noScale": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Earth Monster}\n\nTlaltecuhtli, the earth monster, breaks out on the target hex and swallows the enemies on it and the ring around it (not level 7, smallest total health first, up to (Power x10 + 20) x10 in total): this round they cannot act and take no damage; at the start of the next round they are spat back out and take (Power x10 + 20) damage.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Quetzalcoatl: damage +25%, lasts one round longer.",
+				"cost": 25,
+				"power": 20
+			},
+			"basic": {
+				"description": "{Basic Earth Monster}\n\nTlaltecuhtli, the earth monster, breaks out on the target hex and swallows the enemies on it and the ring around it (not level 7, smallest total health first, up to (Power x10 + 20) x10 in total): this round they cannot act and take no damage; at the start of the next round they are spat back out and take (Power x10 + 20) damage.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Quetzalcoatl: damage +25%, lasts one round longer.",
+				"cost": 20,
+				"power": 20
+			},
+			"advanced": {
+				"description": "{Advanced Earth Monster}\n\nTlaltecuhtli, the earth monster, breaks out on the target hex and swallows the enemies on it and the ring around it (not level 7, smallest total health first, up to (Power x10 + 40) x10 in total): this round they cannot act and take no damage; at the start of the next round they are spat back out and take (Power x10 + 40) damage.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Quetzalcoatl: damage +25%, lasts one round longer.",
+				"cost": 20,
+				"power": 40
+			},
+			"expert": {
+				"range": "0-2",
+				"description": "{Expert Earth Monster}\n\nTlaltecuhtli, the earth monster, breaks out on the target hex and swallows the enemies on it and two rings around it (not level 7, smallest total health first, up to (Power x10 + 80) x10 in total): this round they cannot act and take no damage; at the start of the next round they are spat back out and take (Power x10 + 80) damage.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Quetzalcoatl: damage +25%, lasts one round longer.",
+				"cost": 20,
+				"power": 80
+			}
+		}
+	},
+	"aomAztSnakes": {
+		"type": "combat",
+		"name": "Rising Serpents",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 4,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/azt/sp_aomAztSnakes.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/azt/spells/aomAztSnakes_book",
+			"iconScroll": "aom/azt/spells/aomAztSnakes_scroll",
+			"iconScenarioBonus": "aom/azt/spells/aomAztSnakes_bonus",
+			"iconEffect": "aom/azt/spells/aomAztSnakes_effect",
+			"iconImmune": "aom/azt/spells/aomAztSnakes_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"snakes": {
+						"type": "aomAztSnakes",
+						"creature": "aom-aztec:aomAztAnaconda",
+						"perPower": 1,
+						"turns": 3,
+						"maxStacks": 5,
+						"animation": "aom/azt/fx/spSnakeIn.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Rising Serpents}\n\nSeveral stacks of anacondas burst from the ground beside enemy stacks (2 + Power/6 stacks, at most 5, enemy shooters first), Power x1 snakes per stack, and fight for you for 3 rounds: they do not move and only bite enemies beside them; an attack or a damage spell sends them back underground.",
+				"cost": 20,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Rising Serpents}\n\nSeveral stacks of anacondas burst from the ground beside enemy stacks (2 + Power/6 stacks, at most 5, enemy shooters first), Power x1 snakes per stack, and fight for you for 3 rounds: they do not move and only bite enemies beside them; an attack or a damage spell sends them back underground.",
+				"cost": 16,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced Rising Serpents}\n\nSeveral stacks of anacondas burst from the ground beside enemy stacks (2 + Power/6 stacks, at most 5, enemy shooters first), Power x1 snakes per stack, and fight for you for 3 rounds: they do not move and only bite enemies beside them; an attack or a damage spell sends them back underground.",
+				"cost": 16,
+				"power": 0
+			},
+			"expert": {
+				"battleEffects": {
+					"snakes": {
+						"perPower": 1.5,
+						"turns": 4
+					}
+				},
+				"description": "{Expert Rising Serpents}\n\nSeveral stacks of anacondas burst from the ground beside enemy stacks (2 + Power/6 stacks, at most 5, enemy shooters first), Power x1.5 snakes per stack, and fight for you for 4 rounds: they do not move and only bite enemies beside them; an attack or a damage spell sends them back underground.",
+				"cost": 16,
+				"power": 0
+			}
+		}
+	},
+	"aomAztStarfall": {
+		"type": "combat",
+		"name": "Starfall",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": true,
+			"water": false
+		},
+		"level": 4,
+		"power": 10,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"negative": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/azt/fx/spStarfall"
+			]
+		},
+		"sounds": {
+			"cast": "aom/azt/sp_aomAztStarfall.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/azt/spells/aomAztStarfall_book",
+			"iconScroll": "aom/azt/spells/aomAztStarfall_scroll",
+			"iconScenarioBonus": "aom/azt/spells/aomAztStarfall_bonus",
+			"iconEffect": "aom/azt/spells/aomAztStarfall_effect",
+			"iconImmune": "aom/azt/spells/aomAztStarfall_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0-1",
+				"targetModifier": {
+					"smart": false
+				},
+				"battleEffects": {
+					"damage": {
+						"type": "aomAztDamage",
+						"optional": true
+					},
+					"site": {
+						"type": "aomAztSiteEffect",
+						"kind": "starfall",
+						"factor": 1,
+						"turns": 1,
+						"gods": [
+							2,
+							3
+						],
+						"animation": "aom/azt/fx/spStarHit.json",
+						"radius": 1,
+						"chance": 25,
+						"creature": "aom-aztec:aomAztTzitzimitl"
+					}
+				}
+			},
+			"none": {
+				"description": "{Starfall}\n\nCoyolxauhqui's stars fall on the target hex: all stacks on it and the ring around it take (Power x10 + 10) damage; at the start of each of the next 1 rounds another star falls, each with a 25% chance that a stack of Tzitzimime walks out of the crater to fight for you.\n{Affinity}: Heroes whose major god is Tezcatlipoca or Quetzalcoatl: damage +25%, lasts one round longer.",
+				"cost": 20,
+				"power": 10
+			},
+			"basic": {
+				"description": "{Basic Starfall}\n\nCoyolxauhqui's stars fall on the target hex: all stacks on it and the ring around it take (Power x10 + 10) damage; at the start of each of the next 1 rounds another star falls, each with a 25% chance that a stack of Tzitzimime walks out of the crater to fight for you.\n{Affinity}: Heroes whose major god is Tezcatlipoca or Quetzalcoatl: damage +25%, lasts one round longer.",
+				"cost": 16,
+				"power": 10
+			},
+			"advanced": {
+				"description": "{Advanced Starfall}\n\nCoyolxauhqui's stars fall on the target hex: all stacks on it and the ring around it take (Power x10 + 20) damage; at the start of each of the next 1 rounds another star falls, each with a 25% chance that a stack of Tzitzimime walks out of the crater to fight for you.\n{Affinity}: Heroes whose major god is Tezcatlipoca or Quetzalcoatl: damage +25%, lasts one round longer.",
+				"cost": 16,
+				"power": 20
+			},
+			"expert": {
+				"battleEffects": {
+					"damage": {
+						"type": "aomAztDamage",
+						"optional": true
+					},
+					"site": {
+						"type": "aomAztSiteEffect",
+						"kind": "starfall",
+						"factor": 1,
+						"turns": 2,
+						"gods": [
+							2,
+							3
+						],
+						"animation": "aom/azt/fx/spStarHit.json",
+						"radius": 1,
+						"chance": 25,
+						"creature": "aom-aztec:aomAztTzitzimitl"
+					}
+				},
+				"description": "{Expert Starfall}\n\nCoyolxauhqui's stars fall on the target hex: all stacks on it and the ring around it take (Power x10 + 40) damage; at the start of each of the next 2 rounds another star falls, each with a 25% chance that a stack of Tzitzimime walks out of the crater to fight for you.\n{Affinity}: Heroes whose major god is Tezcatlipoca or Quetzalcoatl: damage +25%, lasts one round longer.",
+				"cost": 16,
+				"power": 40
+			}
+		}
+	},
+	"aomAztPurge": {
+		"type": "combat",
+		"name": "Butterfly Purge",
+		"targetType": "CREATURE",
+		"school": {
+			"air": true,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 5,
+		"power": 10,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"negative": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/azt/fx/spPurgeMark"
+			]
+		},
+		"sounds": {
+			"cast": "aom/azt/sp_aomAztPurge.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/azt/spells/aomAztPurge_book",
+			"iconScroll": "aom/azt/spells/aomAztPurge_scroll",
+			"iconScenarioBonus": "aom/azt/spells/aomAztPurge_bonus",
+			"iconEffect": "aom/azt/spells/aomAztPurge_effect",
+			"iconImmune": "aom/azt/spells/aomAztPurge_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"purge": {
+						"type": "aomAztTimed",
+						"bonus": {
+							"na": {
+								"type": "NOT_ACTIVE",
+								"val": 0,
+								"duration": "N_TURNS",
+								"subtype": "aomAztPurge",
+								"turns": 2,
+								"stacking": "aomAztPurge"
+							},
+							"nr": {
+								"type": "NO_RETALIATION",
+								"val": 0,
+								"duration": "N_TURNS",
+								"turns": 2,
+								"stacking": "aomAztPurge"
+							},
+							"purge": {
+								"type": "COMBAT_EVENT_TRIGGER",
+								"val": 1,
+								"duration": "N_TURNS",
+								"subtype": "aomAztPurge",
+								"turns": 2,
+								"stacking": "aomAztPurge"
+							}
+						},
+						"gods": [
+							1,
+							2
+						],
+						"filter": "notSeventh",
+						"powerVal": {
+							"purge": 4
+						},
+						"noScale": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Butterfly Purge}\n\nObsidian butterflies lift one enemy stack (not level 7) into the air; it cannot act this round. At the start of the next round it is destroyed, and other enemy stacks of the same creature lose the same share, up to (Power x10 + 30) x4 health in total.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Tezcatlipoca: damage +25%, lasts one round longer.",
+				"cost": 25,
+				"power": 30
+			},
+			"basic": {
+				"description": "{Basic Butterfly Purge}\n\nObsidian butterflies lift one enemy stack (not level 7) into the air; it cannot act this round. At the start of the next round it is destroyed, and other enemy stacks of the same creature lose the same share, up to (Power x10 + 30) x4 health in total.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Tezcatlipoca: damage +25%, lasts one round longer.",
+				"cost": 20,
+				"power": 30
+			},
+			"advanced": {
+				"description": "{Advanced Butterfly Purge}\n\nObsidian butterflies lift one enemy stack (not level 7) into the air; it cannot act this round. At the start of the next round it is destroyed, and other enemy stacks of the same creature lose the same share, up to (Power x10 + 60) x4 health in total.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Tezcatlipoca: damage +25%, lasts one round longer.",
+				"cost": 20,
+				"power": 60
+			},
+			"expert": {
+				"description": "{Expert Butterfly Purge}\n\nObsidian butterflies lift one enemy stack (not level 7) into the air; it cannot act this round. At the start of the next round it is destroyed, and other enemy stacks of the same creature lose the same share, up to (Power x10 + 100) x4 health in total.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Tezcatlipoca: damage +25%, lasts one round longer.",
+				"cost": 20,
+				"power": 100
+			}
+		}
+	},
+	"aomAztCorrupt": {
+		"type": "combat",
+		"name": "Corrupted Ground",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 4,
+		"power": 5,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"negative": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/azt/fx/spCorrupt"
+			]
+		},
+		"sounds": {
+			"cast": "aom/azt/sp_aomAztCorrupt.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/azt/spells/aomAztCorrupt_book",
+			"iconScroll": "aom/azt/spells/aomAztCorrupt_scroll",
+			"iconScenarioBonus": "aom/azt/spells/aomAztCorrupt_bonus",
+			"iconEffect": "aom/azt/spells/aomAztCorrupt_effect",
+			"iconImmune": "aom/azt/spells/aomAztCorrupt_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0-1",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"damage": {
+						"type": "aomAztDamage",
+						"optional": true
+					},
+					"site": {
+						"type": "aomAztSiteEffect",
+						"kind": "corrupt",
+						"factor": 1,
+						"turns": 2,
+						"gods": [
+							2,
+							3
+						],
+						"animation": "aom/azt/fx/spCorruptHit.json",
+						"radius": 1,
+						"creature": "aom-aztec:aomAztAsh"
+					}
+				}
+			},
+			"none": {
+				"description": "{Corrupted Ground}\n\nXolotl corrupts the target hex and the ring around it: enemies inside take (Power x5 + 10) damage at once and again at the start of each of the next 2 rounds; enemy creatures that die inside rise with half their health as your Ash Wraiths (gone after the battle).\n{Affinity}: Heroes whose major god is Tezcatlipoca or Quetzalcoatl: damage +25%, lasts one round longer.",
+				"cost": 20,
+				"power": 10
+			},
+			"basic": {
+				"description": "{Basic Corrupted Ground}\n\nXolotl corrupts the target hex and the ring around it: enemies inside take (Power x5 + 10) damage at once and again at the start of each of the next 2 rounds; enemy creatures that die inside rise with half their health as your Ash Wraiths (gone after the battle).\n{Affinity}: Heroes whose major god is Tezcatlipoca or Quetzalcoatl: damage +25%, lasts one round longer.",
+				"cost": 16,
+				"power": 10
+			},
+			"advanced": {
+				"description": "{Advanced Corrupted Ground}\n\nXolotl corrupts the target hex and the ring around it: enemies inside take (Power x5 + 20) damage at once and again at the start of each of the next 2 rounds; enemy creatures that die inside rise with half their health as your Ash Wraiths (gone after the battle).\n{Affinity}: Heroes whose major god is Tezcatlipoca or Quetzalcoatl: damage +25%, lasts one round longer.",
+				"cost": 16,
+				"power": 20
+			},
+			"expert": {
+				"battleEffects": {
+					"damage": {
+						"type": "aomAztDamage",
+						"optional": true
+					},
+					"site": {
+						"type": "aomAztSiteEffect",
+						"kind": "corrupt",
+						"factor": 1,
+						"turns": 3,
+						"gods": [
+							2,
+							3
+						],
+						"animation": "aom/azt/fx/spCorruptHit.json",
+						"radius": 1,
+						"creature": "aom-aztec:aomAztAsh"
+					}
+				},
+				"description": "{Expert Corrupted Ground}\n\nXolotl corrupts the target hex and the ring around it: enemies inside take (Power x5 + 40) damage at once and again at the start of each of the next 3 rounds; enemy creatures that die inside rise with half their health as your Ash Wraiths (gone after the battle).\n{Affinity}: Heroes whose major god is Tezcatlipoca or Quetzalcoatl: damage +25%, lasts one round longer.",
+				"cost": 16,
+				"power": 40
+			}
+		}
+	},
+	"aomAztPillar": {
+		"type": "combat",
+		"name": "Pillar of Tlaloc",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": true
+		},
+		"level": 5,
+		"power": 10,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"animation": {
+			"hit": [
+				"aom/azt/fx/spPillarLand"
+			]
+		},
+		"sounds": {
+			"cast": "aom/azt/sp_aomAztPillar.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/azt/spells/aomAztPillar_book",
+			"iconScroll": "aom/azt/spells/aomAztPillar_scroll",
+			"iconScenarioBonus": "aom/azt/spells/aomAztPillar_bonus",
+			"iconEffect": "aom/azt/spells/aomAztPillar_effect",
+			"iconImmune": "aom/azt/spells/aomAztPillar_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"clearAffected": true
+				},
+				"battleEffects": {
+					"obstacle": {
+						"type": "aomAztObstacle",
+						"hidden": false,
+						"passable": false,
+						"trap": false,
+						"turnsRemaining": 3,
+						"gods": [
+							1,
+							3
+						],
+						"attacker": {
+							"animation": "aom/azt/fx/obPillar",
+							"appearAnimation": "aom/azt/fx/obPillarIn",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							],
+							"removalAnimation": "aom/azt/fx/stTransition"
+						},
+						"defender": {
+							"animation": "aom/azt/fx/obPillar",
+							"appearAnimation": "aom/azt/fx/obPillarIn",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							],
+							"removalAnimation": "aom/azt/fx/stTransition"
+						}
+					},
+					"site": {
+						"type": "aomAztSiteEffect",
+						"kind": "pillar",
+						"factor": 1,
+						"turns": 3,
+						"gods": [
+							1,
+							3
+						],
+						"animation": "aom/azt/fx/spWaterHit.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Pillar of Tlaloc}\n\nTlaloc's idol falls from the sky onto the target empty hex (takes one hex, blocks movement) for 3 rounds: at the start of each round it strikes the nearest enemy with water for (Power x10 + 20) damage.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Quetzalcoatl: damage +25%, lasts one round longer.",
+				"cost": 25,
+				"power": 20
+			},
+			"basic": {
+				"description": "{Basic Pillar of Tlaloc}\n\nTlaloc's idol falls from the sky onto the target empty hex (takes one hex, blocks movement) for 3 rounds: at the start of each round it strikes the nearest enemy with water for (Power x10 + 20) damage.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Quetzalcoatl: damage +25%, lasts one round longer.",
+				"cost": 20,
+				"power": 20
+			},
+			"advanced": {
+				"battleEffects": {
+					"obstacle": {
+						"type": "aomAztObstacle",
+						"hidden": false,
+						"passable": false,
+						"trap": false,
+						"turnsRemaining": 4,
+						"gods": [
+							1,
+							3
+						],
+						"attacker": {
+							"animation": "aom/azt/fx/obPillar",
+							"appearAnimation": "aom/azt/fx/obPillarIn",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							],
+							"removalAnimation": "aom/azt/fx/stTransition"
+						},
+						"defender": {
+							"animation": "aom/azt/fx/obPillar",
+							"appearAnimation": "aom/azt/fx/obPillarIn",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							],
+							"removalAnimation": "aom/azt/fx/stTransition"
+						}
+					},
+					"site": {
+						"type": "aomAztSiteEffect",
+						"kind": "pillar",
+						"factor": 1,
+						"turns": 4,
+						"gods": [
+							1,
+							3
+						],
+						"animation": "aom/azt/fx/spWaterHit.json"
+					}
+				},
+				"description": "{Advanced Pillar of Tlaloc}\n\nTlaloc's idol falls from the sky onto the target empty hex (takes one hex, blocks movement) for 4 rounds: at the start of each round it strikes the nearest enemy with water for (Power x10 + 40) damage.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Quetzalcoatl: damage +25%, lasts one round longer.",
+				"cost": 20,
+				"power": 40
+			},
+			"expert": {
+				"battleEffects": {
+					"obstacle": {
+						"type": "aomAztObstacle",
+						"hidden": false,
+						"passable": false,
+						"trap": false,
+						"turnsRemaining": 5,
+						"gods": [
+							1,
+							3
+						],
+						"attacker": {
+							"animation": "aom/azt/fx/obPillar",
+							"appearAnimation": "aom/azt/fx/obPillarIn",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							],
+							"removalAnimation": "aom/azt/fx/stTransition"
+						},
+						"defender": {
+							"animation": "aom/azt/fx/obPillar",
+							"appearAnimation": "aom/azt/fx/obPillarIn",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							],
+							"removalAnimation": "aom/azt/fx/stTransition"
+						}
+					},
+					"site": {
+						"type": "aomAztSiteEffect",
+						"kind": "pillar",
+						"factor": 1,
+						"turns": 5,
+						"gods": [
+							1,
+							3
+						],
+						"animation": "aom/azt/fx/spWaterHit.json"
+					}
+				},
+				"description": "{Expert Pillar of Tlaloc}\n\nTlaloc's idol falls from the sky onto the target empty hex (takes one hex, blocks movement) for 5 rounds: at the start of each round it strikes the nearest enemy with water for (Power x10 + 60) damage.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Quetzalcoatl: damage +25%, lasts one round longer.",
+				"cost": 20,
+				"power": 60
+			}
+		}
+	},
+	"aomAztVolcano": {
+		"type": "combat",
+		"name": "Mictlan Volcano",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": true,
+			"water": false
+		},
+		"level": 5,
+		"power": 5,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"animation": {
+			"hit": [
+				"aom/azt/fx/spVolcano"
+			]
+		},
+		"sounds": {
+			"cast": "aom/azt/sp_aomAztVolcano.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/azt/spells/aomAztVolcano_book",
+			"iconScroll": "aom/azt/spells/aomAztVolcano_scroll",
+			"iconScenarioBonus": "aom/azt/spells/aomAztVolcano_bonus",
+			"iconEffect": "aom/azt/spells/aomAztVolcano_effect",
+			"iconImmune": "aom/azt/spells/aomAztVolcano_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"clearAffected": true
+				},
+				"battleEffects": {
+					"obstacle": {
+						"type": "aomAztObstacle",
+						"hidden": false,
+						"passable": false,
+						"trap": false,
+						"turnsRemaining": 3,
+						"gods": [
+							1,
+							2
+						],
+						"attacker": {
+							"animation": "aom/azt/fx/obVolcano",
+							"appearAnimation": "aom/azt/fx/obVolcanoIn",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							],
+							"removalAnimation": "aom/azt/fx/stTransition"
+						},
+						"defender": {
+							"animation": "aom/azt/fx/obVolcano",
+							"appearAnimation": "aom/azt/fx/obVolcanoIn",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							],
+							"removalAnimation": "aom/azt/fx/stTransition"
+						}
+					},
+					"site": {
+						"type": "aomAztSiteEffect",
+						"kind": "volcano",
+						"factor": 1,
+						"turns": 3,
+						"gods": [
+							1,
+							2
+						],
+						"animation": "aom/azt/fx/spLavaHit.json",
+						"radius": 3,
+						"hits": 3
+					}
+				}
+			},
+			"none": {
+				"description": "{Mictlan Volcano}\n\nA volcano of the underworld rises on the target empty hex (takes one hex, blocks movement) for 3 rounds: at the start of each round it hurls 3 lava bombs at enemies within three hexes, each landing on a random stack for (Power x5 + 10) fire damage.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Tezcatlipoca: damage +25%, lasts one round longer.",
+				"cost": 25,
+				"power": 10
+			},
+			"basic": {
+				"description": "{Basic Mictlan Volcano}\n\nA volcano of the underworld rises on the target empty hex (takes one hex, blocks movement) for 3 rounds: at the start of each round it hurls 3 lava bombs at enemies within three hexes, each landing on a random stack for (Power x5 + 10) fire damage.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Tezcatlipoca: damage +25%, lasts one round longer.",
+				"cost": 20,
+				"power": 10
+			},
+			"advanced": {
+				"description": "{Advanced Mictlan Volcano}\n\nA volcano of the underworld rises on the target empty hex (takes one hex, blocks movement) for 3 rounds: at the start of each round it hurls 3 lava bombs at enemies within three hexes, each landing on a random stack for (Power x5 + 20) fire damage.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Tezcatlipoca: damage +25%, lasts one round longer.",
+				"cost": 20,
+				"power": 20
+			},
+			"expert": {
+				"battleEffects": {
+					"obstacle": {
+						"type": "aomAztObstacle",
+						"hidden": false,
+						"passable": false,
+						"trap": false,
+						"turnsRemaining": 4,
+						"gods": [
+							1,
+							2
+						],
+						"attacker": {
+							"animation": "aom/azt/fx/obVolcano",
+							"appearAnimation": "aom/azt/fx/obVolcanoIn",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							],
+							"removalAnimation": "aom/azt/fx/stTransition"
+						},
+						"defender": {
+							"animation": "aom/azt/fx/obVolcano",
+							"appearAnimation": "aom/azt/fx/obVolcanoIn",
+							"range": [
+								[
+									"L"
+								]
+							],
+							"shape": [
+								[
+									"R"
+								]
+							],
+							"removalAnimation": "aom/azt/fx/stTransition"
+						}
+					},
+					"site": {
+						"type": "aomAztSiteEffect",
+						"kind": "volcano",
+						"factor": 1,
+						"turns": 4,
+						"gods": [
+							1,
+							2
+						],
+						"animation": "aom/azt/fx/spLavaHit.json",
+						"radius": 3,
+						"hits": 3
+					}
+				},
+				"description": "{Expert Mictlan Volcano}\n\nA volcano of the underworld rises on the target empty hex (takes one hex, blocks movement) for 4 rounds: at the start of each round it hurls 3 lava bombs at enemies within three hexes, each landing on a random stack for (Power x5 + 40) fire damage.\n{Affinity}: Heroes whose major god is Huitzilopochtli or Tezcatlipoca: damage +25%, lasts one round longer.",
+				"cost": 20,
+				"power": 40
+			}
+		}
+	},
+	"aomAztMictlanGate": {
+		"type": "combat",
+		"name": "Gate of the Dead",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": true,
+			"earth": true,
+			"fire": true,
+			"water": true
+		},
+		"level": 5,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true,
+			"special": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/azt/sp_aomAztVolcano.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/azt/spells/aomAztMictlanGate_book",
+			"iconScroll": "aom/azt/spells/aomAztMictlanGate_scroll",
+			"iconScenarioBonus": "aom/azt/spells/aomAztMictlanGate_bonus",
+			"iconEffect": "aom/azt/spells/aomAztMictlanGate_effect",
+			"iconImmune": "aom/azt/spells/aomAztMictlanGate_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"gate": {
+						"type": "aomAztMictlanGate",
+						"creature": "aom-aztec:aomAztMictlan",
+						"perPower": 20,
+						"turns": 3,
+						"souls": 50,
+						"animation": "aom/azt/fx/stAshRise.json",
+						"escort": [
+							{
+								"creature": "aom-aztec:aomAztOwl",
+								"share": 50
+							},
+							{
+								"creature": "aom-aztec:aomAztTzitzimitl",
+								"share": 50
+							}
+						],
+						"screen": "aom/azt/fx/fxMictlanScreen.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Gate of the Dead}\n\nThe Gate of the Dead opens: the Lord of Mictlan comes with Death Owls and Tzitzimime to fight on your side for 3 rounds, then they all return to the underworld; meanwhile the whole enemy army is corrupted by the breath of the underworld for 3 rounds, and 50% of the health of enemies who die in that time rises as your Ash Wraiths.\nThe Lord of Mictlan's total health is Power x20, at least one; the Death Owls and Tzitzimime each count half of it. Can be cast only once per battle.",
+				"cost": 30,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Gate of the Dead}\n\nThe Gate of the Dead opens: the Lord of Mictlan comes with Death Owls and Tzitzimime to fight on your side for 3 rounds, then they all return to the underworld; meanwhile the whole enemy army is corrupted by the breath of the underworld for 3 rounds, and 50% of the health of enemies who die in that time rises as your Ash Wraiths.\nThe Lord of Mictlan's total health is Power x20, at least one; the Death Owls and Tzitzimime each count half of it. Can be cast only once per battle.",
+				"cost": 25,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced Gate of the Dead}\n\nThe Gate of the Dead opens: the Lord of Mictlan comes with Death Owls and Tzitzimime to fight on your side for 3 rounds, then they all return to the underworld; meanwhile the whole enemy army is corrupted by the breath of the underworld for 3 rounds, and 50% of the health of enemies who die in that time rises as your Ash Wraiths.\nThe Lord of Mictlan's total health is Power x30, at least one; the Death Owls and Tzitzimime each count half of it. Can be cast only once per battle.",
+				"cost": 25,
+				"power": 0,
+				"battleEffects": {
+					"gate": {
+						"type": "aomAztMictlanGate",
+						"creature": "aom-aztec:aomAztMictlan",
+						"perPower": 30,
+						"turns": 3,
+						"souls": 50,
+						"animation": "aom/azt/fx/stAshRise.json",
+						"escort": [
+							{
+								"creature": "aom-aztec:aomAztOwl",
+								"share": 50
+							},
+							{
+								"creature": "aom-aztec:aomAztTzitzimitl",
+								"share": 50
+							}
+						],
+						"screen": "aom/azt/fx/fxMictlanScreen.json"
+					}
+				}
+			},
+			"expert": {
+				"description": "{Expert Gate of the Dead}\n\nThe Gate of the Dead opens: the Lord of Mictlan comes with Death Owls and Tzitzimime to fight on your side for 3 rounds, then they all return to the underworld; meanwhile the whole enemy army is corrupted by the breath of the underworld for 3 rounds, and 50% of the health of enemies who die in that time rises as your Ash Wraiths.\nThe Lord of Mictlan's total health is Power x40, at least one; the Death Owls and Tzitzimime each count half of it. Can be cast only once per battle.",
+				"cost": 25,
+				"power": 0,
+				"battleEffects": {
+					"gate": {
+						"type": "aomAztMictlanGate",
+						"creature": "aom-aztec:aomAztMictlan",
+						"perPower": 40,
+						"turns": 3,
+						"souls": 50,
+						"animation": "aom/azt/fx/stAshRise.json",
+						"escort": [
+							{
+								"creature": "aom-aztec:aomAztOwl",
+								"share": 50
+							},
+							{
+								"creature": "aom-aztec:aomAztTzitzimitl",
+								"share": 50
+							}
+						],
+						"screen": "aom/azt/fx/fxMictlanScreen.json"
+					}
+				}
+			}
+		}
+	}
+}

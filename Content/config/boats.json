@@ -1,0 +1,32 @@
+{
+	"core:boat": {
+		"types": {
+			"boatAomAztec": {
+				"actualAnimation": "aom/azt/boat/aomAztBoat.def",
+				"overlayAnimation": "ABM01_.def",
+				"flagAnimations": [
+					"aom/azt/boat/aomAztBoatFL",
+					"aom/azt/boat/aomAztBoatFG",
+					"aom/azt/boat/aomAztBoatFR",
+					"aom/azt/boat/aomAztBoatFD",
+					"aom/azt/boat/aomAztBoatFB",
+					"aom/azt/boat/aomAztBoatFP",
+					"aom/azt/boat/aomAztBoatFW",
+					"aom/azt/boat/aomAztBoatFK"
+				],
+				"templates": {
+					"default": {
+						"animation": "aom/azt/boat/aomAztBoatMap",
+						"mask": [
+							"VVV",
+							"VAV"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					}
+				}
+			}
+		}
+	}
+}

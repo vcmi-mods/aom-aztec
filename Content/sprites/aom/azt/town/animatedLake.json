@@ -1,0 +1,69 @@
+{
+	"basepath": "aom/azt/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "animatedLake_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "animatedLake_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "animatedLake_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "animatedLake_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "animatedLake_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "animatedLake_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "animatedLake_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "animatedLake_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "animatedLake_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "animatedLake_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "animatedLake_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "animatedLake_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "animatedLake_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "animatedLake_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "animatedLake_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "animatedLake_15.png"
+		}
+	]
+}

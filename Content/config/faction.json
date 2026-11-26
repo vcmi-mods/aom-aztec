@@ -1,0 +1,3177 @@
+{
+	"aomAztec": {
+		"name": "Aztec",
+		"description": "{Aztec}\nAlignment: Neutral\nNative terrain: Grass\nLocation: Enroth - Lake Texcoco\nThe Aztecs built Tenochtitlan on an island in the lake and worship three major gods: Huitzilopochtli, Tezcatlipoca and Quetzalcoatl. Their warriors take enemies alive in the Flower War and offer the captives on the altar of the Templo Mayor, bringing their gods down onto the battlefield; jaguar riders and eagle warriors lead the charge, chaneques, maquizcoatls and ahuizotls come from the jungle and the lake, and the soul guides keep the road to the underworld. Each day's sun can only rise again through sacrifice.",
+		"alignment": "neutral",
+		"nativeTerrain": [
+			"grass"
+		],
+		"boat": "boatAomAztec",
+		"creatureBackground": {
+			"120px": "aom/azt/town/crbkg120.png",
+			"130px": "aom/azt/town/crbkg130.png"
+		},
+		"puzzleMap": {
+			"prefix": "aom/azt/puzzle/",
+			"pieces": [
+				{
+					"x": 7,
+					"y": 8,
+					"index": 1
+				},
+				{
+					"x": 50,
+					"y": 8,
+					"index": 12
+				},
+				{
+					"x": 137,
+					"y": 8,
+					"index": 14
+				},
+				{
+					"x": 227,
+					"y": 8,
+					"index": 24
+				},
+				{
+					"x": 337,
+					"y": 8,
+					"index": 18
+				},
+				{
+					"x": 441,
+					"y": 8,
+					"index": 7
+				},
+				{
+					"x": 518,
+					"y": 8,
+					"index": 2
+				},
+				{
+					"x": 7,
+					"y": 147,
+					"index": 10
+				},
+				{
+					"x": 7,
+					"y": 70,
+					"index": 8
+				},
+				{
+					"x": 134,
+					"y": 75,
+					"index": 31
+				},
+				{
+					"x": 246,
+					"y": 65,
+					"index": 36
+				},
+				{
+					"x": 311,
+					"y": 64,
+					"index": 34
+				},
+				{
+					"x": 393,
+					"y": 76,
+					"index": 26
+				},
+				{
+					"x": 406,
+					"y": 147,
+					"index": 33
+				},
+				{
+					"x": 458,
+					"y": 76,
+					"index": 21
+				},
+				{
+					"x": 534,
+					"y": 50,
+					"index": 5
+				},
+				{
+					"x": 7,
+					"y": 186,
+					"index": 19
+				},
+				{
+					"x": 78,
+					"y": 221,
+					"index": 30
+				},
+				{
+					"x": 83,
+					"y": 144,
+					"index": 29
+				},
+				{
+					"x": 161,
+					"y": 152,
+					"index": 40
+				},
+				{
+					"x": 261,
+					"y": 155,
+					"index": 44
+				},
+				{
+					"x": 259,
+					"y": 215,
+					"index": 47
+				},
+				{
+					"x": 332,
+					"y": 148,
+					"index": 41
+				},
+				{
+					"x": 450,
+					"y": 139,
+					"index": 20
+				},
+				{
+					"x": 515,
+					"y": 218,
+					"index": 16
+				},
+				{
+					"x": 7,
+					"y": 294,
+					"index": 17
+				},
+				{
+					"x": 104,
+					"y": 266,
+					"index": 35
+				},
+				{
+					"x": 160,
+					"y": 242,
+					"index": 43
+				},
+				{
+					"x": 209,
+					"y": 299,
+					"index": 45
+				},
+				{
+					"x": 242,
+					"y": 236,
+					"index": 48
+				},
+				{
+					"x": 253,
+					"y": 301,
+					"index": 46
+				},
+				{
+					"x": 347,
+					"y": 277,
+					"index": 42
+				},
+				{
+					"x": 385,
+					"y": 223,
+					"index": 37
+				},
+				{
+					"x": 420,
+					"y": 292,
+					"index": 32
+				},
+				{
+					"x": 515,
+					"y": 293,
+					"index": 15
+				},
+				{
+					"x": 7,
+					"y": 385,
+					"index": 9
+				},
+				{
+					"x": 46,
+					"y": 358,
+					"index": 25
+				},
+				{
+					"x": 157,
+					"y": 338,
+					"index": 38
+				},
+				{
+					"x": 249,
+					"y": 369,
+					"index": 39
+				},
+				{
+					"x": 446,
+					"y": 363,
+					"index": 22
+				},
+				{
+					"x": 501,
+					"y": 380,
+					"index": 6
+				},
+				{
+					"x": 7,
+					"y": 462,
+					"index": 3
+				},
+				{
+					"x": 80,
+					"y": 442,
+					"index": 13
+				},
+				{
+					"x": 175,
+					"y": 405,
+					"index": 27
+				},
+				{
+					"x": 270,
+					"y": 471,
+					"index": 23
+				},
+				{
+					"x": 318,
+					"y": 385,
+					"index": 28
+				},
+				{
+					"x": 410,
+					"y": 465,
+					"index": 11
+				},
+				{
+					"x": 491,
+					"y": 445,
+					"index": 4
+				}
+			]
+		},
+		"town": {
+			"names": [
+				"Mexico",
+				"Tlatelolco",
+				"Texcoco",
+				"Tlacopan",
+				"Cholula",
+				"Azcapo",
+				"Xochimilco",
+				"Culhuacan",
+				"Coyoacan",
+				"Iztapalapa",
+				"Chalco",
+				"Toluca",
+				"Malinalco",
+				"Oaxtepec",
+				"Teotihuacan",
+				"Oaxaca"
+			],
+			"creatures": [
+				[
+					"aomAztArcher",
+					"aomAztArcherFire",
+					"aomAztArcherBlow"
+				],
+				[
+					"aomAztJaguar",
+					"aomAztJaguarHeavy",
+					"aomAztJaguarPounce"
+				],
+				[
+					"aomAztChaneque",
+					"aomAztChanequeIdol",
+					"aomAztChanequeWild"
+				],
+				[
+					"aomAztMaquiz",
+					"aomAztMaquizSun",
+					"aomAztMaquizSmoke"
+				],
+				[
+					"aomAztAhuizotl",
+					"aomAztAhuizDeep",
+					"aomAztAhuizThorn"
+				],
+				[
+					"aomAztButterfly",
+					"aomAztButterflyBlade",
+					"aomAztButterflyStar"
+				],
+				[
+					"aomAztSoulGuide",
+					"aomAztSoulFire",
+					"aomAztSoulChain"
+				],
+				[
+					"aomAztTitan",
+					"aomAztTitanEarth",
+					"aomAztTitanSun"
+				]
+			],
+			"horde": [
+				0,
+				-1
+			],
+			"primaryResource": "mercury",
+			"mageGuild": 5,
+			"defaultTavern": 5,
+			"moatAbility": "castleMoat",
+			"hallSlots": [
+				[
+					[
+						"villageHall",
+						"townHall",
+						"cityHall",
+						"capitol"
+					],
+					[
+						"fort",
+						"citadel",
+						"castle"
+					],
+					[
+						"tavern"
+					],
+					[
+						"blacksmith"
+					]
+				],
+				[
+					[
+						"marketplace",
+						"resourceSilo"
+					],
+					[
+						"mageGuild1",
+						"mageGuild2",
+						"mageGuild3",
+						"mageGuild4",
+						"mageGuild5"
+					],
+					[
+						"shipyard"
+					],
+					[
+						"special1"
+					]
+				],
+				[
+					[
+						"special2",
+						"special4"
+					],
+					[
+						"special3"
+					],
+					[
+						"extraCapitol",
+						"horde2",
+						"horde2Upgr",
+						"extraTownHall",
+						"extraCityHall"
+					],
+					[
+						"horde1",
+						"horde1Upgr"
+					]
+				],
+				[
+					[
+						"dwellingLvl1",
+						"dwellingUpLvl1",
+						"dwellingUp2Lvl1"
+					],
+					[
+						"dwellingLvl2",
+						"dwellingUpLvl2",
+						"dwellingUp2Lvl2"
+					],
+					[
+						"dwellingLvl3",
+						"dwellingUpLvl3",
+						"dwellingUp2Lvl3"
+					],
+					[
+						"dwellingLvl4",
+						"dwellingUpLvl4",
+						"dwellingUp2Lvl4"
+					]
+				],
+				[
+					[
+						"dwellingLvl5",
+						"dwellingUpLvl5",
+						"dwellingUp2Lvl5"
+					],
+					[
+						"dwellingLvl6",
+						"dwellingUpLvl6",
+						"dwellingUp2Lvl6"
+					],
+					[
+						"dwellingLvl7",
+						"dwellingUpLvl7",
+						"dwellingUp2Lvl7"
+					],
+					[
+						"dwellingLvl8",
+						"dwellingUpLvl8",
+						"dwellingUp2Lvl8"
+					]
+				]
+			],
+			"buildings": {
+				"dwellingLvl1": {
+					"name": "Warrior Hut",
+					"description": "The Warrior Hut allows you to recruit Veteran Archers.",
+					"cost": {
+						"gold": 500,
+						"ore": 10
+					},
+					"requires": [
+						"fort"
+					]
+				},
+				"dwellingUpLvl1": {
+					"name": "Upg. Warrior Hut",
+					"description": "The Upg. Warrior Hut allows you to recruit Firefeather Archers and Blowgunners, and to convert one into the other in town.",
+					"cost": {
+						"gold": 1000,
+						"ore": 5
+					},
+					"upgrades": "dwellingLvl1"
+				},
+				"dwellingUp2Lvl1": {
+					"name": "Upg. Warrior Hut",
+					"description": "The Upg. Warrior Hut allows you to recruit Firefeather Archers and Blowgunners, and to convert one into the other in town.",
+					"cost": {
+						"gold": 1000,
+						"ore": 5
+					},
+					"upgrades": "dwellingUpLvl1",
+					"mode": "auto"
+				},
+				"dwellingLvl2": {
+					"name": "Noble's Hut",
+					"description": "The Noble's Hut allows you to recruit Jaguar Riders.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5
+					},
+					"requires": [
+						"dwellingLvl1"
+					]
+				},
+				"dwellingUpLvl2": {
+					"name": "Upg. Noble's Hut",
+					"description": "The Upg. Noble's Hut allows you to recruit Heavy Jaguar Riders and Jaguar Pouncers, and to convert one into the other in town.",
+					"cost": {
+						"gold": 1500,
+						"wood": 5,
+						"ore": 5
+					},
+					"upgrades": "dwellingLvl2"
+				},
+				"dwellingUp2Lvl2": {
+					"name": "Upg. Noble's Hut",
+					"description": "The Upg. Noble's Hut allows you to recruit Heavy Jaguar Riders and Jaguar Pouncers, and to convert one into the other in town.",
+					"cost": {
+						"gold": 1500,
+						"wood": 5,
+						"ore": 5
+					},
+					"upgrades": "dwellingUpLvl2",
+					"mode": "auto"
+				},
+				"dwellingLvl3": {
+					"name": "Chaneque Grove",
+					"description": "The Chaneque Grove allows you to recruit Chaneques.",
+					"cost": {
+						"gold": 1500,
+						"ore": 5,
+						"crystal": 2
+					},
+					"requires": [
+						"allOf",
+						[
+							"blacksmith"
+						],
+						[
+							"dwellingLvl1"
+						]
+					]
+				},
+				"dwellingUpLvl3": {
+					"name": "Upg. Chaneque Grove",
+					"description": "The Upg. Chaneque Grove allows you to recruit Idol Chaneques and Wild Chaneques, and to convert one into the other in town.",
+					"cost": {
+						"gold": 2000,
+						"ore": 5,
+						"crystal": 2
+					},
+					"upgrades": "dwellingLvl3"
+				},
+				"dwellingUp2Lvl3": {
+					"name": "Upg. Chaneque Grove",
+					"description": "The Upg. Chaneque Grove allows you to recruit Idol Chaneques and Wild Chaneques, and to convert one into the other in town.",
+					"cost": {
+						"gold": 2000,
+						"ore": 5,
+						"crystal": 2
+					},
+					"upgrades": "dwellingUpLvl3",
+					"mode": "auto"
+				},
+				"dwellingLvl4": {
+					"name": "Serpent Temple",
+					"description": "The Serpent Temple allows you to recruit Maquizcoatls.",
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"crystal": 3
+					},
+					"requires": [
+						"allOf",
+						[
+							"dwellingLvl2"
+						],
+						[
+							"dwellingLvl3"
+						]
+					]
+				},
+				"dwellingUpLvl4": {
+					"name": "Upg. Serpent Temple",
+					"description": "The Upg. Serpent Temple allows you to recruit Gold Maquizcoatls and Smoke Maquizcoatls, and to convert one into the other in town.",
+					"cost": {
+						"gold": 2500,
+						"wood": 5,
+						"crystal": 3
+					},
+					"upgrades": "dwellingLvl4"
+				},
+				"dwellingUp2Lvl4": {
+					"name": "Upg. Serpent Temple",
+					"description": "The Upg. Serpent Temple allows you to recruit Gold Maquizcoatls and Smoke Maquizcoatls, and to convert one into the other in town.",
+					"cost": {
+						"gold": 2500,
+						"wood": 5,
+						"crystal": 3
+					},
+					"upgrades": "dwellingUpLvl4",
+					"mode": "auto"
+				},
+				"dwellingLvl5": {
+					"name": "Ahuizotl Lake",
+					"description": "The Ahuizotl Lake allows you to recruit Ahuizotls.",
+					"cost": {
+						"gold": 3000,
+						"wood": 5,
+						"ore": 5,
+						"crystal": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"dwellingLvl4"
+						]
+					]
+				},
+				"dwellingUpLvl5": {
+					"name": "Upg. Ahuizotl Lake",
+					"description": "The Upg. Ahuizotl Lake allows you to recruit Deep Ahuizotls and Thorntail Ahuizotls, and to convert one into the other in town.",
+					"cost": {
+						"gold": 4000,
+						"ore": 5,
+						"crystal": 5
+					},
+					"upgrades": "dwellingLvl5"
+				},
+				"dwellingUp2Lvl5": {
+					"name": "Upg. Ahuizotl Lake",
+					"description": "The Upg. Ahuizotl Lake allows you to recruit Deep Ahuizotls and Thorntail Ahuizotls, and to convert one into the other in town.",
+					"cost": {
+						"gold": 4000,
+						"ore": 5,
+						"crystal": 5
+					},
+					"upgrades": "dwellingUpLvl5",
+					"mode": "auto"
+				},
+				"dwellingLvl6": {
+					"name": "Butterfly Shrine",
+					"description": "The Butterfly Shrine allows you to recruit Black Butterflies.",
+					"cost": {
+						"gold": 3000,
+						"wood": 5,
+						"ore": 5,
+						"crystal": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"dwellingLvl4"
+						]
+					]
+				},
+				"dwellingUpLvl6": {
+					"name": "Upg. Butterfly Shrine",
+					"description": "The Upg. Butterfly Shrine allows you to recruit Blade Butterflies and Star Butterflies, and to convert one into the other in town.",
+					"cost": {
+						"gold": 4000,
+						"ore": 5,
+						"crystal": 5
+					},
+					"upgrades": "dwellingLvl6"
+				},
+				"dwellingUp2Lvl6": {
+					"name": "Upg. Butterfly Shrine",
+					"description": "The Upg. Butterfly Shrine allows you to recruit Blade Butterflies and Star Butterflies, and to convert one into the other in town.",
+					"cost": {
+						"gold": 4000,
+						"ore": 5,
+						"crystal": 5
+					},
+					"upgrades": "dwellingUpLvl6",
+					"mode": "auto"
+				},
+				"dwellingLvl7": {
+					"name": "Underworld Passage",
+					"description": "The Underworld Passage allows you to recruit Soul Guides.",
+					"cost": {
+						"gold": 5000,
+						"ore": 20,
+						"crystal": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"anyOf",
+							[
+								"dwellingLvl5"
+							],
+							[
+								"dwellingLvl6"
+							]
+						]
+					]
+				},
+				"dwellingUpLvl7": {
+					"name": "Upg. Underworld Passage",
+					"description": "The Upg. Underworld Passage allows you to recruit Netherfire Guides and Bone-Chain Guides, and to convert one into the other in town.",
+					"cost": {
+						"gold": 6000,
+						"ore": 10,
+						"crystal": 10
+					},
+					"upgrades": "dwellingLvl7"
+				},
+				"dwellingUp2Lvl7": {
+					"name": "Upg. Underworld Passage",
+					"description": "The Upg. Underworld Passage allows you to recruit Netherfire Guides and Bone-Chain Guides, and to convert one into the other in town.",
+					"cost": {
+						"gold": 6000,
+						"ore": 10,
+						"crystal": 10
+					},
+					"upgrades": "dwellingUpLvl7",
+					"mode": "auto"
+				},
+				"dwellingLvl8": {
+					"name": "Cipactli Gate",
+					"description": "The Cipactli Gate allows you to recruit Primal Cipactli.",
+					"cost": {
+						"gold": 20000,
+						"mercury": 10,
+						"sulfur": 10,
+						"crystal": 10,
+						"gems": 10
+					},
+					"requires": [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"dwellingLvl7"
+						]
+					]
+				},
+				"dwellingUpLvl8": {
+					"name": "Upg. Cipactli Gate",
+					"description": "The Upg. Cipactli Gate allows you to recruit Earth Cipactli and Sunblaze Cipactli, and to convert one into the other in town.",
+					"cost": {
+						"gold": 25000,
+						"mercury": 10,
+						"sulfur": 10,
+						"crystal": 10,
+						"gems": 10
+					},
+					"upgrades": "dwellingLvl8"
+				},
+				"dwellingUp2Lvl8": {
+					"name": "Upg. Cipactli Gate",
+					"description": "The Upg. Cipactli Gate allows you to recruit Earth Cipactli and Sunblaze Cipactli, and to convert one into the other in town.",
+					"cost": {
+						"gold": 25000,
+						"mercury": 10,
+						"sulfur": 10,
+						"crystal": 10,
+						"gems": 10
+					},
+					"upgrades": "dwellingUpLvl8",
+					"mode": "auto"
+				},
+				"villageHall": {
+					"name": "Village Hall",
+					"description": "The Village Hall lets you buy town buildings and provides 500 gold per day."
+				},
+				"townHall": {
+					"name": "Town Hall",
+					"description": "The Town Hall lets you buy town buildings and provides 1000 gold per day.",
+					"cost": {
+						"gold": 2500
+					},
+					"requires": [
+						"tavern"
+					]
+				},
+				"cityHall": {
+					"name": "City Hall",
+					"description": "The City Hall lets you buy town buildings and provides 2000 gold per day.",
+					"cost": {
+						"gold": 5000
+					},
+					"requires": [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"blacksmith"
+						]
+					]
+				},
+				"capitol": {
+					"name": "Capitol",
+					"description": "The Capitol provides 4000 gold per day.",
+					"cost": {
+						"gold": 10000
+					},
+					"requires": [
+						"castle"
+					]
+				},
+				"fort": {
+					"name": "Fort",
+					"description": "The Fort provides the town with walls.",
+					"cost": {
+						"gold": 5000,
+						"wood": 20,
+						"ore": 20
+					}
+				},
+				"citadel": {
+					"name": "Citadel",
+					"description": "The Citadel increases base creature growth by 50% and improves the town's defenses.",
+					"cost": {
+						"gold": 2500,
+						"ore": 5
+					}
+				},
+				"castle": {
+					"name": "Castle",
+					"description": "The Castle adds two arrow towers to the town's defenses and doubles the base growth of creatures.",
+					"cost": {
+						"gold": 5000,
+						"wood": 10,
+						"ore": 10
+					}
+				},
+				"tavern": {
+					"name": "Tavern",
+					"description": "The Tavern raises the morale of the garrison.",
+					"cost": {
+						"gold": 500,
+						"wood": 5
+					}
+				},
+				"marketplace": {
+					"name": "Marketplace",
+					"description": "The Marketplace lets you trade resources (the more marketplaces you own, the better the rates).",
+					"cost": {
+						"gold": 500,
+						"wood": 5
+					}
+				},
+				"shipyard": {
+					"name": "Shipyard",
+					"description": "The Shipyard lets you build ships.",
+					"cost": {
+						"gold": 2000,
+						"wood": 20
+					}
+				},
+				"ship": {},
+				"resourceSilo": {
+					"name": "Resource Silo",
+					"description": "The Resource Silo provides 1 crystal per day.",
+					"cost": {
+						"gold": 5000,
+						"ore": 5
+					},
+					"produce": {
+						"crystal": 1
+					}
+				},
+				"mageGuild1": {
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"ore": 5
+					},
+					"name": "Mage Guild Level 1",
+					"description": "Visiting heroes who enter the Mage Guild can learn the spells in it."
+				},
+				"mageGuild2": {
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 4,
+						"sulfur": 4,
+						"crystal": 4,
+						"gems": 4
+					},
+					"name": "Mage Guild Level 2",
+					"description": "Visiting heroes who enter the Mage Guild can learn the spells in it."
+				},
+				"mageGuild3": {
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 6,
+						"sulfur": 6,
+						"crystal": 6,
+						"gems": 6
+					},
+					"name": "Mage Guild Level 3",
+					"description": "Visiting heroes who enter the Mage Guild can learn the spells in it."
+				},
+				"mageGuild4": {
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 8,
+						"sulfur": 8,
+						"crystal": 8,
+						"gems": 8
+					},
+					"name": "Mage Guild Level 4",
+					"description": "Visiting heroes who enter the Mage Guild can learn the spells in it."
+				},
+				"mageGuild5": {
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 10,
+						"sulfur": 10,
+						"crystal": 10,
+						"gems": 10
+					},
+					"name": "Mage Guild Level 5",
+					"description": "Visiting heroes who enter the Mage Guild can learn the spells in it."
+				},
+				"blacksmith": {
+					"name": "Blacksmith",
+					"description": "The Blacksmith provides your armies with Ballistae.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5
+					},
+					"warMachine": "ballista"
+				},
+				"special1": {
+					"name": "Temple of the Gods",
+					"description": "The Temple of the Gods blesses each visiting hero once, by the major god the hero serves:\nheroes of Huitzilopochtli Attack +1, of Tezcatlipoca Spell Power +1, of Quetzalcoatl Knowledge +1, other heroes Defense +1.",
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"ore": 5
+					},
+					"requires": [
+						"mageGuild1"
+					],
+					"configuration": {
+						"visitMode": "hero",
+						"rewards": [
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomAztSunClass"
+									]
+								},
+								"message": "You lay offerings before the image of Huitzilopochtli, and the god of sun and war grants you valor. (Attack +1)",
+								"primary": {
+									"attack": 1
+								}
+							},
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomAztSmokeClass"
+									]
+								},
+								"message": "You lay offerings before the image of Tezcatlipoca, and the god of the smoking mirror grants you power. (Spell Power +1)",
+								"primary": {
+									"spellpower": 1
+								}
+							},
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomAztFeatherClass"
+									]
+								},
+								"message": "You lay offerings before the image of Quetzalcoatl, and the Feathered Serpent grants you wisdom. (Knowledge +1)",
+								"primary": {
+									"knowledge": 1
+								}
+							},
+							{
+								"limiter": {
+									"noneOf": [
+										{
+											"heroClasses": [
+												"aomAztSunClass",
+												"aomAztSmokeClass",
+												"aomAztFeatherClass"
+											]
+										}
+									]
+								},
+								"message": "The Aztec gods do not know you, yet the temple steps put your mind at ease. (Defense +1)",
+								"primary": {
+									"defence": 1
+								}
+							}
+						]
+					}
+				},
+				"special2": {
+					"name": "Flower Altar",
+					"description": "Accepts only captives taken alive in the Flower War: 50 experience for each.\nWith a hero in town, click the altar and choose how many to offer: 1, 5, 10, 25, 50 or 100.",
+					"cost": {
+						"gold": 2000,
+						"ore": 5,
+						"crystal": 5
+					},
+					"requires": [
+						"marketplace"
+					],
+					"manualHeroVisit": true,
+					"configuration": {
+						"visitMode": "unlimited",
+						"selectMode": "selectPlayer",
+						"canRefuse": true,
+						"onSelectMessage": "Flower Altar\n\nChoose how many captives to offer this time (50 experience each).",
+						"onEmpty": [
+							{
+								"message": "The Flower Altar accepts only captives taken alive in the Flower War, and your army has none (the army must also keep some other troops after the offering)."
+							}
+						],
+						"rewards": [
+							{
+								"limiter": {
+									"creatures": [
+										{
+											"type": "aom-aztec:aomAztCaptive",
+											"amount": 100
+										}
+									],
+									"hasExtraCreatures": true
+								},
+								"takenCreatures": [
+									{
+										"type": "aom-aztec:aomAztCaptive",
+										"amount": 100
+									}
+								],
+								"heroExperience": 5000,
+								"message": "You offer 100 captives at the Flower Altar."
+							},
+							{
+								"limiter": {
+									"creatures": [
+										{
+											"type": "aom-aztec:aomAztCaptive",
+											"amount": 50
+										}
+									],
+									"hasExtraCreatures": true
+								},
+								"takenCreatures": [
+									{
+										"type": "aom-aztec:aomAztCaptive",
+										"amount": 50
+									}
+								],
+								"heroExperience": 2500,
+								"message": "You offer 50 captives at the Flower Altar."
+							},
+							{
+								"limiter": {
+									"creatures": [
+										{
+											"type": "aom-aztec:aomAztCaptive",
+											"amount": 25
+										}
+									],
+									"hasExtraCreatures": true
+								},
+								"takenCreatures": [
+									{
+										"type": "aom-aztec:aomAztCaptive",
+										"amount": 25
+									}
+								],
+								"heroExperience": 1250,
+								"message": "You offer 25 captives at the Flower Altar."
+							},
+							{
+								"limiter": {
+									"creatures": [
+										{
+											"type": "aom-aztec:aomAztCaptive",
+											"amount": 10
+										}
+									],
+									"hasExtraCreatures": true
+								},
+								"takenCreatures": [
+									{
+										"type": "aom-aztec:aomAztCaptive",
+										"amount": 10
+									}
+								],
+								"heroExperience": 500,
+								"message": "You offer 10 captives at the Flower Altar."
+							},
+							{
+								"limiter": {
+									"creatures": [
+										{
+											"type": "aom-aztec:aomAztCaptive",
+											"amount": 5
+										}
+									],
+									"hasExtraCreatures": true
+								},
+								"takenCreatures": [
+									{
+										"type": "aom-aztec:aomAztCaptive",
+										"amount": 5
+									}
+								],
+								"heroExperience": 250,
+								"message": "You offer 5 captives at the Flower Altar."
+							},
+							{
+								"limiter": {
+									"creatures": [
+										{
+											"type": "aom-aztec:aomAztCaptive",
+											"amount": 1
+										}
+									],
+									"hasExtraCreatures": true
+								},
+								"takenCreatures": [
+									{
+										"type": "aom-aztec:aomAztCaptive",
+										"amount": 1
+									}
+								],
+								"heroExperience": 50,
+								"message": "You offer 1 captive at the Flower Altar."
+							}
+						]
+					}
+				},
+				"special3": {
+					"name": "Warrior School",
+					"description": "The Warrior School lowers the damage all your Aztec troops need for a Battlefield Promotion from 150% to 100% of the stack's total health (counted once however many towns).\nEach visiting hero gains Attack +1 on the first visit.",
+					"cost": {
+						"gold": 2500,
+						"wood": 5,
+						"ore": 5
+					},
+					"requires": [
+						"dwellingLvl2"
+					],
+					"bonuses": [
+						{
+							"type": "AOM_AZT_SCHOOL",
+							"val": 50,
+							"valueType": "BASE_NUMBER",
+							"propagator": "PLAYER",
+							"stacking": "aomAztSchool"
+						}
+					],
+					"configuration": {
+						"visitMode": "hero",
+						"rewards": [
+							{
+								"message": "In the school yard the veterans teach you how eagle and jaguar warriors fight. (Attack +1)",
+								"primary": {
+									"attack": 1
+								}
+							}
+						]
+					}
+				},
+				"special4": {
+					"name": "Tonalli Shrine",
+					"description": "The Tonalli Shrine gathers 10 captives each week; the first visiting hero may take them.",
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"mercury": 5
+					},
+					"requires": [
+						"special2"
+					],
+					"configuration": {
+						"visitMode": "once",
+						"resetParameters": {
+							"days": 7,
+							"visitors": true,
+							"rewards": true
+						},
+						"onEmptyMessage": "There is no free slot in your army.",
+						"rewards": [
+							{
+								"limiter": {
+									"canReceiveCreatures": [
+										{
+											"type": "aom-aztec:aomAztCaptive",
+											"amount": 10
+										}
+									]
+								},
+								"creatures": [
+									{
+										"type": "aom-aztec:aomAztCaptive",
+										"amount": 10
+									}
+								],
+								"message": "Following the tonalli calendar, the priests hand over this week's 10 captives to you."
+							}
+						]
+					}
+				},
+				"grail": {
+					"name": "Templo Mayor",
+					"description": "The Templo Mayor increases the town's income by 5000 gold per day and creature growth by 50%.\nAge of the Fifth Sun: capture +10% for all your Aztec heroes; the first Descent in each battle costs no captives.\nHeroes of the Aztec classes who visit this town learn {Gate of the Dead}: in battle it calls the Lord of Mictlan with Death Owls and Tzitzimime to fight for 3 rounds, the whole enemy army is corrupted and its dead rise as your Ash Wraiths.\nThe underworld gate beneath the Templo Mayor opens once a week: recruit 3 Death Owls (780 gold each) and 4 Tzitzimime (460 gold each) per week.",
+					"bonuses": [
+						{
+							"type": "UNDEAD_RAISE_PERCENTAGE",
+							"val": 10,
+							"propagator": "PLAYER",
+							"stacking": "aomAztFifthSunAge",
+							"limiters": [
+								{
+									"type": "HAS_ANOTHER_BONUS_LIMITER",
+									"parameters": [
+										"IMPROVED_NECROMANCY",
+										"aomAztCaptive"
+									]
+								}
+							]
+						},
+						{
+							"type": "AOM_AZT_SUN5",
+							"val": 1,
+							"propagator": "PLAYER",
+							"stacking": "aomAztFifthSunAge"
+						}
+					],
+					"configuration": {
+						"visitMode": "once",
+						"selectMode": "selectPlayer",
+						"resetParameters": {
+							"days": 7,
+							"visitors": true,
+							"rewards": true
+						},
+						"rewards": [
+							{
+								"limiter": {
+									"resources": {
+										"gold": 2340
+									},
+									"canReceiveCreatures": [
+										{
+											"type": "aomAztOwl",
+											"amount": 1
+										}
+									],
+									"heroClasses": [
+										"aomAztSunClass",
+										"aomAztSmokeClass",
+										"aomAztFeatherClass"
+									]
+								},
+								"description": "Recruit 3 Death Owls (2340 gold)",
+								"message": "The priests open the stone gate beneath the temple; 3 Death Owls walk out of the underworld and join your army. You commit to memory the prayer that opens the underworld gate beneath the Templo Mayor. (Gate of the Dead learned)",
+								"resources": {
+									"gold": -2340
+								},
+								"creatures": [
+									{
+										"type": "aomAztOwl",
+										"amount": 3
+									}
+								],
+								"bonuses": [
+									{
+										"type": "SPELL",
+										"subtype": "aomAztMictlanGate",
+										"val": 0,
+										"duration": "PERMANENT"
+									}
+								]
+							},
+							{
+								"limiter": {
+									"resources": {
+										"gold": 1840
+									},
+									"canReceiveCreatures": [
+										{
+											"type": "aomAztTzitzimitl",
+											"amount": 1
+										}
+									],
+									"heroClasses": [
+										"aomAztSunClass",
+										"aomAztSmokeClass",
+										"aomAztFeatherClass"
+									]
+								},
+								"description": "Recruit 4 Tzitzimime (1840 gold)",
+								"message": "The priests open the stone gate beneath the temple; 4 Tzitzimime walk out of the underworld and join your army. You commit to memory the prayer that opens the underworld gate beneath the Templo Mayor. (Gate of the Dead learned)",
+								"resources": {
+									"gold": -1840
+								},
+								"creatures": [
+									{
+										"type": "aomAztTzitzimitl",
+										"amount": 4
+									}
+								],
+								"bonuses": [
+									{
+										"type": "SPELL",
+										"subtype": "aomAztMictlanGate",
+										"val": 0,
+										"duration": "PERMANENT"
+									}
+								]
+							},
+							{
+								"limiter": {
+									"resources": {
+										"gold": 4180
+									},
+									"canReceiveCreatures": [
+										{
+											"type": "aomAztOwl",
+											"amount": 1
+										},
+										{
+											"type": "aomAztTzitzimitl",
+											"amount": 1
+										}
+									],
+									"heroClasses": [
+										"aomAztSunClass",
+										"aomAztSmokeClass",
+										"aomAztFeatherClass"
+									]
+								},
+								"description": "Recruit 3 Death Owls and 4 Tzitzimime (4180 gold)",
+								"message": "The priests open the stone gate beneath the temple; 3 Death Owls and 4 Tzitzimime walk out of the underworld and join your army. You commit to memory the prayer that opens the underworld gate beneath the Templo Mayor. (Gate of the Dead learned)",
+								"resources": {
+									"gold": -4180
+								},
+								"creatures": [
+									{
+										"type": "aomAztOwl",
+										"amount": 3
+									},
+									{
+										"type": "aomAztTzitzimitl",
+										"amount": 4
+									}
+								],
+								"bonuses": [
+									{
+										"type": "SPELL",
+										"subtype": "aomAztMictlanGate",
+										"val": 0,
+										"duration": "PERMANENT"
+									}
+								]
+							},
+							{
+								"limiter": {
+									"resources": {
+										"gold": 2340
+									},
+									"canReceiveCreatures": [
+										{
+											"type": "aomAztOwl",
+											"amount": 1
+										}
+									],
+									"noneOf": [
+										{
+											"heroClasses": [
+												"aomAztSunClass",
+												"aomAztSmokeClass",
+												"aomAztFeatherClass"
+											]
+										}
+									]
+								},
+								"description": "Recruit 3 Death Owls (2340 gold)",
+								"message": "The priests open the stone gate beneath the temple; 3 Death Owls walk out of the underworld and join your army.",
+								"resources": {
+									"gold": -2340
+								},
+								"creatures": [
+									{
+										"type": "aomAztOwl",
+										"amount": 3
+									}
+								]
+							},
+							{
+								"limiter": {
+									"resources": {
+										"gold": 1840
+									},
+									"canReceiveCreatures": [
+										{
+											"type": "aomAztTzitzimitl",
+											"amount": 1
+										}
+									],
+									"noneOf": [
+										{
+											"heroClasses": [
+												"aomAztSunClass",
+												"aomAztSmokeClass",
+												"aomAztFeatherClass"
+											]
+										}
+									]
+								},
+								"description": "Recruit 4 Tzitzimime (1840 gold)",
+								"message": "The priests open the stone gate beneath the temple; 4 Tzitzimime walk out of the underworld and join your army.",
+								"resources": {
+									"gold": -1840
+								},
+								"creatures": [
+									{
+										"type": "aomAztTzitzimitl",
+										"amount": 4
+									}
+								]
+							},
+							{
+								"limiter": {
+									"resources": {
+										"gold": 4180
+									},
+									"canReceiveCreatures": [
+										{
+											"type": "aomAztOwl",
+											"amount": 1
+										},
+										{
+											"type": "aomAztTzitzimitl",
+											"amount": 1
+										}
+									],
+									"noneOf": [
+										{
+											"heroClasses": [
+												"aomAztSunClass",
+												"aomAztSmokeClass",
+												"aomAztFeatherClass"
+											]
+										}
+									]
+								},
+								"description": "Recruit 3 Death Owls and 4 Tzitzimime (4180 gold)",
+								"message": "The priests open the stone gate beneath the temple; 3 Death Owls and 4 Tzitzimime walk out of the underworld and join your army.",
+								"resources": {
+									"gold": -4180
+								},
+								"creatures": [
+									{
+										"type": "aomAztOwl",
+										"amount": 3
+									},
+									{
+										"type": "aomAztTzitzimitl",
+										"amount": 4
+									}
+								]
+							},
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomAztSunClass",
+										"aomAztSmokeClass",
+										"aomAztFeatherClass"
+									]
+								},
+								"description": "Only learn the opening prayer",
+								"message": "The priests of the Templo Mayor lead you below the temple, to a stone gate that opens on Mictlan. You commit to memory the prayer that opens the underworld gate beneath the Templo Mayor. (Gate of the Dead learned)",
+								"bonuses": [
+									{
+										"type": "SPELL",
+										"subtype": "aomAztMictlanGate",
+										"val": 0,
+										"duration": "PERMANENT"
+									}
+								]
+							}
+						],
+						"onSelectMessage": "Beneath the Templo Mayor stands a stone gate carved with skulls, and behind it lies Mictlan. The Death Owls, messengers of the Lord of the Dead, and the fallen star demons, the Tzitzimime, wait there to be called.",
+						"onVisitedMessage": "The underworld gate has already opened this week. Come back next week.",
+						"onEmptyMessage": "The stone gate beneath the Templo Mayor stays shut. You lack the gold, or there is no free slot in your army."
+					},
+					"manualHeroVisit": true
+				},
+				"horde1": {
+					"name": "Weapon Workshop",
+					"description": "The Weapon Workshop increases the weekly growth of Veteran Archers, Firefeather Archers and Blowgunners by 6.",
+					"cost": {
+						"gold": 1000
+					},
+					"upgrades": "dwellingLvl1"
+				},
+				"horde1Upgr": {
+					"name": "Weapon Workshop",
+					"description": "The Weapon Workshop increases the weekly growth of Veteran Archers, Firefeather Archers and Blowgunners by 6.",
+					"cost": {
+						"gold": 1000
+					},
+					"upgrades": "dwellingUp2Lvl1",
+					"requires": [
+						"horde1"
+					],
+					"mode": "auto"
+				},
+				"extraCapitol": {
+					"name": "Archaic Age",
+					"description": "Aztec towns start in the Archaic Age. When all buildings of an age are built, the town enters the next age automatically.\nNext age: {Classical Age} - needs Tavern, Fort, Marketplace, Warrior Hut and Noble's Hut.\nThe Calendar Stone bears the four suns that have perished. A hero who enters the town with a Sun Stone sets it into the Calendar Stone, and your kingdom gains a permanent upgrade: Jaguar Sun Stone - Aztec troops Attack +1; Wind Sun Stone - Aztec troops Speed +1; Fire Rain Sun Stone - Aztec troops take -25% fire spell damage, Aztec heroes' fire spells +10%; Water Sun Stone - growth of level 1-4 dwellings in Aztec towns +1. Once all four are set, the Fifth Sun rises: growth of level 5-7 dwellings in Aztec towns +1 more.",
+					"mode": "auto",
+					"cost": {},
+					"requires": [
+						"villageHall"
+					],
+					"configuration": {
+						"visitMode": "unlimited",
+						"selectMode": "selectAll",
+						"rewards": [
+							{
+								"message": "You set the Jaguar Sun Stone into the Calendar Stone. A ring of carvings lights up, and the vanished sun lends its strength to your kingdom: Aztec troops Attack +1.",
+								"limiter": {
+									"artifacts": [
+										{
+											"type": "aomAztSunJaguar"
+										}
+									]
+								},
+								"takenArtifacts": [
+									"aomAztSunJaguar"
+								],
+								"playerBonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"val": 1,
+										"subtype": "attack",
+										"limiters": [
+											"allOf",
+											"CREATURES_ONLY",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											}
+										],
+										"stacking": "aomAztSunJaguar"
+									},
+									{
+										"type": "AOM_AZT_SUN_JAGUAR",
+										"val": 1,
+										"stacking": "aomAztSunMark_aomAztSunJaguar"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel5",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_JAGUAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WIND"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_FIRERAIN"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WATER"
+											}
+										],
+										"stacking": "aomAztFifthSunPrize"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel6",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_JAGUAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WIND"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_FIRERAIN"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WATER"
+											}
+										],
+										"stacking": "aomAztFifthSunPrize"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel7",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_JAGUAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WIND"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_FIRERAIN"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WATER"
+											}
+										],
+										"stacking": "aomAztFifthSunPrize"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "combatEventAfterMove",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_JAGUAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WIND"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_FIRERAIN"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WATER"
+											}
+										],
+										"stacking": "aomAztFifthSunPrize"
+									}
+								]
+							},
+							{
+								"message": "You set the Wind Sun Stone into the Calendar Stone. A ring of carvings lights up, and the vanished sun lends its strength to your kingdom: Aztec troops Speed +1.",
+								"limiter": {
+									"artifacts": [
+										{
+											"type": "aomAztSunWind"
+										}
+									]
+								},
+								"takenArtifacts": [
+									"aomAztSunWind"
+								],
+								"playerBonuses": [
+									{
+										"type": "STACKS_SPEED",
+										"val": 1,
+										"limiters": [
+											"allOf",
+											"CREATURES_ONLY",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											}
+										],
+										"stacking": "aomAztSunWind"
+									},
+									{
+										"type": "AOM_AZT_SUN_WIND",
+										"val": 1,
+										"stacking": "aomAztSunMark_aomAztSunWind"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel5",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_JAGUAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WIND"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_FIRERAIN"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WATER"
+											}
+										],
+										"stacking": "aomAztFifthSunPrize"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel6",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_JAGUAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WIND"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_FIRERAIN"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WATER"
+											}
+										],
+										"stacking": "aomAztFifthSunPrize"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel7",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_JAGUAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WIND"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_FIRERAIN"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WATER"
+											}
+										],
+										"stacking": "aomAztFifthSunPrize"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "combatEventAfterMove",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_JAGUAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WIND"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_FIRERAIN"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WATER"
+											}
+										],
+										"stacking": "aomAztFifthSunPrize"
+									}
+								]
+							},
+							{
+								"message": "You set the Fire Rain Sun Stone into the Calendar Stone. A ring of carvings lights up, and the vanished sun lends its strength to your kingdom: Aztec troops take -25% fire spell damage, Aztec heroes' fire spells deal +10% damage.",
+								"limiter": {
+									"artifacts": [
+										{
+											"type": "aomAztSunFireRain"
+										}
+									]
+								},
+								"takenArtifacts": [
+									"aomAztSunFireRain"
+								],
+								"playerBonuses": [
+									{
+										"type": "SPELL_DAMAGE_REDUCTION",
+										"val": 25,
+										"subtype": "fire",
+										"limiters": [
+											"allOf",
+											"CREATURES_ONLY",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											}
+										],
+										"stacking": "aomAztSunFire"
+									},
+									{
+										"type": "SPELL_DAMAGE",
+										"val": 10,
+										"subtype": "fire",
+										"limiters": [
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											}
+										],
+										"stacking": "aomAztSunFireH"
+									},
+									{
+										"type": "AOM_AZT_SUN_FIRERAIN",
+										"val": 1,
+										"stacking": "aomAztSunMark_aomAztSunFireRain"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel5",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_JAGUAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WIND"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_FIRERAIN"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WATER"
+											}
+										],
+										"stacking": "aomAztFifthSunPrize"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel6",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_JAGUAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WIND"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_FIRERAIN"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WATER"
+											}
+										],
+										"stacking": "aomAztFifthSunPrize"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel7",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_JAGUAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WIND"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_FIRERAIN"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WATER"
+											}
+										],
+										"stacking": "aomAztFifthSunPrize"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "combatEventAfterMove",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_JAGUAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WIND"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_FIRERAIN"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WATER"
+											}
+										],
+										"stacking": "aomAztFifthSunPrize"
+									}
+								]
+							},
+							{
+								"message": "You set the Water Sun Stone into the Calendar Stone. A ring of carvings lights up, and the vanished sun lends its strength to your kingdom: weekly growth of level 1-4 dwellings in Aztec towns +1.",
+								"limiter": {
+									"artifacts": [
+										{
+											"type": "aomAztSunWater"
+										}
+									]
+								},
+								"takenArtifacts": [
+									"aomAztSunWater"
+								],
+								"playerBonuses": [
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel1",
+										"limiters": [
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											}
+										],
+										"stacking": "aomAztSunWater1"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel2",
+										"limiters": [
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											}
+										],
+										"stacking": "aomAztSunWater2"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel3",
+										"limiters": [
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											}
+										],
+										"stacking": "aomAztSunWater3"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel4",
+										"limiters": [
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											}
+										],
+										"stacking": "aomAztSunWater4"
+									},
+									{
+										"type": "AOM_AZT_SUN_WATER",
+										"val": 1,
+										"stacking": "aomAztSunMark_aomAztSunWater"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel5",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_JAGUAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WIND"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_FIRERAIN"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WATER"
+											}
+										],
+										"stacking": "aomAztFifthSunPrize"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel6",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_JAGUAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WIND"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_FIRERAIN"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WATER"
+											}
+										],
+										"stacking": "aomAztFifthSunPrize"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "creatureLevel7",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_JAGUAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WIND"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_FIRERAIN"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WATER"
+											}
+										],
+										"stacking": "aomAztFifthSunPrize"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"val": 1,
+										"subtype": "combatEventAfterMove",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomAztec"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_JAGUAR"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WIND"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_FIRERAIN"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_AZT_SUN_WATER"
+											}
+										],
+										"stacking": "aomAztFifthSunPrize"
+									}
+								]
+							}
+						]
+					}
+				},
+				"horde2": {
+					"name": "Classical Age",
+					"description": "Reached automatically once all of this age's buildings are built in the town.\nLevel 1-2 creature growth +2 per week.\nNext age: {Heroic Age} - needs Town Hall, Mage Guild Level 2, Citadel, Blacksmith, Chaneque Grove and Serpent Temple.",
+					"mode": "auto",
+					"cost": {},
+					"upgrades": "extraCapitol",
+					"requires": [
+						"allOf",
+						[
+							"tavern"
+						],
+						[
+							"fort"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"dwellingLvl1"
+						],
+						[
+							"dwellingLvl2"
+						]
+					],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel1",
+							"val": 2
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel2",
+							"val": 2
+						}
+					],
+					"configuration": {
+						"visitMode": "once",
+						"rewards": [
+							{
+								"message": "This town has entered the {Classical Age}.\n\nLevel 1-2 creature growth +2 per week."
+							}
+						]
+					}
+				},
+				"horde2Upgr": {
+					"name": "Heroic Age",
+					"description": "Reached automatically once all of this age's buildings are built in the town.\nLevel 1-2 creature growth +3 per week, level 3-4 +1 per week.\nExperience your troops gain +20% (counted once however many towns).\nNext age: {Mythic Age} - needs City Hall, Mage Guild Level 3, Castle, Temple of the Gods, Ahuizotl Lake or Butterfly Shrine, and Underworld Passage.",
+					"mode": "auto",
+					"cost": {},
+					"upgrades": "horde2",
+					"requires": [
+						"allOf",
+						[
+							"townHall"
+						],
+						[
+							"mageGuild2"
+						],
+						[
+							"citadel"
+						],
+						[
+							"blacksmith"
+						],
+						[
+							"dwellingLvl3"
+						],
+						[
+							"dwellingLvl4"
+						]
+					],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel1",
+							"val": 3
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel2",
+							"val": 3
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel3",
+							"val": 1
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel4",
+							"val": 1
+						},
+						{
+							"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomAztHeroicAge"
+						}
+					],
+					"configuration": {
+						"visitMode": "once",
+						"rewards": [
+							{
+								"message": "This town has entered the {Heroic Age}.\n\nLevel 1-2 creature growth +3 per week, level 3-4 +1 per week.\nExperience your troops gain +20% (counted once however many towns)."
+							}
+						]
+					},
+					"upgradeReplacesBonuses": true
+				},
+				"extraTownHall": {
+					"name": "Mythic Age",
+					"description": "Reached automatically once all of this age's buildings are built in the town.\nLevel 1-2 creature growth +3 per week, level 3-4 +2 per week.\nExperience your troops gain +20% (counted once however many towns).\nNext age: {Wonder Age} - needs Capitol, Mage Guild Level 5, Flower Altar, Resource Silo and Cipactli Gate.",
+					"mode": "auto",
+					"cost": {},
+					"upgrades": "horde2Upgr",
+					"requires": [
+						"allOf",
+						[
+							"cityHall"
+						],
+						[
+							"mageGuild3"
+						],
+						[
+							"castle"
+						],
+						[
+							"special1"
+						],
+						[
+							"anyOf",
+							[
+								"dwellingLvl5"
+							],
+							[
+								"dwellingLvl6"
+							]
+						],
+						[
+							"dwellingLvl7"
+						]
+					],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel1",
+							"val": 3
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel2",
+							"val": 3
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel3",
+							"val": 2
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel4",
+							"val": 2
+						},
+						{
+							"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomAztHeroicAge"
+						}
+					],
+					"configuration": {
+						"visitMode": "once",
+						"rewards": [
+							{
+								"message": "This town has entered the {Mythic Age}.\n\nLevel 1-2 creature growth +3 per week, level 3-4 +2 per week.\nExperience your troops gain +20% (counted once however many towns)."
+							}
+						]
+					},
+					"upgradeReplacesBonuses": true
+				},
+				"extraCityHall": {
+					"name": "Wonder Age",
+					"description": "Reached automatically once all of this age's buildings are built in the town.\nLevel 1-2 creature growth +3 per week, level 3-4 +2 per week, level 5-6 +1 per week.\nExperience your troops gain +20% (counted once however many towns).\nDefending troops +10% health.",
+					"mode": "auto",
+					"cost": {},
+					"upgrades": "extraTownHall",
+					"requires": [
+						"allOf",
+						[
+							"capitol"
+						],
+						[
+							"mageGuild5"
+						],
+						[
+							"special2"
+						],
+						[
+							"resourceSilo"
+						],
+						[
+							"dwellingLvl8"
+						]
+					],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel1",
+							"val": 3
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel2",
+							"val": 3
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel3",
+							"val": 2
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel4",
+							"val": 2
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel5",
+							"val": 1
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel6",
+							"val": 1
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel7",
+							"val": 1
+						},
+						{
+							"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomAztHeroicAge"
+						},
+						{
+							"type": "STACK_HEALTH",
+							"val": 10,
+							"valueType": "PERCENT_TO_BASE"
+						}
+					],
+					"configuration": {
+						"visitMode": "once",
+						"rewards": [
+							{
+								"message": "This town has entered the {Wonder Age}.\n\nLevel 1-2 creature growth +3 per week, level 3-4 +2 per week, level 5-6 +1 per week.\nExperience your troops gain +20% (counted once however many towns).\nDefending troops +10% health."
+							}
+						]
+					},
+					"upgradeReplacesBonuses": true
+				}
+			},
+			"guildSpells": {
+				"summonBoat": 4,
+				"scuttleBoat": 5,
+				"visions": 2,
+				"viewEarth": 3,
+				"disguise": 2,
+				"viewAir": 3,
+				"fly": 11,
+				"waterWalk": 10,
+				"dimensionDoor": 11,
+				"townPortal": 10,
+				"quicksand": 5,
+				"landMine": 8,
+				"forceField": 5,
+				"fireWall": 4,
+				"earthquake": 5,
+				"magicArrow": 30,
+				"iceBolt": 35,
+				"lightningBolt": 19,
+				"implosion": 10,
+				"chainLightning": 10,
+				"frostRing": 16,
+				"fireball": 8,
+				"inferno": 5,
+				"meteorShower": 10,
+				"destroyUndead": 9,
+				"shield": 6,
+				"airShield": 7,
+				"fireShield": 5,
+				"protectAir": 2,
+				"protectFire": 3,
+				"protectWater": 3,
+				"protectEarth": 4,
+				"antiMagic": 9,
+				"dispel": 10,
+				"magicMirror": 10,
+				"cure": 8,
+				"resurrection": 10,
+				"bless": 7,
+				"curse": 1,
+				"precision": 5,
+				"weakness": 2,
+				"stoneSkin": 7,
+				"disruptingRay": 5,
+				"prayer": 7,
+				"mirth": 4,
+				"sorrow": 5,
+				"fortune": 5,
+				"misfortune": 4,
+				"haste": 7,
+				"slow": 8,
+				"slayer": 5,
+				"frenzy": 5,
+				"counterstrike": 7,
+				"berserk": 5,
+				"hypnotize": 5,
+				"forgetfulness": 7,
+				"blind": 4,
+				"teleport": 8,
+				"removeObstacle": 5,
+				"clone": 7,
+				"earthElemental": 10,
+				"waterElemental": 10,
+				"airElemental": 5,
+				"aomAztBloodPact": 20,
+				"aomAztTailwind": 20,
+				"aomAztMirror": 20,
+				"aomAztLullaby": 20,
+				"aomAztNest": 20,
+				"aomAztAgave": 20,
+				"aomAztSwallow": 20,
+				"aomAztSnakes": 20,
+				"aomAztStarfall": 20,
+				"aomAztPurge": 20,
+				"aomAztCorrupt": 20,
+				"aomAztPillar": 20,
+				"aomAztVolcano": 20
+			},
+			"siege": {
+				"shooter": "aomAztArcher",
+				"imagePrefix": "aom/azt/siege/SgAz",
+				"gate": {
+					"arch": {
+						"x": 477,
+						"y": 238
+					},
+					"gate": {
+						"x": 399,
+						"y": 274
+					}
+				},
+				"moat": {
+					"bank": {
+						"x": 403,
+						"y": 80
+					},
+					"moat": {
+						"x": 410,
+						"y": 90
+					}
+				},
+				"static": {
+					"background": {
+						"x": 600,
+						"y": 49
+					},
+					"bottom": {
+						"x": 512,
+						"y": 347
+					},
+					"top": {
+						"x": 489,
+						"y": 79
+					}
+				},
+				"towers": {
+					"bottom": {
+						"battlement": {
+							"x": 602,
+							"y": 500
+						},
+						"creature": {
+							"x": 394,
+							"y": 299
+						},
+						"tower": {
+							"x": 602,
+							"y": 500
+						}
+					},
+					"keep": {
+						"battlement": {
+							"x": 720,
+							"y": 158
+						},
+						"creature": {
+							"x": 526,
+							"y": -29
+						},
+						"tower": {
+							"x": 720,
+							"y": 158
+						}
+					},
+					"top": {
+						"battlement": {
+							"x": 557,
+							"y": 24
+						},
+						"creature": {
+							"x": 342,
+							"y": -187
+						},
+						"tower": {
+							"x": 569,
+							"y": 35
+						}
+					}
+				},
+				"walls": {
+					"bottom": {
+						"x": 528,
+						"y": 350
+					},
+					"bottomMid": {
+						"x": 469,
+						"y": 291
+					},
+					"upper": {
+						"x": 524,
+						"y": 32
+					},
+					"upperMid": {
+						"x": 470,
+						"y": 127
+					}
+				},
+				"towerIconSmall": "aom/azt/town/icons/tower-small.png",
+				"towerIconLarge": "aom/azt/town/icons/tower-large.png"
+			},
+			"structures": {
+				"villageHall": {
+					"animation": "aom/azt/town/villageHall.json",
+					"area": "aom/azt/town/area/villageHall.png",
+					"border": "aom/azt/town/border/villageHall.png",
+					"x": 481,
+					"y": 256,
+					"z": 333
+				},
+				"townHall": {
+					"animation": "aom/azt/town/townHall.json",
+					"area": "aom/azt/town/area/townHall.png",
+					"border": "aom/azt/town/border/townHall.png",
+					"x": 481,
+					"y": 247,
+					"z": 333
+				},
+				"cityHall": {
+					"animation": "aom/azt/town/cityHall.json",
+					"area": "aom/azt/town/area/cityHall.png",
+					"border": "aom/azt/town/border/cityHall.png",
+					"x": 481,
+					"y": 240,
+					"z": 333
+				},
+				"capitol": {
+					"animation": "aom/azt/town/capitol.json",
+					"area": "aom/azt/town/area/capitol.png",
+					"border": "aom/azt/town/border/capitol.png",
+					"x": 480,
+					"y": 239,
+					"z": 334
+				},
+				"fort": {
+					"animation": "aom/azt/town/fort.json",
+					"area": "aom/azt/town/area/fort.png",
+					"border": "aom/azt/town/border/fort.png",
+					"x": 332,
+					"y": 126,
+					"z": 163
+				},
+				"citadel": {
+					"animation": "aom/azt/town/citadel.json",
+					"area": "aom/azt/town/area/citadel.png",
+					"border": "aom/azt/town/border/citadel.png",
+					"x": 332,
+					"y": 47,
+					"z": 163
+				},
+				"castle": {
+					"animation": "aom/azt/town/castle.json",
+					"area": "aom/azt/town/area/castle.png",
+					"border": "aom/azt/town/border/castle.png",
+					"x": 332,
+					"y": 2,
+					"z": 163
+				},
+				"tavern": {
+					"animation": "aom/azt/town/tavern.json",
+					"area": "aom/azt/town/area/tavern.png",
+					"border": "aom/azt/town/border/tavern.png",
+					"x": 107,
+					"y": 255,
+					"z": 322
+				},
+				"blacksmith": {
+					"animation": "aom/azt/town/blacksmith.json",
+					"area": "aom/azt/town/area/blacksmith.png",
+					"border": "aom/azt/town/border/blacksmith.png",
+					"x": 470,
+					"y": 192,
+					"z": 239
+				},
+				"marketplace": {
+					"animation": "aom/azt/town/marketplace.json",
+					"area": "aom/azt/town/area/marketplace.png",
+					"border": "aom/azt/town/border/marketplace.png",
+					"x": 606,
+					"y": 258,
+					"z": 329
+				},
+				"resourceSilo": {
+					"animation": "aom/azt/town/resourceSilo.json",
+					"area": "aom/azt/town/area/resourceSilo.png",
+					"border": "aom/azt/town/border/resourceSilo.png",
+					"x": 762,
+					"y": 262,
+					"z": 317
+				},
+				"shipyard": {
+					"animation": "aom/azt/town/shipyard.json",
+					"area": "aom/azt/town/area/shipyard.png",
+					"border": "aom/azt/town/border/shipyard.png",
+					"x": 673,
+					"y": 346,
+					"z": 374
+				},
+				"ship": {
+					"animation": "aom/azt/town/ship.json",
+					"area": "aom/azt/town/area/ship.png",
+					"border": "aom/azt/town/border/ship.png",
+					"x": 673,
+					"y": 346,
+					"z": 374,
+					"hidden": true
+				},
+				"special1": {
+					"animation": "aom/azt/town/special1.json",
+					"area": "aom/azt/town/area/special1.png",
+					"border": "aom/azt/town/border/special1.png",
+					"x": 260,
+					"y": 88,
+					"z": 156
+				},
+				"special2": {
+					"animation": "aom/azt/town/special2.json",
+					"area": "aom/azt/town/area/special2.png",
+					"border": "aom/azt/town/border/special2.png",
+					"x": 213,
+					"y": 112,
+					"z": 159
+				},
+				"special3": {
+					"animation": "aom/azt/town/special3.json",
+					"area": "aom/azt/town/area/special3.png",
+					"border": "aom/azt/town/border/special3.png",
+					"x": 509,
+					"y": 102,
+					"z": 156
+				},
+				"special4": {
+					"animation": "aom/azt/town/special4.json",
+					"area": "aom/azt/town/area/special4.png",
+					"border": "aom/azt/town/border/special4.png",
+					"x": 272,
+					"y": 170,
+					"z": 241
+				},
+				"grail": {
+					"animation": "aom/azt/town/grail.json",
+					"area": "aom/azt/town/area/grail.png",
+					"border": "aom/azt/town/border/grail.png",
+					"x": 683,
+					"y": 31,
+					"z": 158
+				},
+				"horde2": {
+					"animation": "aom/azt/town/horde2.json",
+					"area": "aom/azt/town/area/horde2.png",
+					"border": "aom/azt/town/border/horde2.png",
+					"x": 316,
+					"y": 202,
+					"z": 241
+				},
+				"horde2Upgr": {
+					"animation": "aom/azt/town/horde2Upgr.json",
+					"area": "aom/azt/town/area/horde2Upgr.png",
+					"border": "aom/azt/town/border/horde2Upgr.png",
+					"x": 314,
+					"y": 202,
+					"z": 245
+				},
+				"extraTownHall": {
+					"animation": "aom/azt/town/extraTownHall.json",
+					"area": "aom/azt/town/area/extraTownHall.png",
+					"border": "aom/azt/town/border/extraTownHall.png",
+					"x": 307,
+					"y": 206,
+					"z": 244
+				},
+				"extraCityHall": {
+					"animation": "aom/azt/town/extraCityHall.json",
+					"area": "aom/azt/town/area/extraCityHall.png",
+					"border": "aom/azt/town/border/extraCityHall.png",
+					"x": 306,
+					"y": 206,
+					"z": 246
+				},
+				"horde1": {
+					"animation": "aom/azt/town/horde1.json",
+					"area": "aom/azt/town/area/horde1.png",
+					"border": "aom/azt/town/border/horde1.png",
+					"x": 197,
+					"y": 181,
+					"z": 331,
+					"hidden": true
+				},
+				"horde1Upgr": {
+					"animation": "aom/azt/town/horde1Upgr.json",
+					"area": "aom/azt/town/area/horde1Upgr.png",
+					"border": "aom/azt/town/border/horde1Upgr.png",
+					"x": 200,
+					"y": 182,
+					"z": 331,
+					"hidden": true
+				},
+				"mageGuild1": {
+					"animation": "aom/azt/town/mageGuild1.json",
+					"area": "aom/azt/town/area/mageGuild1.png",
+					"border": "aom/azt/town/border/mageGuild1.png",
+					"x": 598,
+					"y": 67,
+					"z": 158
+				},
+				"mageGuild2": {
+					"animation": "aom/azt/town/mageGuild2.json",
+					"area": "aom/azt/town/area/mageGuild2.png",
+					"border": "aom/azt/town/border/mageGuild2.png",
+					"x": 573,
+					"y": 50,
+					"z": 158
+				},
+				"mageGuild3": {
+					"animation": "aom/azt/town/mageGuild3.json",
+					"area": "aom/azt/town/area/mageGuild3.png",
+					"border": "aom/azt/town/border/mageGuild3.png",
+					"x": 571,
+					"y": 38,
+					"z": 158
+				},
+				"mageGuild4": {
+					"animation": "aom/azt/town/mageGuild4.json",
+					"area": "aom/azt/town/area/mageGuild4.png",
+					"border": "aom/azt/town/border/mageGuild4.png",
+					"x": 588,
+					"y": 70,
+					"z": 158
+				},
+				"mageGuild5": {
+					"animation": "aom/azt/town/mageGuild5.json",
+					"area": "aom/azt/town/area/mageGuild5.png",
+					"border": "aom/azt/town/border/mageGuild5.png",
+					"x": 583,
+					"y": 62,
+					"z": 158
+				},
+				"dwellingLvl1": {
+					"animation": "aom/azt/town/dwellingLvl1.json",
+					"area": "aom/azt/town/area/dwellingLvl1.png",
+					"border": "aom/azt/town/border/dwellingLvl1.png",
+					"x": 225,
+					"y": 247,
+					"z": 316
+				},
+				"dwellingUpLvl1": {
+					"animation": "aom/azt/town/dwellingUpLvl1.json",
+					"area": "aom/azt/town/area/dwellingUpLvl1.png",
+					"border": "aom/azt/town/border/dwellingUpLvl1.png",
+					"x": 226,
+					"y": 249,
+					"z": 322
+				},
+				"dwellingUp2Lvl1": {
+					"animation": "aom/azt/town/dwellingUp2Lvl1.json",
+					"area": "aom/azt/town/area/dwellingUp2Lvl1.png",
+					"border": "aom/azt/town/border/dwellingUp2Lvl1.png",
+					"x": 226,
+					"y": 249,
+					"z": 322,
+					"hidden": true
+				},
+				"dwellingLvl2": {
+					"animation": "aom/azt/town/dwellingLvl2.json",
+					"area": "aom/azt/town/area/dwellingLvl2.png",
+					"border": "aom/azt/town/border/dwellingLvl2.png",
+					"x": 172,
+					"y": 181,
+					"z": 248
+				},
+				"dwellingUpLvl2": {
+					"animation": "aom/azt/town/dwellingUpLvl2.json",
+					"area": "aom/azt/town/area/dwellingUpLvl2.png",
+					"border": "aom/azt/town/border/dwellingUpLvl2.png",
+					"x": 173,
+					"y": 181,
+					"z": 248
+				},
+				"dwellingUp2Lvl2": {
+					"animation": "aom/azt/town/dwellingUp2Lvl2.json",
+					"area": "aom/azt/town/area/dwellingUp2Lvl2.png",
+					"border": "aom/azt/town/border/dwellingUp2Lvl2.png",
+					"x": 173,
+					"y": 181,
+					"z": 248,
+					"hidden": true
+				},
+				"dwellingLvl3": {
+					"animation": "aom/azt/town/dwellingLvl3.json",
+					"area": "aom/azt/town/area/dwellingLvl3.png",
+					"border": "aom/azt/town/border/dwellingLvl3.png",
+					"x": 113,
+					"y": 168,
+					"z": 235
+				},
+				"dwellingUpLvl3": {
+					"animation": "aom/azt/town/dwellingUpLvl3.json",
+					"area": "aom/azt/town/area/dwellingUpLvl3.png",
+					"border": "aom/azt/town/border/dwellingUpLvl3.png",
+					"x": 73,
+					"y": 128,
+					"z": 245
+				},
+				"dwellingUp2Lvl3": {
+					"animation": "aom/azt/town/dwellingUp2Lvl3.json",
+					"area": "aom/azt/town/area/dwellingUp2Lvl3.png",
+					"border": "aom/azt/town/border/dwellingUp2Lvl3.png",
+					"x": 73,
+					"y": 128,
+					"z": 245,
+					"hidden": true
+				},
+				"dwellingLvl4": {
+					"animation": "aom/azt/town/dwellingLvl4.json",
+					"area": "aom/azt/town/area/dwellingLvl4.png",
+					"border": "aom/azt/town/border/dwellingLvl4.png",
+					"x": 617,
+					"y": 189,
+					"z": 246
+				},
+				"dwellingUpLvl4": {
+					"animation": "aom/azt/town/dwellingUpLvl4.json",
+					"area": "aom/azt/town/area/dwellingUpLvl4.png",
+					"border": "aom/azt/town/border/dwellingUpLvl4.png",
+					"x": 617,
+					"y": 178,
+					"z": 246
+				},
+				"dwellingUp2Lvl4": {
+					"animation": "aom/azt/town/dwellingUp2Lvl4.json",
+					"area": "aom/azt/town/area/dwellingUp2Lvl4.png",
+					"border": "aom/azt/town/border/dwellingUp2Lvl4.png",
+					"x": 617,
+					"y": 178,
+					"z": 246,
+					"hidden": true
+				},
+				"dwellingLvl5": {
+					"animation": "aom/azt/town/dwellingLvl5.json",
+					"area": "aom/azt/town/area/dwellingLvl5.png",
+					"border": "aom/azt/town/border/dwellingLvl5.png",
+					"x": 17,
+					"y": 326,
+					"z": 354
+				},
+				"dwellingUpLvl5": {
+					"animation": "aom/azt/town/dwellingUpLvl5.json",
+					"area": "aom/azt/town/area/dwellingUpLvl5.png",
+					"border": "aom/azt/town/border/dwellingUpLvl5.png",
+					"x": 0,
+					"y": 334,
+					"z": 374
+				},
+				"dwellingUp2Lvl5": {
+					"animation": "aom/azt/town/dwellingUp2Lvl5.json",
+					"area": "aom/azt/town/area/dwellingUp2Lvl5.png",
+					"border": "aom/azt/town/border/dwellingUp2Lvl5.png",
+					"x": 0,
+					"y": 334,
+					"z": 374,
+					"hidden": true
+				},
+				"dwellingLvl6": {
+					"animation": "aom/azt/town/dwellingLvl6.json",
+					"area": "aom/azt/town/area/dwellingLvl6.png",
+					"border": "aom/azt/town/border/dwellingLvl6.png",
+					"x": 716,
+					"y": 212,
+					"z": 243
+				},
+				"dwellingUpLvl6": {
+					"animation": "aom/azt/town/dwellingUpLvl6.json",
+					"area": "aom/azt/town/area/dwellingUpLvl6.png",
+					"border": "aom/azt/town/border/dwellingUpLvl6.png",
+					"x": 721,
+					"y": 167,
+					"z": 243
+				},
+				"dwellingUp2Lvl6": {
+					"animation": "aom/azt/town/dwellingUp2Lvl6.json",
+					"area": "aom/azt/town/area/dwellingUp2Lvl6.png",
+					"border": "aom/azt/town/border/dwellingUp2Lvl6.png",
+					"x": 721,
+					"y": 167,
+					"z": 243,
+					"hidden": true
+				},
+				"dwellingLvl7": {
+					"animation": "aom/azt/town/dwellingLvl7.json",
+					"area": "aom/azt/town/area/dwellingLvl7.png",
+					"border": "aom/azt/town/border/dwellingLvl7.png",
+					"x": 140,
+					"y": 151,
+					"z": 197
+				},
+				"dwellingUpLvl7": {
+					"animation": "aom/azt/town/dwellingUpLvl7.json",
+					"area": "aom/azt/town/area/dwellingUpLvl7.png",
+					"border": "aom/azt/town/border/dwellingUpLvl7.png",
+					"x": 128,
+					"y": 108,
+					"z": 201
+				},
+				"dwellingUp2Lvl7": {
+					"animation": "aom/azt/town/dwellingUp2Lvl7.json",
+					"area": "aom/azt/town/area/dwellingUp2Lvl7.png",
+					"border": "aom/azt/town/border/dwellingUp2Lvl7.png",
+					"x": 128,
+					"y": 108,
+					"z": 201,
+					"hidden": true
+				},
+				"dwellingLvl8": {
+					"animation": "aom/azt/town/dwellingLvl8.json",
+					"area": "aom/azt/town/area/dwellingLvl8.png",
+					"border": "aom/azt/town/border/dwellingLvl8.png",
+					"x": 26,
+					"y": 223,
+					"z": 271
+				},
+				"dwellingUpLvl8": {
+					"animation": "aom/azt/town/dwellingUpLvl8.json",
+					"area": "aom/azt/town/area/dwellingUpLvl8.png",
+					"border": "aom/azt/town/border/dwellingUpLvl8.png",
+					"x": 6,
+					"y": 213,
+					"z": 279
+				},
+				"dwellingUp2Lvl8": {
+					"animation": "aom/azt/town/dwellingUp2Lvl8.json",
+					"area": "aom/azt/town/area/dwellingUp2Lvl8.png",
+					"border": "aom/azt/town/border/dwellingUp2Lvl8.png",
+					"x": 6,
+					"y": 213,
+					"z": 279,
+					"hidden": true
+				},
+				"animatedLake": {
+					"animation": "aom/azt/town/animatedLake.json",
+					"x": 58,
+					"y": 334,
+					"z": -1
+				},
+				"animatedVolcano": {
+					"animation": "aom/azt/town/animatedVolcano.json",
+					"x": 123,
+					"y": 0,
+					"z": -1
+				},
+				"extraCapitol": {
+					"animation": "aom/azt/town/extraCapitol.json",
+					"area": "aom/azt/town/area/extraCapitol.png",
+					"border": "aom/azt/town/border/extraCapitol.png",
+					"x": 316,
+					"y": 202,
+					"z": 240
+				}
+			},
+			"mapObject": {
+				"filters": {
+					"fort": [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							]
+						]
+					],
+					"castle": [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					]
+				},
+				"templates": {
+					"village": {
+						"animation": "aom/azt/map/aomAztVillage.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					},
+					"fort": {
+						"animation": "aom/azt/map/aomAztFort.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					},
+					"castle": {
+						"animation": "aom/azt/map/aomAztCastle.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					},
+					"capitol": {
+						"animation": "aom/azt/map/aomAztCapitol.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					}
+				}
+			},
+			"musicTheme": [
+				"music/aomAztTown"
+			],
+			"tavernVideo": "aomAztTavern.ogv",
+			"guildBackground": [
+				"aom/azt/town/guild-bg.png"
+			],
+			"guildWindow": [
+				"aom/azt/town/guild-window.png"
+			],
+			"hallBackground": "aom/azt/town/hall-bg",
+			"townBackground": "aom/azt/town/background.png",
+			"buildingsIcons": "aom/azt/town/hall.json",
+			"icons": {
+				"village": {
+					"normal": {
+						"large": "aom/azt/town/icons/village-large.png",
+						"small": "aom/azt/town/icons/village-small.png"
+					},
+					"built": {
+						"large": "aom/azt/town/icons/village-large-built.png",
+						"small": "aom/azt/town/icons/village-small-built.png"
+					}
+				},
+				"fort": {
+					"normal": {
+						"large": "aom/azt/town/icons/fort-large.png",
+						"small": "aom/azt/town/icons/fort-small.png"
+					},
+					"built": {
+						"large": "aom/azt/town/icons/fort-large-built.png",
+						"small": "aom/azt/town/icons/fort-small-built.png"
+					}
+				}
+			}
+		}
+	}
+}
