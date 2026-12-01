@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.0.36",
+	"version": "0.0.37",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-aztec",
 	"modType": "Town",
@@ -19,6 +19,10 @@
 	"changelog": {
 		"0.0.36": [
 			"First public release"
+		],
+		"0.0.37": [
+			"Stack experience: the Speed bonus at rank 10 is now +2 (was +1)",
+			"The age bonuses, Fifth Sun and the Sun Stone bonuses now show their name in bonus lists"
 		]
 	},
 	"creatures": [
