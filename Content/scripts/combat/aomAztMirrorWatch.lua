@@ -1,6 +1,6 @@
 -- The "watching" part of Smoking Mirror (Tezcatlipoca, S7): a global hidden script given to every stack in the mod settings. When a spell cast by a hero hits a stack,
 -- it is recorded on the hidden AOM_AZT_MIRROR_SEEN of the whole side opposite the caster (stacking = "mirror:spell", only the latest kept). Only spells cast by heroes are recorded, not by creatures.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

@@ -1,6 +1,6 @@
 -- Escorted Captives (basic skill of the Aztec commander Kamina, Yu 2026-11-25): at battle start, for every per (10) captives in the army, all troops get Defense +1, up to +max (3).
 -- Captives (aom-aztec:aomAztCaptive) go into battle with the hero, so the captives on the field at battle start are counted; war machines get nothing.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

@@ -1,6 +1,6 @@
 -- Idol (Idol Chaneque): if it did not move during the previous round, ranged damage +val% this round. Active from battle start; lost on moving, and restored only after standing still for a whole round.
 -- The visible marker AOM_AZT_IDOL only displays it; the bonus is a hidden PERCENTAGE_DAMAGE_BOOST (ranged, stacking group aomAztIdol).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

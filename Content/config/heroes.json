@@ -84,7 +84,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -197,7 +197,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -311,7 +311,7 @@
 					"val": 50
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -421,7 +421,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -536,7 +536,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -643,7 +643,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -750,7 +750,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -856,7 +856,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -963,7 +963,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -1074,7 +1074,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -1179,7 +1179,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -1284,7 +1284,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -1389,7 +1389,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -1494,7 +1494,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -1599,7 +1599,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -1704,7 +1704,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -1808,7 +1808,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -1919,7 +1919,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -2024,7 +2024,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -2129,7 +2129,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -2234,7 +2234,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -2339,7 +2339,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -2444,7 +2444,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,
@@ -2643,7 +2643,7 @@
 					"val": 25
 				},
 				"descent": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztDescent",
 					"val": 1,
 					"hidden": true,

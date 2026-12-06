@@ -43,7 +43,7 @@ function Script:apply(mechanics, server, target)
 			server:addUnit(battle, { count = count, type = creature, side = side, position = h, summoned = true })
 			local u = battle:getUnitByPos(h, true)
 			if u then
-				server:addUnitBonus(battle, u, { type = "COMBAT_EVENT_TRIGGER", subtype = "aomAztSnake", val = 1, duration = ENUM.BonusDuration.oneBattle, hidden = true,
+				server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomAztSnake", val = 1, duration = ENUM.BonusDuration.oneBattle, hidden = true,
 					sourceType = ENUM.BonusSource.other, stacking = "aomAztSnake", addInfo = { left = turns } }, false)
 				placed[#placed + 1] = { unit = u }
 			end

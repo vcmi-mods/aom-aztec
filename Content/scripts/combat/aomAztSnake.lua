@@ -1,7 +1,7 @@
 -- The anaconda of Rising Serpents (S7), also used for the obsidian image of Smoking Mirror (kind = mirror, S7 Tezcatlipoca specialty): vanishes as a whole stack when attacked or hurt by a spell (removed after the action: removeUnit cannot run in the middle of an attack);
 -- addInfo.left = rounds left, minus one at the start of each round; at 0 it sinks back underground.
 -- Also used for the Lord of Mictlan called by the Gate of the Dead (kind = mictlan, S11 Grail spell): cannot be dispersed, only leaves when its rounds are up; the Death Owls and Tzitzimime that come with it (kind = escort) also leave when their time is up.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Az = require("spells/aomAztCommon")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -42,9 +42,9 @@ function Script:onRoundStart(server, battle, unit, other)
 	if not unit:isAlive() then return end
 	local left = (self.left or 1) - 1
 	if left <= 0 then vanish(server, battle, unit, "3", self.kind) return end
-	local mine = unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomAztSnake" end)
+	local mine = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomAztSnake" end)
 	if mine:size() > 0 then server:removeUnitBonuses(battle, unit, mine) end
-	server:addUnitBonus(battle, unit, { type = "COMBAT_EVENT_TRIGGER", subtype = "aomAztSnake", val = 1, duration = ENUM.BonusDuration.oneBattle, hidden = true,
+	server:addUnitBonus(battle, unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomAztSnake", val = 1, duration = ENUM.BonusDuration.oneBattle, hidden = true,
 		sourceType = ENUM.BonusSource.other, stacking = "aomAztSnake", addInfo = { left = left, kind = self.kind or "" } }, false)
 end
 

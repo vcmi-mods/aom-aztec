@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/azt/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomAztRlMexicaltzingo_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomAztRlMexicaltzingo_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomAztRlMexicaltzingo_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomAztRlMexicaltzingo_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomAztRlMexicaltzingo_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomAztRlMexicaltzingo_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomAztRlMexicaltzingo_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomAztRlMexicaltzingo_7.png"
+		}
+	]
+}

@@ -8,7 +8,7 @@
 -- Lasting Sites (hidden AOM_AZT_RELIC 1-3): friendly stacks within two hexes of a site get Defense +1 / +2 / +3 this round, and from Advanced regain 5% / 10% health each round;
 --   at Expert, in the round the site vanishes, enemies within two hexes each take val damage once.
 -- Rounds left are kept in addInfo.left: minus one after each settlement (the bonus is replaced), removed at 0.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Az = require("spells/aomAztCommon")
 -- S14: damage skips invulnerable and ghost stacks; summoned troops' entry animation is deferred, then refreshed; the Tzitzimitl crater chance uses Prediction; the carrier is re-applied with source OTHER
 local Script = setmetatable({}, {__index = Base})
@@ -16,7 +16,7 @@ Script.__index = Script
 
 local function myTag(unit, x, y)
 	local found = nil
-	unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b)
+	unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b)
 		local s = b:getStacking() or ""
 		if s:match("@" .. x .. "," .. y .. "$") then found = s end
 		return false
@@ -144,12 +144,12 @@ function Script:onRoundStart(server, battle, unit, other)
 	end
 	-- Rounds left minus one
 	for _, u in ipairs(battle:getUnitsIf(function(u) return u:getSide() == side end)) do
-		local mine = u:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == tag end)
+		local mine = u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == tag end)
 		if mine:size() > 0 then
 			local b = mine:getBonus(1)
 			server:removeUnitBonuses(battle, u, mine)
 			if left > 0 and u:isAlive() then
-				server:addUnitBonus(battle, u, { type = "COMBAT_EVENT_TRIGGER", subtype = "aomAztSite", val = val, duration = ENUM.BonusDuration.oneBattle, hidden = true,
+				server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomAztSite", val = val, duration = ENUM.BonusDuration.oneBattle, hidden = true,
 					sourceType = ENUM.BonusSource.other, stacking = tag,
 					addInfo = { kind = kind, x = x, y = y, radius = r, animation = anim, left = left, creature = self.creature or "", hits = self.hits or 1, chance = self.chance or 0 } }, true)
 			end

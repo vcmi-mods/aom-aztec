@@ -261,7 +261,7 @@
 				"type": "SHOOTER"
 			},
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztExtra",
 				"val": 20,
 				"description": "{Fire Feather}\nShots add fire damage equal\nto 20% of the damage dealt",
@@ -272,7 +272,7 @@
 				}
 			},
 			"promote": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztPromote",
 				"val": 150,
 				"icon": "aom/azt/abicons/promote.png",
@@ -526,7 +526,7 @@
 				"icon": "aom/azt/abicons/farSight.png"
 			},
 			"promote": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztPromote",
 				"val": 150,
 				"icon": "aom/azt/abicons/promote.png",
@@ -977,7 +977,7 @@
 				"stacking": "aomAztJaguarHeavyExpGeneralDamageReduction"
 			},
 			"promote": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztPromote",
 				"val": 150,
 				"icon": "aom/azt/abicons/promote.png",
@@ -1197,14 +1197,14 @@
 				"val": 5
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztLeap",
 				"val": 50,
 				"description": "{Pounce}\nAfter moving, enemies around\nthe target take 50% damage",
 				"icon": "aom/azt/abicons/leap.png"
 			},
 			"promote": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztPromote",
 				"val": 150,
 				"icon": "aom/azt/abicons/promote.png",
@@ -1656,7 +1656,7 @@
 				"val": 0
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztIdol",
 				"val": 30,
 				"description": "{Living Idol}\nShot damage +30% if it did\nnot move last round",
@@ -1893,7 +1893,7 @@
 				"type": "SHOOTER"
 			},
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztSpikes",
 				"val": 100,
 				"description": "{Spiky Departure}\nOn death leaves spike traps\nthe enemy cannot see",
@@ -2347,7 +2347,7 @@
 				"val": 0
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztHex",
 				"val": 3,
 				"description": "{Scorching Breath}\nTarget defense -3 for 3\nrounds",
@@ -2580,7 +2580,7 @@
 				"icon": "aom/azt/abicons/poisonBreath.png"
 			},
 			"b2_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztBurst",
 				"val": 0,
 				"description": "{Death Burst}\nOn death poisons the\nsurrounding enemies",
@@ -3927,7 +3927,7 @@
 				"type": "FLYING"
 			},
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztHex",
 				"val": 15,
 				"description": "{Star Blade}\nTarget bleeds 15% of the\ndamage per round, 2 rounds",
@@ -4158,7 +4158,7 @@
 		},
 		"abilities": {
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztHex",
 				"val": 30,
 				"description": "{Abyssal Torch}\nCorrupts 2 rounds: 30% HP of\nthe dead rise as wraiths",
@@ -4392,7 +4392,7 @@
 		},
 		"abilities": {
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztHex",
 				"val": 30,
 				"description": "{Abyssal Torch}\nCorrupts 2 rounds: 30% HP of\nthe dead rise as wraiths",
@@ -4404,7 +4404,7 @@
 				}
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztExtra",
 				"val": 25,
 				"description": "{Netherfire}\n+25% fire damage against\ncorrupted enemies",
@@ -4637,7 +4637,7 @@
 		},
 		"abilities": {
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztHex",
 				"val": 30,
 				"description": "{Chain of Corruption}\nCorrupts target + 1 neighbor\n2 rounds; dead feed wraiths",
@@ -5119,7 +5119,7 @@
 				"val": 0
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztHex",
 				"val": 20,
 				"description": "{Earthquake}\n20%: stuns target and nearby\nenemies for 1 round",
@@ -5373,7 +5373,7 @@
 				"val": 0
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztExtra",
 				"val": 20,
 				"description": "{Blazing Sun}\nAttacks add 20% fire damage",
@@ -6040,7 +6040,7 @@
 		},
 		"abilities": {
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztRevel",
 				"val": 50,
 				"description": "{Endless Revelry}\n50% of damage dealt turns\ninto new rabbits (temporary)",
@@ -6250,7 +6250,7 @@
 				"val": 5
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztExtra",
 				"val": 50,
 				"description": "{Ambush}\nFirst attack in each battle\ndeals +50% damage",
@@ -6472,7 +6472,7 @@
 				"icon": "aom/azt/abicons/warcry.png"
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztHex",
 				"val": 25,
 				"description": "{Intimidate}\nTarget deals -25% damage for\n2 rounds",
@@ -6706,7 +6706,7 @@
 				"hidden": true
 			},
 			"b4_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztRamAI",
 				"val": 1,
 				"hidden": true
@@ -6912,12 +6912,12 @@
 		},
 		"abilities": {
 			"b0_life_drain": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "lifeDrain",
 				"val": 20
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztHex",
 				"val": 10,
 				"description": "{Starfall}\n10% chance on attack to stun\nthe target for 1 round",
@@ -7129,7 +7129,7 @@
 				"type": "FLYING"
 			},
 			"b0_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztOmen",
 				"val": 10,
 				"description": "{Omen of Death}\nEach owl: 10% chance to slay\none humanoid enemy",
@@ -7621,7 +7621,7 @@
 				"val": 0
 			},
 			"b2_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztWallGuard",
 				"val": 3,
 				"description": "{Wall Guard}\nDefending, walls resist\nsiege shots for 3 rounds",
@@ -7877,7 +7877,7 @@
 				"val": 0
 			},
 			"armadillo": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztArmadillo",
 				"val": 1,
 				"icon": "aom/azt/abicons/armadillo.png",
@@ -7982,7 +7982,7 @@
 				"icon": "aom/azt/abicons/poisonDart.png"
 			},
 			"armadillo": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztArmadillo",
 				"val": 1,
 				"icon": "aom/azt/abicons/armadillo.png",
@@ -8074,7 +8074,7 @@
 				"val": 0
 			},
 			"armadillo": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztArmadillo",
 				"val": 1,
 				"icon": "aom/azt/abicons/armadillo.png",
@@ -8148,7 +8148,7 @@
 				"val": 5
 			},
 			"armadillo": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztArmadillo",
 				"val": 1,
 				"icon": "aom/azt/abicons/armadillo.png",
@@ -8428,7 +8428,7 @@
 				"val": 0
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztTrail",
 				"val": 2,
 				"description": "{Corruption Trail}\nAfter moving: 2 damage per\nwraith to adjacent enemies",
@@ -8574,7 +8574,7 @@
 				"hidden": true
 			},
 			"b3_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztRamAI",
 				"val": 1,
 				"hidden": true
@@ -9005,7 +9005,7 @@
 				"val": 0
 			},
 			"b1_combat_event_trigger": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztTrail",
 				"val": 2,
 				"description": "{Corruption Trail}\nAfter moving: 2 damage per\nwraith to adjacent enemies",
@@ -9019,7 +9019,7 @@
 				"icon": "aom/azt/abicons/ashBody.png"
 			},
 			"boss_fireShield": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"val": 25,
 				"stacking": "fireShield",
 				"subtype": "fireShield",
@@ -9083,7 +9083,7 @@
 		},
 		"abilities": {
 			"boss_drown": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"val": 10,
 				"addInfo": {
 					"situation": "melee"
@@ -9230,7 +9230,7 @@
 				"val": 0
 			},
 			"laugh": {
-				"type": "COMBAT_EVENT_TRIGGER",
+				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "deathStare",
 				"val": 10,
 				"addInfo": {

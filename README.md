@@ -13,7 +13,7 @@
 - Town: five Ages, building tree, dwellings, mage guild, animated town screen, hall, map look, siege screen, puzzle map, tavern video, music and boat; special buildings Temple of the Gods, Flower Altar, Warrior School and Tonalli Shrine; the Templo Mayor Grail, which also hires Death Owls and Tzitzimime
 - Out-of-town units with two map dwellings: Warrior Camp (Captor Spearman, Coyote Warrior, Ocelot Warrior) and Pulque Cellar (Centzon Totochtin)
 - Five creature banks: the four Sun ruins (Jaguar Sun, Wind Sun, Fire Rain Sun, Water Sun), whose sun stones are set into the Calendar Stone for kingdom-wide bonuses, and the Flower War Hunting Ground
-- Artifacts: the Treasure of Tenochtitlan set (8 components and 1 combination artifact) and the four sun stones
+- Artifacts: the Treasure of Tenochtitlan set (8 components and 1 combination artifact), the four sun stones, and the Treasures of Tlacopan, Coyoacan and Mexicaltzingo, which combine into the artifact Triple Alliance
 - Tavern rumors
 
 Submod (optional, enabled by default):

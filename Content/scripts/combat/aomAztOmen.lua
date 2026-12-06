@@ -1,6 +1,6 @@
 -- Death Omen (Death Owl): the engine's own Death Stare (combat/deathStare), only on humanoid enemies (the original Death Owl's Death Omen only works on human units).
 -- Humanoids are recognised by the collection's type marker KAD_HUMANOID (kad-mechanics); without kad-mechanics the marker does not exist and it works on every target (checked with pcall).
-local Base = require("combat/deathStare")
+local Base = require("battleEvent/deathStare")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

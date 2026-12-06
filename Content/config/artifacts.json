@@ -422,5 +422,176 @@
 			"map": "aom/azt/artifacts/map/aomAztTenochTreasure.json",
 			"scenarioBonus": "aom/azt/artifacts/bonus/aomAztTenochTreasure.png"
 		}
+	},
+	"aomAztRlTlacopan": {
+		"text": {
+			"name": "Treasure of Tlacopan",
+			"description": "{Treasure of Tlacopan}\n\n+350 gold per day.\n\nPart of the Triple Alliance.",
+			"event": "Gold jewellery and turquoise from Tlacopan on the western shore. Of the three cities it took the smallest share of the tribute, yet it was the first to seal the pact."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4500,
+		"bonuses": {
+			"gold": {
+				"type": "GENERATE_RESOURCE",
+				"val": 350,
+				"valueType": "BASE_NUMBER",
+				"subtype": "gold"
+			}
+		},
+		"graphics": {
+			"image": "aom/azt/artifacts/backpack/aomAztRlTlacopan.png",
+			"map": "aom/azt/artifacts/map/aomAztRlTlacopan.json",
+			"scenarioBonus": "aom/azt/artifacts/bonus/aomAztRlTlacopan.png"
+		}
+	},
+	"aomAztRlCoyoacan": {
+		"text": {
+			"name": "Treasure of Coyoacan",
+			"description": "{Treasure of Coyoacan}\n\n+1 gems and +1 sulphur per day.\n\nPart of the Triple Alliance.",
+			"event": "Jade carvings and lumps of yellow sulphur from Coyoacan on the southern shore, whose masons cut the steps of the Great Temple of Tenochtitlan."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4500,
+		"bonuses": {
+			"gems": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"subtype": "gems"
+			},
+			"sulfur": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"subtype": "sulfur"
+			}
+		},
+		"graphics": {
+			"image": "aom/azt/artifacts/backpack/aomAztRlCoyoacan.png",
+			"map": "aom/azt/artifacts/map/aomAztRlCoyoacan.json",
+			"scenarioBonus": "aom/azt/artifacts/bonus/aomAztRlCoyoacan.png"
+		}
+	},
+	"aomAztRlMexicaltzingo": {
+		"text": {
+			"name": "Treasure of Mexicaltzingo",
+			"description": "{Treasure of Mexicaltzingo}\n\n+1 crystal and +1 mercury per day.\n\nPart of the Triple Alliance.",
+			"event": "An obsidian mirror and a crystal skull from the lakeside town of Mexicaltzingo. The priests read omens in the mirror, where the smoke of Tezcatlipoca drifts."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4500,
+		"bonuses": {
+			"crystal": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"subtype": "crystal"
+			},
+			"mercury": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"subtype": "mercury"
+			}
+		},
+		"graphics": {
+			"image": "aom/azt/artifacts/backpack/aomAztRlMexicaltzingo.png",
+			"map": "aom/azt/artifacts/map/aomAztRlMexicaltzingo.json",
+			"scenarioBonus": "aom/azt/artifacts/bonus/aomAztRlMexicaltzingo.png"
+		}
+	},
+	"aomAztRlTripleAlliance": {
+		"text": {
+			"name": "Triple Alliance",
+			"description": "{Triple Alliance}\n\n+350 gold per day. +1 gems and +1 sulphur per day. +1 crystal and +1 mercury per day.\nTribute of the three cities: another +500 gold per day. Worn together with the Treasury of Tenochtitlan: the Aztec hero's captures +5%.\n\nCombined from Treasure of Tlacopan, Treasure of Coyoacan, Treasure of Mexicaltzingo.\n(The parts are used up when combined.)",
+			"event": "The treasures of the three cities join into a round shield carved with the glyphs of the three cities, linked hand in hand. From now on three armies fight the flower wars."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "RELIC",
+		"value": 25000,
+		"bonuses": {
+			"Tlacopan_gold": {
+				"type": "GENERATE_RESOURCE",
+				"val": 350,
+				"valueType": "BASE_NUMBER",
+				"subtype": "gold"
+			},
+			"Coyoacan_gems": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"subtype": "gems"
+			},
+			"Coyoacan_sulfur": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"subtype": "sulfur"
+			},
+			"Mexicaltzingo_crystal": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"subtype": "crystal"
+			},
+			"Mexicaltzingo_mercury": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"subtype": "mercury"
+			},
+			"gold": {
+				"type": "GENERATE_RESOURCE",
+				"val": 500,
+				"valueType": "BASE_NUMBER",
+				"subtype": "gold"
+			},
+			"capture": {
+				"type": "UNDEAD_RAISE_PERCENTAGE",
+				"val": 5,
+				"valueType": "BASE_NUMBER",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"parameters": [
+							"IMPROVED_NECROMANCY",
+							"aomAztCaptive"
+						]
+					},
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType": "ARTIFACT",
+						"bonusSourceID": "aomAztTenochTreasure"
+					}
+				]
+			}
+		},
+		"graphics": {
+			"image": "aom/azt/artifacts/backpack/aomAztRlTripleAlliance.png",
+			"map": "aom/azt/artifacts/map/aomAztRlTripleAlliance.json",
+			"scenarioBonus": "aom/azt/artifacts/bonus/aomAztRlTripleAlliance.png"
+		},
+		"components": [
+			"aomAztRlTlacopan",
+			"aomAztRlCoyoacan",
+			"aomAztRlMexicaltzingo"
+		],
+		"fusedComponents": true
 	}
 }

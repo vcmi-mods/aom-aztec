@@ -3,7 +3,7 @@
 -- (Firefeather Archer -> Eagle Warrior, Blowgunner -> Cihuacoatl, Heavy Jaguar Rider -> Iztaccihuatl, Jaguar Pouncer -> Popocatepetl), keeping its number, and stays in the army after battle.
 -- The running total is kept in the hidden AOM_AZT_PROMO; the swap happens in onActionFinished (removeUnit / addUnit cannot run in the middle of an attack), using the Descent's swapping method:
 -- the original stack is removed and new troops not marked as summoned are placed on the spot. Summoned stacks and clones are not promoted.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Az = require("spells/aomAztCommon")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

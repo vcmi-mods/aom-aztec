@@ -2,7 +2,7 @@
 -- on every living stack of the corrupting side (the other side) (hidden counter AOM_AZT_ASH, not lost whoever dies); at the end of this action,
 -- for every full Ash Wraith's health of ash, one Ash Wraith joins that side: merged into the Ash Wraiths that side already summoned, or a new stack. Summoned, vanish after battle.
 -- Summoning happens in onActionFinished (checklist: addUnit and removeUnit cannot run in the middle of an attack).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

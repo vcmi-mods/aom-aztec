@@ -1,5 +1,5 @@
 -- Restorative Chomp (the axolotl summoned by Kamina, Yu 2026-11-25, after the axolotl's Restorative Chomp in the game): after attacking, heals val% of the damage dealt to the adjacent friendly stack with the lowest health ratio (no resurrection; nothing if no friend is wounded).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

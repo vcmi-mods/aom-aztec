@@ -13,7 +13,7 @@
 --     1 Huitzilopochtli "Fifth Sun": the first Descent of each battle costs no captives and avatars fight 1 more round; at battle start all troops get Attack +1 for every 20 captives in the army (up to +5).
 --     2 Tezcatlipoca "Smoking Mirror": at battle start an obsidian image of the side's strongest stack appears beside it (same creature, a third of the number, summoned), shattering when attacked or hit by a damage spell.
 --     3 Quetzalcoatl "Tailwind": all troops Speed +2 for the first two rounds.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Az = require("spells/aomAztCommon")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -33,7 +33,7 @@ local function mySide(battle, side)
 	return battle:getUnitsIf(function(u) return u:isAlive() and u:getSide() == side and not u:isTurret() end)
 end
 local function hasTag(u, tag)
-	return u:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == tag end):size() > 0
+	return u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == tag end):size() > 0
 end
 --- The side's stack with the lowest id that carries this script
 local function isLeader(battle, unit)
@@ -43,7 +43,7 @@ local function isLeader(battle, unit)
 	return true
 end
 local function addTrigger(server, battle, u, tag, info)
-	server:addUnitBonus(battle, u, { type = "COMBAT_EVENT_TRIGGER", subtype = "aomAztDescent", val = 1, duration = ENUM.BonusDuration.oneBattle, hidden = true,
+	server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomAztDescent", val = 1, duration = ENUM.BonusDuration.oneBattle, hidden = true,
 		sourceType = ENUM.BonusSource.other, stacking = tag, addInfo = info }, false)
 end
 local function flag(server, battle, u, t)
@@ -60,7 +60,7 @@ end
 local function sites(battle, side)
 	local out, seen = {}, {}
 	for _, u in ipairs(mySide(battle, side)) do
-		u:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b)
+		u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b)
 			local x, y = (b:getStacking() or ""):match("@(%d+),(%d+)$")
 			if x and not seen[x .. "," .. y] then seen[x .. "," .. y] = true out[#out + 1] = { tonumber(x), tonumber(y) } end
 			return false
@@ -143,7 +143,7 @@ function Script:onBattleStart(server, battle, unit, other)
 				server:addUnit(battle, { count = n, type = c, side = side, position = pos, summoned = true })
 				local m = battle:getUnitByPos(pos, true)
 				if m then
-					server:addUnitBonus(battle, m, { type = "COMBAT_EVENT_TRIGGER", subtype = "aomAztSnake", val = 1, duration = ENUM.BonusDuration.oneBattle, hidden = true,
+					server:addUnitBonus(battle, m, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomAztSnake", val = 1, duration = ENUM.BonusDuration.oneBattle, hidden = true,
 						sourceType = ENUM.BonusSource.other, stacking = "aomAztSnake", addInfo = { left = 99, kind = "mirror" } }, false)
 					if real then
 						server:showBattleAnimation(battle, { { unit = m } }, "aom/azt/fx/spMirror.json", "", 1.0, true)
@@ -174,7 +174,7 @@ function Script:onRoundStart(server, battle, unit, other)
 	if not unit:isAlive() then return end
 	-- Avatars: turn back when the rounds are up
 	if self.role == "avatar" then
-		local mine = unit:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomAztDescent_avatar" end)
+		local mine = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomAztDescent_avatar" end)
 		if mine:size() == 0 then return end
 		local left = (self.left or 1) - 1
 		if left <= 0 then
@@ -309,7 +309,7 @@ function Script:onDeath(server, battle, unit, other)
 	local enemy = side == ENUM.BattleSide.attacker and ENUM.BattleSide.defender or ENUM.BattleSide.attacker
 	local n = 0
 	for _, u in ipairs(mySide(battle, enemy)) do
-		local mine = u:getBonuses({ type = "COMBAT_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomAztDescent_avatar" end)
+		local mine = u:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomAztDescent_avatar" end)
 		if mine:size() > 0 and swapBack(server, battle, u) then n = n + 1 end
 	end
 	if n > 0 and Az.real(server) then

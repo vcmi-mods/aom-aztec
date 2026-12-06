@@ -1,6 +1,6 @@
 -- Butterfly Purge (Itzpapalotl, S7): marked enemies carry this script (suspended in the air: cannot act or retaliate); at the start of the next round they are destroyed, up to val health;
 -- other enemy stacks of the same creature lose the same ratio, and that also counts toward val.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Az = require("spells/aomAztCommon")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

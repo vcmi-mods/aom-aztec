@@ -1,5 +1,5 @@
 -- Damage over time of Aztec god powers: the battle script put on by the effect of the spell aomAztSpellDot. Takes val damage at the start of each round (addInfo.school is the element; stacks immune to that school take none).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

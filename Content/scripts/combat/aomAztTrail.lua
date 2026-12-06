@@ -1,5 +1,5 @@
 -- Trail of Corruption (Ash Wraith): after moving, each enemy stack next to where it stops takes val x the stack's number in damage.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

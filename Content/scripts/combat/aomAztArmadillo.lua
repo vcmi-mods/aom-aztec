@@ -1,6 +1,6 @@
 -- Siege Armadillo (S8, Yu 2026-11-24: a special summon of the heroized forms): ability on the four heroized forms.
 -- In sieges (the town has walls and this stack attacks), at battle start each heroized stack summons val Siege Armadillos beside it (summoned, leave after battle), which ram the walls with their own breaching ability.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Az = require("spells/aomAztCommon")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
