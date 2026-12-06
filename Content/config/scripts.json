@@ -1,6 +1,6 @@
 {
 	"aomAztExtra": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztExtra",
 		"patches": [],
 		"priority": 0,
@@ -25,7 +25,7 @@
 		"description": "{Extra Damage}\nAfter attacking, deals\n${val}% of that damage again"
 	},
 	"aomAztLeap": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztLeap",
 		"patches": [],
 		"priority": 0,
@@ -37,7 +37,7 @@
 		"description": "{Pounce}\nAfter moving: ${val}% damage\nto enemies around the target"
 	},
 	"aomAztIdol": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztIdol",
 		"patches": [],
 		"priority": 0,
@@ -49,7 +49,7 @@
 		"description": "{Living Idol}\nShot damage +${val}% if it\ndid not move last round"
 	},
 	"aomAztHex": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztHex",
 		"patches": [],
 		"priority": 0,
@@ -80,7 +80,7 @@
 		"description": "{On-Hit Status}\nAttacks inflict a status on\nthe target"
 	},
 	"aomAztDot": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztDot",
 		"patches": [],
 		"priority": 0,
@@ -92,7 +92,7 @@
 		"description": "{Bleeding}\nTakes ${val} damage at the\nstart of each round"
 	},
 	"aomAztCorrupt": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztCorrupt",
 		"patches": [],
 		"priority": 0,
@@ -104,7 +104,7 @@
 		"description": "{Corruption}\nOn death ${val}% of its HP\nrises as enemy Ash Wraiths"
 	},
 	"aomAztBurst": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztBurst",
 		"patches": [],
 		"priority": 100,
@@ -120,7 +120,7 @@
 		"description": "{Death Burst}\nOn death poisons the\nsurrounding enemies"
 	},
 	"aomAztSpikes": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztSpikes",
 		"patches": [],
 		"priority": 100,
@@ -136,7 +136,7 @@
 		"description": "{Spiky Departure}\nOn death leaves spike traps"
 	},
 	"aomAztTrail": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztTrail",
 		"patches": [],
 		"priority": 0,
@@ -148,7 +148,7 @@
 		"description": "{Corruption Trail}\nAfter moving: ${val} dmg per\ncreature to adjacent foes"
 	},
 	"aomAztOmen": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztOmen",
 		"patches": [],
 		"priority": 100,
@@ -190,7 +190,7 @@
 		"description": "{Wall Breaker}\nIn sieges, rams the adjacent\ngate, wall, tower or keep"
 	},
 	"aomAztRamAI": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztRamAI",
 		"patches": [],
 		"priority": 0,
@@ -202,7 +202,7 @@
 		"description": "{Wall Breaker (AI)}\nAI Otomi walk to the wall in\nsieges and ram it"
 	},
 	"aomAztWallGuard": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztWallGuard",
 		"patches": [],
 		"priority": 0,
@@ -219,7 +219,7 @@
 		}
 	},
 	"aomAztRevel": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztRevel",
 		"patches": [],
 		"priority": 0,
@@ -303,7 +303,7 @@
 		}
 	},
 	"aomAztSite": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztSite",
 		"patches": [],
 		"priority": 0,
@@ -343,7 +343,7 @@
 		"description": "{Site}\nRound effect of a site\nraised by an Aztec god power"
 	},
 	"aomAztSpellDot": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztSpellDot",
 		"patches": [],
 		"priority": 0,
@@ -359,7 +359,7 @@
 		"description": "{Lasting Damage}\nTakes ${val} damage at the\nstart of each round."
 	},
 	"aomAztBloodPact": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztBloodPact",
 		"patches": [],
 		"priority": 0,
@@ -375,7 +375,7 @@
 		"description": "{Blood Pact}\nDamage, health doubled; dies\nwhen the pact ends"
 	},
 	"aomAztSleep": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztSleep",
 		"patches": [],
 		"priority": 0,
@@ -387,7 +387,7 @@
 		"description": "{Asleep}\nCannot act or retaliate; an\nattack or damage spell wakes"
 	},
 	"aomAztSwallow": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztSwallow",
 		"patches": [],
 		"priority": 0,
@@ -399,7 +399,7 @@
 		"description": "{Swallowed}\nCannot act, no damage; spat\nout next round: ${val} dmg"
 	},
 	"aomAztPurge": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztPurge",
 		"patches": [],
 		"priority": 0,
@@ -411,7 +411,7 @@
 		"description": "{Purge}\nHeld aloft, cannot act; next\nround destroys <=${val} HP"
 	},
 	"aomAztMirrorWatch": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztMirrorWatch",
 		"patches": [],
 		"priority": 0,
@@ -423,7 +423,7 @@
 		"description": "{Smoking Mirror}\nRemembers the spells the\nenemy hero casts."
 	},
 	"aomAztSnake": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztSnake",
 		"patches": [],
 		"priority": 0,
@@ -442,7 +442,7 @@
 		"description": "{Risen Anaconda}\nBurrows when hit; leaves\nafter ${val} rounds"
 	},
 	"aomAztDescent": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztDescent",
 		"patches": [],
 		"priority": 100,
@@ -461,7 +461,7 @@
 		"description": "{Flower War}\nCaptives let a god possess one\nof your stacks as an avatar"
 	},
 	"aomAztPromote": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztPromote",
 		"patches": [],
 		"priority": 0,
@@ -473,7 +473,7 @@
 		"description": "{Battlefield Promotion}\nEnough damage dealt: the\nstack becomes its hero form"
 	},
 	"aomAztArmadillo": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztArmadillo",
 		"patches": [],
 		"priority": 0,
@@ -494,7 +494,7 @@
 		}
 	},
 	"aomAztEscort": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztEscort",
 		"patches": [],
 		"priority": 0,
@@ -513,7 +513,7 @@
 		"description": "{Escort of Captives}\nDefense +1 per ${per}\ncaptives (at most +${max})"
 	},
 	"aomAztNewFire": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztNewFire",
 		"patches": [],
 		"priority": 0,
@@ -525,7 +525,7 @@
 		"description": "{New Fire Ceremony}\nFirst stack lost: the others\nheal ${val}% of their health"
 	},
 	"aomAztChomp": {
-		"implements": "combatEvent",
+		"implements": "battleEvent",
 		"script": "combat/aomAztChomp",
 		"patches": [],
 		"priority": 0,

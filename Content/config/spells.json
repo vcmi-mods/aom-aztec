@@ -238,7 +238,7 @@
 								"turns": 4
 							},
 							"pact": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"subtype": "aomAztBloodPact",
 								"val": 1,
 								"duration": "ONE_BATTLE",
@@ -297,7 +297,7 @@
 								"turns": 4
 							},
 							"pact": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"subtype": "aomAztBloodPact",
 								"val": 1,
 								"duration": "ONE_BATTLE",
@@ -346,7 +346,7 @@
 								"turns": 5
 							},
 							"pact": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"subtype": "aomAztBloodPact",
 								"val": 1,
 								"duration": "ONE_BATTLE",
@@ -589,7 +589,7 @@
 								"stacking": "aomAztSleep"
 							},
 							"wake": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"val": 1,
 								"duration": "N_TURNS",
 								"subtype": "aomAztSleep",
@@ -1093,7 +1093,7 @@
 								"stacking": "aomAztSwallow"
 							},
 							"spit": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"val": 1,
 								"duration": "N_TURNS",
 								"subtype": "aomAztSwallow",
@@ -1379,7 +1379,7 @@
 								"stacking": "aomAztPurge"
 							},
 							"purge": {
-								"type": "COMBAT_EVENT_TRIGGER",
+								"type": "BATTLE_EVENT_TRIGGER",
 								"val": 1,
 								"duration": "N_TURNS",
 								"subtype": "aomAztPurge",

@@ -9,7 +9,7 @@
 -- Hitting again with the same status only refreshes the rounds (the larger value is kept); it does not stack.
 -- S14: immunity checked in the four ways of the checklist (P.immune: spell, school, negative effect, level; Intimidate also checks mind immunity); friend or foe via battle:isHostile (hypnotized stacks are not flipped);
 --      the stun chance uses the CHANGECHANCE_BOOST of Prediction; old statuses are removed with P.removeExact, so markers of the same type from other scripts are not removed by mistake.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local P = require("lib/kadAiProxy")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -20,7 +20,7 @@ local FX = { melt = "aom/azt/fx/stMelt.json", fear = "aom/azt/fx/stFear.json", b
 
 local function real(server) return not server.describeChanges or server:describeChanges() end
 
-local KIND = { melt = { "PRIMARY_SKILL" }, fear = { "GENERAL_DAMAGE_PREMY" }, bleed = { "COMBAT_EVENT_TRIGGER" }, stun = { "NOT_ACTIVE", "NO_RETALIATION" }, corrupt = { "COMBAT_EVENT_TRIGGER" } }
+local KIND = { melt = { "PRIMARY_SKILL" }, fear = { "GENERAL_DAMAGE_PREMY" }, bleed = { "BATTLE_EVENT_TRIGGER" }, stun = { "NOT_ACTIVE", "NO_RETALIATION" }, corrupt = { "BATTLE_EVENT_TRIGGER" } }
 
 --- Remove the two bonuses this status put on last time (effect and display); only this script's stacking group counts
 local function fresh(server, battle, u, effect)
@@ -70,7 +70,7 @@ function Script:apply(server, battle, u, effect, hit)
 		local old = u:getBonuses({ type = SHOW[effect] })
 		for i = 1, old:size() do per = math.max(per, old:getBonus(i):getVal()) end
 		fresh(server, battle, u, effect)
-		add(server, battle, u, effect, { type = "COMBAT_EVENT_TRIGGER", subtype = "aomAztDot", val = per, turns = turns, hidden = true })
+		add(server, battle, u, effect, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomAztDot", val = per, turns = turns, hidden = true })
 		add(server, battle, u, effect, { type = SHOW[effect], val = per, valueType = ENUM.BonusValueType.baseNumber, turns = turns })
 	elseif effect == "stun" then
 		if not stunnable(u) then return false end
@@ -83,7 +83,7 @@ function Script:apply(server, battle, u, effect, hit)
 		add(server, battle, u, effect, { type = SHOW[effect], val = 1, valueType = ENUM.BonusValueType.baseNumber, duration = d, turns = 2 })
 	elseif effect == "corrupt" then
 		fresh(server, battle, u, effect)
-		add(server, battle, u, effect, { type = "COMBAT_EVENT_TRIGGER", subtype = "aomAztCorrupt", val = self.souls or 30, turns = turns, hidden = true })
+		add(server, battle, u, effect, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomAztCorrupt", val = self.souls or 30, turns = turns, hidden = true })
 		add(server, battle, u, effect, { type = SHOW[effect], val = self.souls or 30, valueType = ENUM.BonusValueType.baseNumber, turns = turns })
 	end
 	return true
@@ -98,7 +98,7 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 	local hitList = {}
 	if effect == "stun" then
 		if payload.isCounter or (payload.attackIndex or 0) > 0 or not foe(main) then return end
-		if not server:rollCombatAbility(battle, unit, boosted(unit, self.val or 0)) then return end
+		if not server:rollAbility(battle, unit, boosted(unit, self.val or 0)) then return end
 		local list = { main }
 		if self.area then
 			local seen = { [main:unitID()] = true }

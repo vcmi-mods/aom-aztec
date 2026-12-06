@@ -1,7 +1,7 @@
 -- AI control for breaching (Otomi Warrior): after the Norse Battering Ram's combat/aomNorRamAI.lua. The engine's battle AI finds no path to the enemy while the walls stand,
 -- so the Otomi would keep waiting and defending and never reach the wall; therefore in sieges, on the attacking side and when not controlled by a human, at each round start it walks toward the nearest wall section it can ram (at most its speed in steps),
 -- once next to the wall the AI casts the breach itself in its turn (in the AI trial the spell is converted into damage to enemies, see spells/aomAztRam.lua). The player's own Otomi are not affected.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Ram = require("spells/aomAztRam")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

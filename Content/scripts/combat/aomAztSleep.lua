@@ -1,5 +1,5 @@
 -- Coyote Lullaby (Huehuecoyotl, S7): sleeping stacks carry this script; being attacked wakes them (removes every bonus with stacking aomAztSleep).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Az = require("spells/aomAztCommon")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

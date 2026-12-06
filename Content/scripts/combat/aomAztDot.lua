@@ -1,5 +1,5 @@
 -- Bleeding (put on the target by the Star Butterfly's Star Blade, see aomAztHex): takes val damage at the start of each round.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

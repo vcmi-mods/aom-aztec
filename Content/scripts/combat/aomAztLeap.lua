@@ -1,5 +1,5 @@
 -- Leap Attack (Jaguar Pouncer): when it moved before attacking in this action, the enemies around the target take val% of this hit (retaliations and second strikes do not count).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

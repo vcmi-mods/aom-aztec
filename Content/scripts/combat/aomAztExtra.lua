@@ -4,7 +4,7 @@
 --   marked  the target must carry this marker for the extra damage (Netherfire only on targets corrupted with AOM_AZT_CORRUPT)
 --   once    true = only on the first active attack of each battle (Ambush; retaliations and second strikes do not count)
 --   log     which line of AOM_AZT_EXTRA the battle log uses: 1 fire, 2 netherfire, 3 ambush
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

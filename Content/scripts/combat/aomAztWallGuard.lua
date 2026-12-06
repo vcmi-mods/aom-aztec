@@ -1,5 +1,5 @@
 -- Wall Guard (Builder Giant): when defending a town, AOM_AZT_WALLGUARD is put on at battle start for val rounds; meanwhile siege shots of enemy stacks cannot damage the walls (spells/aomAztWallGuard.lua).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

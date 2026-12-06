@@ -1,6 +1,6 @@
 -- New Fire Ceremony (skill of the Aztec commander Kamina after Magic Empowerment, Yu 2026-11-25): once per battle, after the side's first stack is wiped out, at the start of the next round every other stack regains val% health (val% of the stack's full total health, no resurrection).
 -- Written like Twilight Valor (the Norse Rune Smith): at round start, counts the side's stacks wiped out (not summoned stacks, clones or war machines); if more than at battle start, the fire is lit; once lit, it is recorded on the commander (AOM_AZT_NEWFIRE).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

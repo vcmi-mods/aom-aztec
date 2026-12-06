@@ -1,6 +1,6 @@
 -- Parting Spikes (Wild Chaneque): when it dies it leaves a spike trap on the spot (the original chaneque's Parting Spikes). Invisible to the enemy; stepping on it hurts, and it disappears once triggered;
 -- damage = the power of the spell aomAztSpikeTrigger, with spell power from the stack's number at battle start (1 per 2 creatures, at least 1). Lasts turns rounds (-1 = whole battle).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Az = require("spells/aomAztCommon")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
@@ -10,7 +10,7 @@ local ANIM = "aom/azt/fx/obSpikes.json"
 
 function Script:onDeath(server, battle, unit, other)
 	if unit:isGhost() or unit:isAlive() or unit:isClone() then return end
-	if not server:rollCombatAbility(battle, unit, Az.boosted(unit, self.val or 100)) then return end      -- S14: the chance uses Prediction
+	if not server:rollAbility(battle, unit, Az.boosted(unit, self.val or 100)) then return end      -- S14: the chance uses Prediction
 	local spell = LIBRARY:getSpellByName(TRAP)
 	if spell == nil then return end
 	local hex = unit:getPosition()

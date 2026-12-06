@@ -1,6 +1,6 @@
 -- Earth Monster (Coatlicue, S7): stacks swallowed by Tlaltecuhtli carry this script (they cannot act, cannot retaliate, take -100% damage, for one round);
 -- at the start of the next round they are spat back where they were, take val damage, and these statuses are removed.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Az = require("spells/aomAztCommon")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script

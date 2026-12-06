@@ -1,6 +1,6 @@
 -- Endless Revelry (Centzon Totochtin): original "grows quickly in number by dealing damage". With each attack (retaliations included), val% of the damage dealt to living targets becomes new rabbits joining the stack,
 -- which may exceed the number at battle start; the new ones vanish after battle (overheal + oneBattle, as in the engine's soulSteal). Not added while the Ring of Oblivion (HotA) is in play.
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

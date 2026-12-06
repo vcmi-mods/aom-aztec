@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.0.37",
+	"version": "0.0.38",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-aztec",
 	"modType": "Town",
@@ -23,6 +23,10 @@
 		"0.0.37": [
 			"Stack experience: the Speed bonus at rank 10 is now +2 (was +1)",
 			"The age bonuses, Fifth Sun and the Sun Stone bonuses now show their name in bonus lists"
+		],
+		"0.0.38": [
+			"New: the Treasures of Tlacopan, Coyoacan and Mexicaltzingo (Aztec relics from Age of Mythology: Retold), which combine into the artifact Triple Alliance",
+			"Updated for the current VCMI 1.8 development builds (December 2026): battle scripts and bonuses use the renamed battle event API (BATTLE_EVENT_TRIGGER, battleEvent); please update VCMI"
 		]
 	},
 	"creatures": [
@@ -47,7 +51,7 @@
 		"bonuses": {
 			"global": {
 				"aomAztMirrorWatch": {
-					"type": "COMBAT_EVENT_TRIGGER",
+					"type": "BATTLE_EVENT_TRIGGER",
 					"subtype": "aomAztMirrorWatch",
 					"val": 1,
 					"valueType": "BASE_NUMBER",

@@ -1,5 +1,5 @@
 -- Burst (Smoke Maquizcoatl): when it dies, the enemies around it are poisoned (the original poison; immunity follows the spell's own rules). Runs after rebirth (priority 100).
-local Base = require("combat/combatScript")
+local Base = require("battleEvent/battleEvent")
 local Script = setmetatable({}, {__index = Base})
 Script.__index = Script
 

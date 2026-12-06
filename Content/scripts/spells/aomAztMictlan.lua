@@ -53,7 +53,7 @@ function Script:apply(mechanics, server, target)
 		server:addUnit(battle, { count = count, type = creature, side = side, position = hex, summoned = true })
 		local u = battle:getUnitByPos(hex, true)
 		if u then
-			server:addUnitBonus(battle, u, { type = "COMBAT_EVENT_TRIGGER", subtype = "aomAztSnake", val = 1, duration = ENUM.BonusDuration.oneBattle, hidden = true,
+			server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomAztSnake", val = 1, duration = ENUM.BonusDuration.oneBattle, hidden = true,
 				sourceType = ENUM.BonusSource.other, stacking = "aomAztSnake", addInfo = { left = turns, kind = "mictlan" } }, false)
 			server:addUnitBonus(battle, u, { type = SEEN, val = 1, valueType = ENUM.BonusValueType.baseNumber, duration = ENUM.BonusDuration.oneBattle,
 				sourceType = ENUM.BonusSource.other, hidden = true }, false)
@@ -71,7 +71,7 @@ function Script:apply(mechanics, server, target)
 				server:addUnit(battle, { count = n, type = c, side = side, position = h, summoned = true })
 				local eu = battle:getUnitByPos(h, true)
 				if eu then
-					server:addUnitBonus(battle, eu, { type = "COMBAT_EVENT_TRIGGER", subtype = "aomAztSnake", val = 1, duration = ENUM.BonusDuration.oneBattle, hidden = true,
+					server:addUnitBonus(battle, eu, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomAztSnake", val = 1, duration = ENUM.BonusDuration.oneBattle, hidden = true,
 						sourceType = ENUM.BonusSource.other, stacking = "aomAztSnake", addInfo = { left = turns, kind = "escort" } }, false)
 					server:addUnitBonus(battle, eu, { type = SEEN, val = 1, valueType = ENUM.BonusValueType.baseNumber, duration = ENUM.BonusDuration.oneBattle,
 						sourceType = ENUM.BonusSource.other, hidden = true }, false)
