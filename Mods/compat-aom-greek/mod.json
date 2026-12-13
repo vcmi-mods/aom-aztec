@@ -1,0 +1,21 @@
+{
+	"language": "english",
+	"name": "Aztec: Greek myth units",
+	"description": "The Greek myth units count as myth units for the Flower War Champion of the four heroized forms (+50% damage to myth units). Loads only when the Greek town is enabled.",
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"depends": [
+		"aom-greek"
+	],
+	"creatures": [
+		"config/creatures.json"
+	],
+	"chinese": {
+		"name": "阿兹特克：希腊的神话单位",
+		"description": "希腊的神话兵也算阿兹特克的“神话单位”：四个英雄化形态的花战英杰（打神话单位伤害+50%）对它们生效。希腊启用时才加载。"
+	},
+	"compatibility": {
+		"min": "1.8.0"
+	}
+}

@@ -1419,6 +1419,10 @@
 		"abilities": {
 			"shooter": {
 				"type": "SHOOTER"
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -1661,6 +1665,10 @@
 				"val": 30,
 				"description": "{Living Idol}\nShot damage +30% if it did\nnot move last round",
 				"icon": "aom/azt/abicons/idol.png"
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -1901,6 +1909,10 @@
 				"addInfo": {
 					"turns": -1
 				}
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -2137,6 +2149,10 @@
 				"type": "SKELETON_TRANSFORMER_TARGET",
 				"subtype": "boneDragon",
 				"hidden": true
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -2360,6 +2376,10 @@
 			"skeletonTarget": {
 				"type": "SKELETON_TRANSFORMER_TARGET",
 				"subtype": "boneDragon",
+				"hidden": true
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
 				"hidden": true
 			}
 		},
@@ -2590,6 +2610,10 @@
 				"type": "SKELETON_TRANSFORMER_TARGET",
 				"subtype": "boneDragon",
 				"hidden": true
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -2793,7 +2817,12 @@
 			"min": 1,
 			"max": 4
 		},
-		"abilities": {},
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		},
 		"graphics": {
 			"animation": "aom/azt/aomAztAhuizotl/battle.json",
 			"map": "aom/azt/aomAztAhuizotl/map.json",
@@ -3023,6 +3052,10 @@
 				],
 				"description": "{Tail Whip}\n20% chance on attack to bind\nthe target with its tail",
 				"icon": "aom/azt/abicons/tailWhip.png"
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -3249,6 +3282,10 @@
 				"val": 0,
 				"description": "{Ambush Attack}\nStrikes from underwater; the\ntarget cannot retaliate",
 				"icon": "aom/azt/abicons/ambushWater.png"
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -3472,6 +3509,10 @@
 		"abilities": {
 			"flying": {
 				"type": "FLYING"
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -3702,6 +3743,10 @@
 				"val": 0,
 				"description": "{Blade Whirl}\nAttacks all adjacent enemies",
 				"icon": "aom/azt/abicons/bladeWhirl.png"
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -3936,6 +3981,10 @@
 					"effect": "bleed",
 					"turns": 2
 				}
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -4168,6 +4217,10 @@
 					"turns": 2,
 					"souls": 30
 				}
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -4414,6 +4467,10 @@
 					"marked": "AOM_AZT_CORRUPT",
 					"log": 2
 				}
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -4648,6 +4705,10 @@
 					"souls": 30,
 					"chain": true
 				}
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -4873,6 +4934,10 @@
 			"b0_mind_immunity": {
 				"type": "MIND_IMMUNITY",
 				"val": 0
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -5128,6 +5193,10 @@
 					"effect": "stun",
 					"area": true
 				}
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -5382,6 +5451,10 @@
 					"school": "fire",
 					"log": 1
 				}
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -6045,6 +6118,10 @@
 				"val": 50,
 				"description": "{Endless Revelry}\n50% of damage dealt turns\ninto new rabbits (temporary)",
 				"icon": "aom/azt/abicons/revel.png"
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -6925,6 +7002,10 @@
 				"addInfo": {
 					"effect": "stun"
 				}
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -7137,6 +7218,10 @@
 				"addInfo": {
 					"situation": "melee"
 				}
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -7362,6 +7447,10 @@
 				"type": "CATAPULT",
 				"subtype": "cyclopsShot",
 				"val": 0
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -7626,6 +7715,10 @@
 				"val": 3,
 				"description": "{Wall Guard}\nDefending, walls resist\nsiege shots for 3 rounds",
 				"icon": "aom/azt/abicons/wallGuard.png"
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -7882,6 +7975,13 @@
 				"val": 1,
 				"icon": "aom/azt/abicons/armadillo.png",
 				"description": "{Siege Armadillo}\nIn sieges, summons a Siege\nArmadillo at battle start"
+			},
+			"mythSlayer": {
+				"type": "HATES_TRAIT",
+				"subtype": "AOM_AZT_MYTH",
+				"val": 50,
+				"description": "{Flower War Champion}\n+50% damage to myth units",
+				"icon": "aom/azt/abicons/mythSlayer.png"
 			}
 		},
 		"graphics": {
@@ -7926,8 +8026,8 @@
 			}
 		},
 		"shots": 16,
-		"aiValue": 512,
-		"fightValue": 512,
+		"aiValue": 553,
+		"fightValue": 553,
 		"special": true,
 		"sound": {
 			"attack": "aom/azt/aomAztEagle_attack.wav",
@@ -7987,6 +8087,13 @@
 				"val": 1,
 				"icon": "aom/azt/abicons/armadillo.png",
 				"description": "{Siege Armadillo}\nIn sieges, summons a Siege\nArmadillo at battle start"
+			},
+			"mythSlayer": {
+				"type": "HATES_TRAIT",
+				"subtype": "AOM_AZT_MYTH",
+				"val": 50,
+				"description": "{Flower War Champion}\n+50% damage to myth units",
+				"icon": "aom/azt/abicons/mythSlayer.png"
 			}
 		},
 		"graphics": {
@@ -8031,8 +8138,8 @@
 			}
 		},
 		"shots": 16,
-		"aiValue": 391,
-		"fightValue": 391,
+		"aiValue": 422,
+		"fightValue": 422,
 		"special": true,
 		"sound": {
 			"attack": "aom/azt/aomAztTlacaelel_attack.wav",
@@ -8079,6 +8186,13 @@
 				"val": 1,
 				"icon": "aom/azt/abicons/armadillo.png",
 				"description": "{Siege Armadillo}\nIn sieges, summons a Siege\nArmadillo at battle start"
+			},
+			"mythSlayer": {
+				"type": "HATES_TRAIT",
+				"subtype": "AOM_AZT_MYTH",
+				"val": 50,
+				"description": "{Flower War Champion}\n+50% damage to myth units",
+				"icon": "aom/azt/abicons/mythSlayer.png"
 			}
 		},
 		"graphics": {
@@ -8099,8 +8213,8 @@
 			},
 			"timeBetweenFidgets": 1
 		},
-		"aiValue": 461,
-		"fightValue": 420,
+		"aiValue": 498,
+		"fightValue": 454,
 		"special": true,
 		"sound": {
 			"attack": "aom/azt/aomAztIzta_attack.wav",
@@ -8153,6 +8267,13 @@
 				"val": 1,
 				"icon": "aom/azt/abicons/armadillo.png",
 				"description": "{Siege Armadillo}\nIn sieges, summons a Siege\nArmadillo at battle start"
+			},
+			"mythSlayer": {
+				"type": "HATES_TRAIT",
+				"subtype": "AOM_AZT_MYTH",
+				"val": 50,
+				"description": "{Flower War Champion}\n+50% damage to myth units",
+				"icon": "aom/azt/abicons/mythSlayer.png"
 			}
 		},
 		"graphics": {
@@ -8173,8 +8294,8 @@
 			},
 			"timeBetweenFidgets": 1
 		},
-		"aiValue": 418,
-		"fightValue": 381,
+		"aiValue": 451,
+		"fightValue": 411,
 		"special": true,
 		"sound": {
 			"attack": "aom/azt/aomAztPopo_attack.wav",
@@ -8218,6 +8339,10 @@
 				"type": "SPELL_SCHOOL_IMMUNITY",
 				"val": 0,
 				"subtype": "fire"
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -8278,6 +8403,10 @@
 			"b0_blocks_retaliation": {
 				"type": "BLOCKS_RETALIATION",
 				"val": 0
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -8341,6 +8470,10 @@
 			"b0_no_distance_penalty": {
 				"type": "NO_DISTANCE_PENALTY",
 				"val": 0
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -8433,6 +8566,10 @@
 				"val": 2,
 				"description": "{Corruption Trail}\nAfter moving: 2 damage per\nwraith to adjacent enemies",
 				"icon": "aom/azt/abicons/trail.png"
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -8499,6 +8636,10 @@
 				],
 				"description": "{Venom Sting}\n20% chance on attack to\npoison the target",
 				"icon": "aom/azt/abicons/sting.png"
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -8598,6 +8739,10 @@
 				"type": "HATE",
 				"val": 100,
 				"subtype": "core:ammoCart"
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -8824,6 +8969,10 @@
 				"val": 30,
 				"description": "{Primal Might}\nIgnores 30% of the target's\ndefense",
 				"icon": "aom/azt/abicons/giantCrush.png"
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -8918,6 +9067,10 @@
 				"val": 1,
 				"description": "{Twin Wind Blades}\nAttacks twice each round",
 				"icon": "aom/azt/abicons/twinBlade.png"
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -9025,6 +9178,10 @@
 				"subtype": "fireShield",
 				"description": "{Ember Shield}\nMelee attackers take 25% of\nthe damage back as fire",
 				"icon": "aom/azt/abicons/emberShield.png"
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -9091,6 +9248,10 @@
 				"subtype": "deathStare",
 				"description": "{Drag Under}\n10% chance in melee to drown\none target creature",
 				"icon": "aom/azt/abicons/drown.png"
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {
@@ -9238,6 +9399,10 @@
 				},
 				"description": "{Laugh of the Dead}\n10% chance in melee to take\none enemy creature outright",
 				"icon": "aom/azt/abicons/laugh.png"
+			},
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
 			}
 		},
 		"graphics": {

@@ -1,0 +1,250 @@
+{
+	"aom-atlantean:aomAutomaton": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomAutomatonKronos": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomAutomatonGaia": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCaladria": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCaladriaUranus": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCaladriaGaia": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomNereid": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomNereidKronos": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomNereidUranus": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCentimanus": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCentimanusKronos": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCentimanusUranus": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomTitan": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomTitanKronos": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomTitanGaia": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomPromethean": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomStymphalian": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomTartarian": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomArgus": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomPrometheanOffspring": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomServant": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomSatyr": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomDryad": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomLampades": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomManOWar": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCarnivora": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomPrometheanLava": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomSatyrGold": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomLampadesStar": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomBehemoth": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:kadGuardian_aomAtlantean": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

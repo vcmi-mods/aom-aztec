@@ -2,6 +2,7 @@
 	"core:boat": {
 		"types": {
 			"boatAomAztec": {
+				"name": "War Canoe",
 				"actualAnimation": "aom/azt/boat/aomAztBoat.def",
 				"overlayAnimation": "ABM01_.def",
 				"flagAnimations": [

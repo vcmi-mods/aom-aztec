@@ -1,0 +1,314 @@
+{
+	"aom-shenzhou:aomChiFei": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiFeiPlague": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiFeiDrought": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiPixiu": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiPixiuWealth": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiPixiuWing": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiChiwen": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiChiwenRidge": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiChiwenFire": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiQilin": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiQilinAuspice": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiQilinFlame": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiYazi": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiYaziGlare": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiYaziBlade": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiYinglong": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiYinglongThunder": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiYinglongRain": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiQinglong": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiBaihu": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiZhuque": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiXuanwu": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiQiongqi": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTaowu": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTaotie": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiHundun": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiXingtian": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiChiyouTitan": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiChiyouBoss": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiXingtianDance": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueQinglong": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueBaihu": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueZhuque": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueXuanwu": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueQiongqi": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueTaowu": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTruePaoxiao": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiTrueDijiang": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:kadGuardian_aomChinese": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

@@ -348,5 +348,9 @@
 	"AOM_AZT_SUN_WATER": {
 		"hidden": true,
 		"creatureNature": false
+	},
+	"AOM_AZT_MYTH": {
+		"hidden": true,
+		"creatureNature": false
 	}
 }
