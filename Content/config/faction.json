@@ -1,7 +1,7 @@
 {
 	"aomAztec": {
 		"name": "Aztec",
-		"description": "{Aztec}\nAlignment: Neutral\nNative terrain: Grass\nLocation: Enroth - Lake Texcoco\nThe Aztecs built Tenochtitlan on an island in the lake and worship three major gods: Huitzilopochtli, Tezcatlipoca and Quetzalcoatl. Their warriors take enemies alive in the Flower War and offer the captives on the altar of the Templo Mayor, bringing their gods down onto the battlefield; jaguar riders and eagle warriors lead the charge, chaneques, maquizcoatls and ahuizotls come from the jungle and the lake, and the soul guides keep the road to the underworld. Each day's sun can only rise again through sacrifice.",
+		"description": "{Aztec}\nAlignment: Neutral, Lawful\nNative terrain: Grass\nLocation: Enroth - Lake Texcoco\nThe Aztecs built Tenochtitlan on an island in the lake and worship three major gods: Huitzilopochtli, Tezcatlipoca and Quetzalcoatl. Their warriors take enemies alive in the Flower War and offer the captives on the altar of the Templo Mayor, bringing their gods down onto the battlefield; jaguar riders and eagle warriors lead the charge, chaneques, maquizcoatls and ahuizotls come from the jungle and the lake, and the soul guides keep the road to the underworld. Each day's sun can only rise again through sacrifice.",
 		"alignment": "neutral",
 		"nativeTerrain": [
 			"grass"

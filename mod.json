@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.0.38",
+	"version": "0.0.39",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/aom-aztec",
 	"modType": "Town",
@@ -27,6 +27,13 @@
 		"0.0.38": [
 			"New: the Treasures of Tlacopan, Coyoacan and Mexicaltzingo (Aztec relics from Age of Mythology: Retold), which combine into the artifact Triple Alliance",
 			"Updated for the current VCMI 1.8 development builds (December 2026): battle scripts and bonuses use the renamed battle event API (BATTLE_EVENT_TRIGGER, battleEvent); please update VCMI"
+		],
+		"0.0.39": [
+			"New: Flower War Champion on four Aztec units: +50% damage against myth units",
+			"Aztec myth units are marked as myth units for the abilities of the other pantheons",
+			"New compatibility submods: myth units of the Atlantean, Egyptian, Greek, Norse and Shenzhou towns count as myth units for Flower War Champion (each loads only when that town is enabled)",
+			"The Aztec ship is now called the War Canoe",
+			"Town description: alignment Neutral, Lawful"
 		]
 	},
 	"creatures": [

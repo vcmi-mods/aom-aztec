@@ -1,0 +1,242 @@
+{
+	"aom-egyptian:aomEgyAnubite": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyAnubiteNight": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyAnubiteObsidian": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScorpionMan": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScorpionVenom": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScorpionCarapace": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRoc": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRocStorm": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRocOracle": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScarab": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScarabGold": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyScarabCrusher": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyAvenger": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyAvengerBlade": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyAvengerFalcon": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRaHorus": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRaHorusNoon": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyRaHorusDusk": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyMinion": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgySphinx": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyPetsuchos": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyMummy": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyPhoenix": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyWarTurtle": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyLeviathan": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyWadjet": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyLeviathanBoss": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgySphinxBoss": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyPetsuchosBoss": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-egyptian:aomEgyMummyBoss": {
+		"abilities": {
+			"aomAztMyth": {
+				"type": "AOM_AZT_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}
