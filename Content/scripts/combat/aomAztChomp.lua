@@ -26,10 +26,10 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 	amount = math.min(amount, best:getMaxHealth() - best:getFirstHPleft())
 	if amount <= 0 then return end
 	if real(server) then server:showBattleAnimation(battle, { { unit = best } }, "aom/azt/fx/spChomp.json", "", 1.0, true) end      -- The original axolotl restore_chomp (deferred, S14: animation first, then the heal)
-	server:healUnit(battle, best, amount, ENUM.HealLevel.heal, ENUM.HealPower.permanent)
+	local restored = server:healUnit(battle, best, amount, ENUM.HealLevel.heal, ENUM.HealPower.permanent) or 0      -- 2026-12-13 (QA14): use the amount actually restored by healUnit
 	server:refreshBattleUnits(battle)
-	if real(server) then
-		server:appendLog(battle, { append = { "core.bonus.AOM_AZT_CHOMP.description.1" }, replaceStrings = { best:getCreature():getNameTextID(2) }, replaceNumbers = { amount } })
+	if real(server) and restored > 0 then
+		server:appendLog(battle, { append = { "core.bonus.AOM_AZT_CHOMP.description.1" }, replaceStrings = { best:getCreature():getNameTextID(2) }, replaceNumbers = { restored } })
 	end
 end
 

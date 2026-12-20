@@ -70,7 +70,7 @@ function Script:apply(server, battle, u, effect, hit)
 		local old = u:getBonuses({ type = SHOW[effect] })
 		for i = 1, old:size() do per = math.max(per, old:getBonus(i):getVal()) end
 		fresh(server, battle, u, effect)
-		add(server, battle, u, effect, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomAztDot", val = per, turns = turns, hidden = true })
+		add(server, battle, u, effect, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-aztec:aomAztDot", val = per, turns = turns, hidden = true })
 		add(server, battle, u, effect, { type = SHOW[effect], val = per, valueType = ENUM.BonusValueType.baseNumber, turns = turns })
 	elseif effect == "stun" then
 		if not stunnable(u) then return false end
@@ -83,7 +83,7 @@ function Script:apply(server, battle, u, effect, hit)
 		add(server, battle, u, effect, { type = SHOW[effect], val = 1, valueType = ENUM.BonusValueType.baseNumber, duration = d, turns = 2 })
 	elseif effect == "corrupt" then
 		fresh(server, battle, u, effect)
-		add(server, battle, u, effect, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomAztCorrupt", val = self.souls or 30, turns = turns, hidden = true })
+		add(server, battle, u, effect, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-aztec:aomAztCorrupt", val = self.souls or 30, turns = turns, hidden = true })
 		add(server, battle, u, effect, { type = SHOW[effect], val = self.souls or 30, valueType = ENUM.BonusValueType.baseNumber, turns = turns })
 	end
 	return true

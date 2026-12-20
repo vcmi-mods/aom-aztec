@@ -29,8 +29,8 @@ function Script:onRoundStart(server, battle, unit, other)
 	for _, u in ipairs(battle:getUnitsIf(function(u) return u:isAlive() and u:getSide() == side and not u:hasBonuses({ type = "SIEGE_WEAPON" }) and not u:isTurret() end)) do
 		local amount = math.floor(u:getMaxHealth() * u:getCount() * pct / 100)
 		if amount > 0 then
-			server:healUnit(battle, u, amount, ENUM.HealLevel.heal, ENUM.HealPower.permanent)
-			targets[#targets + 1] = { unit = u }
+			local restored = server:healUnit(battle, u, amount, ENUM.HealLevel.heal, ENUM.HealPower.permanent) or 0      -- 2026-12-13 (QA14): no animation for stacks at full health
+			if restored > 0 then targets[#targets + 1] = { unit = u } end
 		end
 	end
 	if real(server) and #targets > 0 then

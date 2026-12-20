@@ -10,7 +10,7 @@ function Script:onRoundStart(server, battle, unit, other)
 	local mine = unit:getBonuses({ type = "BATTLE_EVENT_TRIGGER" }):filter(function(b) return b:getStacking() == "aomAztBloodPact" end)
 	if mine:size() > 0 then server:removeUnitBonuses(battle, unit, mine) end
 	if left > 0 then
-		server:addUnitBonus(battle, unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomAztBloodPact", val = 1, duration = ENUM.BonusDuration.oneBattle, hidden = true,
+		server:addUnitBonus(battle, unit, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-aztec:aomAztBloodPact", val = 1, duration = ENUM.BonusDuration.oneBattle, hidden = true,
 			sourceType = ENUM.BonusSource.other, stacking = "aomAztBloodPact", addInfo = { left = left } }, false)
 		return
 	end
