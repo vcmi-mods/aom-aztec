@@ -22,10 +22,12 @@ function Script:onAfterMove(server, battle, unit, other, payload)
 	end
 	for _, v in ipairs(hit) do
 		local d = math.min(dmg, v:getAvailableHealth())
-		server:damageUnit(battle, v, d) total = total + d
+		if d > 0 then total = total + (server:damageUnit(battle, v, d) or 0) end      -- 2026-12-13 (QA14): use the actual damage from damageUnit
 	end
-	server:appendLog(battle, { append = { "core.bonus.AOM_AZT_EXTRA.description.7" },
-		replaceStrings = { unit:getCreature():getNameTextID(unit:getCount()) }, replaceNumbers = { total } })
+	if total > 0 then      -- 2026-12-13 (QA14): no battle log line for 0 damage
+		server:appendLog(battle, { append = { "core.bonus.AOM_AZT_EXTRA.description.7" },
+			replaceStrings = { unit:getCreature():getNameTextID(unit:getCount()) }, replaceNumbers = { total } })
+	end
 end
 
 return Script

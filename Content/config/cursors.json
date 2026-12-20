@@ -1,0 +1,8 @@
+// aom-aztec's own spell-targeting cursors (no other mod needed): the engine merges the config/cursors.json of every mod
+{
+	"aomAztCursorBanish" : { "pivotX" : 16, "pivotY" : 16, "animation" : "aom/azt/cursors/aomAztCursorBanish", "frame" : 0 },
+	"aomAztCursorBless" : { "pivotX" : 16, "pivotY" : 16, "animation" : "aom/azt/cursors/aomAztCursorBless", "frame" : 0 },
+	"aomAztCursorCharm" : { "pivotX" : 16, "pivotY" : 16, "animation" : "aom/azt/cursors/aomAztCursorCharm", "frame" : 0 },
+	"aomAztCursorStrike" : { "pivotX" : 16, "pivotY" : 31, "animation" : "aom/azt/cursors/aomAztCursorStrike", "frame" : 0 },
+	"aomAztCursorSummon" : { "pivotX" : 16, "pivotY" : 31, "animation" : "aom/azt/cursors/aomAztCursorSummon", "frame" : 0 }
+}

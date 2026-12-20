@@ -19,8 +19,9 @@ function Script:onRoundStart(server, battle, unit, other)
 	if real then server:showBattleAnimation(battle, { { unit = unit } }, "aom/azt/fx/spPurgeBlast.json", "", 1.0, true) end
 	local name = unit:getCreature():getNameTextID(unit:getCount())
 	local hp = math.min(cap, total)
-	local killed = select(2, server:damageUnit(battle, unit, hp)) or 0
-	cap = cap - hp
+	local dealt, killed = server:damageUnit(battle, unit, hp)      -- 2026-12-13 (QA14): lower the cap by the actual damage from damageUnit
+	killed = killed or 0
+	cap = cap - (dealt or hp)
 	if real then server:appendLog(battle, { append = { "core.bonus.AOM_AZT_PURGE.description.1" }, replaceStrings = { name }, replaceNumbers = { killed } }) end
 	for _, u in ipairs(battle:getUnitsIf(function(u) return u:isAlive() and not u:isGhost() and not u:isInvincible() and u:getSide() == side and u:getCreature():getJsonKey() == key end)) do
 		if cap <= 0 then break end
@@ -28,8 +29,9 @@ function Script:onRoundStart(server, battle, unit, other)
 		if h > 0 then
 			local n2 = u:getCreature():getNameTextID(u:getCount())
 			if real then server:showBattleAnimation(battle, { { unit = u } }, "aom/azt/fx/spPurgeBlast.json", "", 1.0, true) end
-			local k2 = select(2, server:damageUnit(battle, u, h)) or 0
-			cap = cap - h
+			local d2, k2 = server:damageUnit(battle, u, h)      -- 2026-12-13 (QA14): lower the cap by the actual damage
+			k2 = k2 or 0
+			cap = cap - (d2 or h)
 			if real then server:appendLog(battle, { append = { "core.bonus.AOM_AZT_PURGE.description.1" }, replaceStrings = { n2 }, replaceNumbers = { k2 } }) end
 		end
 	end

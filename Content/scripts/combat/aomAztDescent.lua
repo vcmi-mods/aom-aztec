@@ -43,7 +43,7 @@ local function isLeader(battle, unit)
 	return true
 end
 local function addTrigger(server, battle, u, tag, info)
-	server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomAztDescent", val = 1, duration = ENUM.BonusDuration.oneBattle, hidden = true,
+	server:addUnitBonus(battle, u, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-aztec:aomAztDescent", val = 1, duration = ENUM.BonusDuration.oneBattle, hidden = true,
 		sourceType = ENUM.BonusSource.other, stacking = tag, addInfo = info }, false)
 end
 local function flag(server, battle, u, t)
@@ -143,7 +143,7 @@ function Script:onBattleStart(server, battle, unit, other)
 				server:addUnit(battle, { count = n, type = c, side = side, position = pos, summoned = true })
 				local m = battle:getUnitByPos(pos, true)
 				if m then
-					server:addUnitBonus(battle, m, { type = "BATTLE_EVENT_TRIGGER", subtype = "aomAztSnake", val = 1, duration = ENUM.BonusDuration.oneBattle, hidden = true,
+					server:addUnitBonus(battle, m, { type = "BATTLE_EVENT_TRIGGER", subtype = "aom-aztec:aomAztSnake", val = 1, duration = ENUM.BonusDuration.oneBattle, hidden = true,
 						sourceType = ENUM.BonusSource.other, stacking = "aomAztSnake", addInfo = { left = 99, kind = "mirror" } }, false)
 					if real then
 						server:showBattleAnimation(battle, { { unit = m } }, "aom/azt/fx/spMirror.json", "", 1.0, true)

@@ -39,7 +39,7 @@ function Script:onAfterAttack(server, battle, unit, other, payload)
 		-- otherwise the hit and death animations overlap on the same stack and the end of the hit animation puts it back to standing
 		server:showBattleAnimation(battle, fx, self.school == "fire" and "aom/azt/fx/spLavaHit.json" or "aom/azt/fx/stBleed.json", "", 1.0, not kills)
 	end
-	for _, h in ipairs(hits) do server:damageUnit(battle, h.u, h.hp) total = total + h.hp end
+	for _, h in ipairs(hits) do total = total + (server:damageUnit(battle, h.u, h.hp) or 0) end      -- 2026-12-13 (QA14): use the actual damage from damageUnit
 	if total > 0 then
 		server:appendLog(battle, { append = { "core.bonus.AOM_AZT_EXTRA.description." .. (self.log or 1) },
 			replaceStrings = { unit:getCreature():getNameTextID(unit:getCount()) }, replaceNumbers = { total } })
