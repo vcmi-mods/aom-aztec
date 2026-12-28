@@ -1,4 +1,49 @@
 {
+	// Dwellings with several creatures belong here, so that every one of them can be recruited; the entries of the same name under Common only serve old saves
+	"core:creatureGeneratorSpecial": {
+		"types": {
+			"aomAztDwellCamp": {
+				"name": "Warrior Camp",
+				"creatures": [
+					[
+						"aomAztCoyote"
+					],
+					[
+						"aomAztSpearman"
+					],
+					[
+						"aomAztOcelotl"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-aztec/aomAztDwellCamp",
+				"sounds": {
+					"ambient": [
+						"LOOPCAMP"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/azt/map/aomAztDwellCamp.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				},
+				"bannedForRandomDwelling": true
+			}
+		}
+	},
 	"core:creatureGeneratorCommon": {
 		"types": {
 			"aomAztDwell1": {
@@ -266,6 +311,7 @@
 				}
 			},
 			"aomAztDwellCamp": {
+				"rmg": {"value": 999999999, "rarity": 1},
 				"name": "Warrior Camp",
 				"creatures": [
 					[
