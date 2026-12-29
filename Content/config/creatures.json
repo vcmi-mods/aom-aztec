@@ -59,7 +59,7 @@
 					-90
 				],
 				"attackClimaxFrame": 4,
-				"projectile": "aom/azt/missile/azarrowF.json",
+				"projectile": "PLCBOWX.DEF",
 				"offset": {
 					"upperX": 10,
 					"upperY": -82,
@@ -8843,7 +8843,7 @@
 			"singular": "Captive",
 			"plural": "Captives"
 		},
-		"description": "An enemy soldier taken alive in the Flower War; it cannot fight, but serves as a human wall: adjacent friendly troops take 20% less attack damage. Offered to a major god in a Descent, it brings down an avatar; sacrificed at the Flower Altar, each is worth 50 experience.",
+		"description": "An enemy soldier taken alive in the Flower War; it cannot fight, but serves as a human wall: adjacent friendly troops take 20% less attack damage. Offered to a major god in a Descent, it brings down an avatar (after which neither side can flee or surrender); sacrificed at the Flower Altar, each is worth 50 experience.",
 		"faction": "aomAztec",
 		"level": 1,
 		"cost": {

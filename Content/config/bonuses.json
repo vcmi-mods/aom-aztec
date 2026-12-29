@@ -263,13 +263,13 @@
 		"hidden": true,
 		"creatureNature": false,
 		"valueDescriptions": {
-			"1": "Descent: %d captives are offered, %s are possessed by their god and become %s (%d) for %d rounds.",
+			"1": "Descent: %d captives are offered, %s are possessed by their god and become %s (%d) for %d rounds. Neither side can flee or surrender any more.",
 			"2": "The Descent ends; %s return to their own form.",
 			"3": "The enemy is routed; %d avatar stacks return to their own form.",
 			"4": "Fifth Sun: %d captives in the army, whole army Attack +%d.",
 			"5": "The smoking mirror shows an obsidian image of %s (%d).",
 			"6": "Tailwind: whole army Speed +2 for the first two rounds.",
-			"7": "Descent (first of the battle, no captives needed): %s are possessed by their god and become %s (%d) for %d rounds."
+			"7": "Descent (first of the battle, no captives needed): %s are possessed by their god and become %s (%d) for %d rounds. Neither side can flee or surrender any more."
 		}
 	},
 	"AOM_AZT_PROMO": {

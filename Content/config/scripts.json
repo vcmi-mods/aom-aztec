@@ -522,7 +522,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{New Fire Ceremony}\nFirst stack lost: the others\nheal ${val}% of their health"
+		"description": "{New Fire Ceremony}\nFirst stack lost: the others\nheal ${val}% of their health (no resurrection)"
 	},
 	"aomAztChomp": {
 		"implements": "battleEvent",

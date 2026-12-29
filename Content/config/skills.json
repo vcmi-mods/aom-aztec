@@ -240,7 +240,7 @@
 			}
 		},
 		"advanced": {
-			"description": "{Advanced Lasting Sites}\n\nSites raised by Aztec god powers last 1 round longer; your stacks within two hexes of a site\nDefense +2 and recover 5% health at the start of each round.\n\n {#F800F8|Combos} \n {#002366|Earth Cipactli}: Earth Cipactli Attack and Defense +2.\n {#D7D7D7|Earth Magic}: sites of earth god powers last 1 more round.\n {#D7D7D7|Armorer}: the defense bonus around sites +1 more.\n {#D7D7D7|Flowery Glory}: heroized stacks within two hexes of a site pay 25% fewer captives for a Descent.",
+			"description": "{Advanced Lasting Sites}\n\nSites raised by Aztec god powers last 1 round longer; your stacks within two hexes of a site\nDefense +2 and recover 5% health at the start of each round (no resurrection).\n\n {#F800F8|Combos} \n {#002366|Earth Cipactli}: Earth Cipactli Attack and Defense +2.\n {#D7D7D7|Earth Magic}: sites of earth god powers last 1 more round.\n {#D7D7D7|Armorer}: the defense bonus around sites +1 more.\n {#D7D7D7|Flowery Glory}: heroized stacks within two hexes of a site pay 25% fewer captives for a Descent.",
 			"images": {
 				"small": "aom/azt/skills/aomAztRelic_advanced_32",
 				"medium": "aom/azt/skills/aomAztRelic_advanced_44",
@@ -256,7 +256,7 @@
 			}
 		},
 		"expert": {
-			"description": "{Expert Lasting Sites}\n\nSites raised by Aztec god powers last 2 rounds longer; your stacks within two hexes of a site\nDefense +3 and recover 10% health at the start of each round.\nWhen a site vanishes, it damages enemies within two hexes once.\n\n {#F800F8|Combos} \n {#002366|Earth Cipactli}: Earth Cipactli Attack and Defense +2.\n {#D7D7D7|Earth Magic}: sites of earth god powers last 1 more round.\n {#D7D7D7|Armorer}: the defense bonus around sites +1 more.\n {#D7D7D7|Flowery Glory}: heroized stacks within two hexes of a site pay 25% fewer captives for a Descent.",
+			"description": "{Expert Lasting Sites}\n\nSites raised by Aztec god powers last 2 rounds longer; your stacks within two hexes of a site\nDefense +3 and recover 10% health at the start of each round (no resurrection).\nWhen a site vanishes, it damages enemies within two hexes once.\n\n {#F800F8|Combos} \n {#002366|Earth Cipactli}: Earth Cipactli Attack and Defense +2.\n {#D7D7D7|Earth Magic}: sites of earth god powers last 1 more round.\n {#D7D7D7|Armorer}: the defense bonus around sites +1 more.\n {#D7D7D7|Flowery Glory}: heroized stacks within two hexes of a site pay 25% fewer captives for a Descent.",
 			"images": {
 				"small": "aom/azt/skills/aomAztRelic_expert_32",
 				"medium": "aom/azt/skills/aomAztRelic_expert_44",
