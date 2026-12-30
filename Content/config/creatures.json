@@ -264,7 +264,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztExtra",
 				"val": 20,
-				"description": "{Fire Feather}\nShots add fire damage equal\nto 20% of the damage dealt",
+				"description": "{Fire Feather}\nShots add fire damage equal to 20% of the damage dealt.",
 				"icon": "aom/azt/abicons/fireFeather.png",
 				"addInfo": {
 					"school": "fire",
@@ -276,7 +276,7 @@
 				"subtype": "aomAztPromote",
 				"val": 150,
 				"icon": "aom/azt/abicons/promote.png",
-				"description": "{Battlefield Promotion}\nAt damage of 150% of its HP\nbecomes Eagle Warriors"
+				"description": "{Battlefield Promotion}\nBecomes Eagle Warriors after dealing damage equal to 150% of its health."
 			}
 		},
 		"graphics": {
@@ -516,13 +516,13 @@
 				"addInfo": [
 					0
 				],
-				"description": "{Poison Dart}\n20% chance on attack to\npoison the target",
+				"description": "{Poison Dart}\nHas a 20% chance on attack to poison the target.",
 				"icon": "aom/azt/abicons/poisonDart.png"
 			},
 			"b1_no_distance_penalty": {
 				"type": "NO_DISTANCE_PENALTY",
 				"val": 0,
-				"description": "{Far Sight}\nNo penalty for shooting at\ndistant targets",
+				"description": "{Far Sight}\nRanged attacks always deal full damage, regardless of distance.",
 				"icon": "aom/azt/abicons/farSight.png"
 			},
 			"promote": {
@@ -530,7 +530,7 @@
 				"subtype": "aomAztPromote",
 				"val": 150,
 				"icon": "aom/azt/abicons/promote.png",
-				"description": "{Battlefield Promotion}\nAt damage of 150% of its HP\nbecomes Cihuacoatl"
+				"description": "{Battlefield Promotion}\nBecomes Cihuacoatl after dealing damage equal to 150% of its health."
 			}
 		},
 		"graphics": {
@@ -972,7 +972,7 @@
 				"type": "GENERAL_DAMAGE_REDUCTION",
 				"subtype": "damageTypeRanged",
 				"val": 30,
-				"description": "{Quilted Armor}\nRanged damage taken -30%",
+				"description": "{Quilted Armor}\nReduces ranged damage taken by 30%.",
 				"icon": "aom/azt/abicons/quilted.png",
 				"stacking": "aomAztJaguarHeavyExpGeneralDamageReduction"
 			},
@@ -981,7 +981,7 @@
 				"subtype": "aomAztPromote",
 				"val": 150,
 				"icon": "aom/azt/abicons/promote.png",
-				"description": "{Battlefield Promotion}\nAt damage of 150% of its HP\nbecomes Iztaccihuatl"
+				"description": "{Battlefield Promotion}\nBecomes Iztaccihuatl after dealing damage equal to 150% of its health."
 			},
 			"skeletonTarget": {
 				"type": "SKELETON_TRANSFORMER_TARGET",
@@ -1200,7 +1200,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztLeap",
 				"val": 50,
-				"description": "{Pounce}\nAfter moving, enemies around\nthe target take 50% damage",
+				"description": "{Pounce}\nAfter moving, enemies around the target take 50% damage.",
 				"icon": "aom/azt/abicons/leap.png"
 			},
 			"promote": {
@@ -1208,7 +1208,7 @@
 				"subtype": "aomAztPromote",
 				"val": 150,
 				"icon": "aom/azt/abicons/promote.png",
-				"description": "{Battlefield Promotion}\nAt damage of 150% of its HP\nbecomes Popocatepetl"
+				"description": "{Battlefield Promotion}\nBecomes Popocatepetl after dealing damage equal to 150% of its health."
 			},
 			"skeletonTarget": {
 				"type": "SKELETON_TRANSFORMER_TARGET",
@@ -1663,7 +1663,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztIdol",
 				"val": 30,
-				"description": "{Living Idol}\nShot damage +30% if it did\nnot move last round",
+				"description": "{Living Idol}\nShots deal 30% extra damage if it did not move last round.",
 				"icon": "aom/azt/abicons/idol.png"
 			},
 			"aomAztMyth": {
@@ -1904,7 +1904,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztSpikes",
 				"val": 100,
-				"description": "{Spiky Departure}\nOn death leaves spike traps\nthe enemy cannot see",
+				"description": "{Spiky Departure}\nOn death leaves spike traps the enemy cannot see.",
 				"icon": "aom/azt/abicons/spikes.png",
 				"addInfo": {
 					"turns": -1
@@ -2366,7 +2366,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztHex",
 				"val": 3,
-				"description": "{Scorching Breath}\nTarget defense -3 for 3\nrounds",
+				"description": "{Scorching Breath}\nAttacks reduce the target's Defense by 3 for 3 rounds.",
 				"icon": "aom/azt/abicons/melt.png",
 				"addInfo": {
 					"effect": "melt",
@@ -2596,14 +2596,14 @@
 				"addInfo": [
 					0
 				],
-				"description": "{Poison Breath}\n25% chance on attack to\npoison the target",
+				"description": "{Poison Breath}\nHas a 25% chance on attack to poison the target.",
 				"icon": "aom/azt/abicons/poisonBreath.png"
 			},
 			"b2_combat_event_trigger": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztBurst",
 				"val": 0,
-				"description": "{Death Burst}\nOn death poisons the\nsurrounding enemies",
+				"description": "{Death Burst}\nOn death poisons the surrounding enemies.",
 				"icon": "aom/azt/abicons/burst.png"
 			},
 			"skeletonTarget": {
@@ -3050,7 +3050,7 @@
 				"addInfo": [
 					1
 				],
-				"description": "{Tail Whip}\n20% chance on attack to bind\nthe target with its tail",
+				"description": "{Tail Whip}\nHas a 20% chance on attack to bind the target with its tail.",
 				"icon": "aom/azt/abicons/tailWhip.png"
 			},
 			"aomAztMyth": {
@@ -3280,7 +3280,7 @@
 			"b0_blocks_retaliation": {
 				"type": "BLOCKS_RETALIATION",
 				"val": 0,
-				"description": "{Ambush Attack}\nStrikes from underwater; the\ntarget cannot retaliate",
+				"description": "{Ambush Attack}\nEnemies cannot retaliate against this unit's melee attacks.",
 				"icon": "aom/azt/abicons/ambushWater.png"
 			},
 			"aomAztMyth": {
@@ -3741,7 +3741,7 @@
 			"b0_attacks_all_adjacent": {
 				"type": "ATTACKS_ALL_ADJACENT",
 				"val": 0,
-				"description": "{Blade Whirl}\nAttacks all adjacent enemies",
+				"description": "{Blade Whirl}\nAttacks all adjacent enemies.",
 				"icon": "aom/azt/abicons/bladeWhirl.png"
 			},
 			"aomAztMyth": {
@@ -3975,7 +3975,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztHex",
 				"val": 15,
-				"description": "{Star Blade}\nTarget bleeds 15% of the\ndamage per round, 2 rounds",
+				"description": "{Star Blade}\nThe target bleeds for 15% of the damage every round for 2 rounds.",
 				"icon": "aom/azt/abicons/starBlade.png",
 				"addInfo": {
 					"effect": "bleed",
@@ -4210,7 +4210,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztHex",
 				"val": 30,
-				"description": "{Abyssal Torch}\nCorrupts 2 rounds: 30% HP of\nthe dead rise as wraiths",
+				"description": "{Abyssal Torch}\nCorrupts the target for 2 rounds. 30% of the health it loses rises as wraiths.",
 				"icon": "aom/azt/abicons/torch.png",
 				"addInfo": {
 					"effect": "corrupt",
@@ -4448,7 +4448,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztHex",
 				"val": 30,
-				"description": "{Abyssal Torch}\nCorrupts 2 rounds: 30% HP of\nthe dead rise as wraiths",
+				"description": "{Abyssal Torch}\nCorrupts the target for 2 rounds. 30% of the health it loses rises as wraiths.",
 				"icon": "aom/azt/abicons/torch.png",
 				"addInfo": {
 					"effect": "corrupt",
@@ -4460,7 +4460,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztExtra",
 				"val": 25,
-				"description": "{Netherfire}\n+25% fire damage against\ncorrupted enemies",
+				"description": "{Netherfire}\nDeals 25% extra fire damage to corrupted enemies.",
 				"icon": "aom/azt/abicons/netherFire.png",
 				"addInfo": {
 					"school": "fire",
@@ -4697,7 +4697,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztHex",
 				"val": 30,
-				"description": "{Chain of Corruption}\nCorrupts target + 1 neighbor\n2 rounds; dead feed wraiths",
+				"description": "{Chain of Corruption}\nCorrupts the target and a neighbor for 2 rounds. 30% of the dead rise as wraiths.",
 				"icon": "aom/azt/abicons/chain.png",
 				"addInfo": {
 					"effect": "corrupt",
@@ -5187,7 +5187,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztHex",
 				"val": 20,
-				"description": "{Earthquake}\n20%: stuns target and nearby\nenemies for 1 round",
+				"description": "{Earthquake}\nHas a 20% chance to stun the target and nearby enemies for 1 round.",
 				"icon": "aom/azt/abicons/quake.png",
 				"addInfo": {
 					"effect": "stun",
@@ -5445,7 +5445,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztExtra",
 				"val": 20,
-				"description": "{Blazing Sun}\nAttacks add 20% fire damage",
+				"description": "{Blazing Sun}\nAttacks add 20% fire damage.",
 				"icon": "aom/azt/abicons/sun.png",
 				"addInfo": {
 					"school": "fire",
@@ -5703,7 +5703,7 @@
 				"type": "HATES_TRAIT",
 				"subtype": "JOUSTING",
 				"val": 50,
-				"description": "{Spear Wall}\nDamage vs charging cavalry\n+50%",
+				"description": "{Spear Wall}\nDeals 50% extra damage to charging cavalry.",
 				"icon": "aom/azt/abicons/spearWall.png"
 			}
 		},
@@ -5910,7 +5910,7 @@
 				"type": "HATES_TRAIT",
 				"subtype": "SHOOTER",
 				"val": 30,
-				"description": "{Hunter's Shot}\nDamage vs shooters +30%",
+				"description": "{Hunter's Shot}\nDeals 30% extra damage to shooters.",
 				"icon": "aom/azt/abicons/hunt.png"
 			}
 		},
@@ -6116,7 +6116,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztRevel",
 				"val": 50,
-				"description": "{Endless Revelry}\n50% of damage dealt turns\ninto new rabbits (temporary)",
+				"description": "{Endless Revelry}\n50% of damage dealt turns into new rabbits (temporary).",
 				"icon": "aom/azt/abicons/revel.png"
 			},
 			"aomAztMyth": {
@@ -6330,7 +6330,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztExtra",
 				"val": 50,
-				"description": "{Ambush}\nFirst attack in each battle\ndeals +50% damage",
+				"description": "{Ambush}\nThe first attack in each battle deals 50% extra damage.",
 				"icon": "aom/azt/abicons/ambush.png",
 				"addInfo": {
 					"once": true,
@@ -6545,14 +6545,14 @@
 					"OPPOSITE_SIDE"
 				],
 				"stacking": "aomAztShornMorale",
-				"description": "{Fearsome Roar}\nEnemy army morale -1",
+				"description": "{Fearsome Roar}\nLowers the morale of enemy units by 1.",
 				"icon": "aom/azt/abicons/warcry.png"
 			},
 			"b1_combat_event_trigger": {
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztHex",
 				"val": 25,
-				"description": "{Intimidate}\nTarget deals -25% damage for\n2 rounds",
+				"description": "{Intimidate}\nAttacks reduce the damage dealt by the target by 25% for 2 rounds.",
 				"icon": "aom/azt/abicons/fear.png",
 				"addInfo": {
 					"effect": "fear",
@@ -6761,14 +6761,14 @@
 			"b0_enemy_defence_reduction": {
 				"type": "ENEMY_DEFENCE_REDUCTION",
 				"val": 40,
-				"description": "{Armor Breaker}\nIgnores 40% of the target's\ndefense",
+				"description": "{Armor Breaker}\nWhen attacking, ignores 40% of the defender's Defense skill.",
 				"icon": "aom/azt/abicons/armorBreak.png",
 				"stacking": "aomAztOtomiExpEnemyDefenceReduction"
 			},
 			"b1_aom_azt_ram": {
 				"type": "AOM_AZT_RAM",
 				"val": 150,
-				"description": "{Wall Breaker}\nIn sieges, rams the gate,\nwalls and towers",
+				"description": "{Wall Breaker}\nIn sieges, rams the gate, walls and towers.",
 				"icon": "aom/azt/abicons/ram.png"
 			},
 			"b2_spellcaster": {
@@ -6997,7 +6997,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztHex",
 				"val": 10,
-				"description": "{Starfall}\n10% chance on attack to stun\nthe target for 1 round",
+				"description": "{Starfall}\nHas a 10% chance on attack to stun the target for 1 round.",
 				"icon": "aom/azt/abicons/starfall.png",
 				"addInfo": {
 					"effect": "stun"
@@ -7213,7 +7213,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztOmen",
 				"val": 10,
-				"description": "{Omen of Death}\nEach owl: 10% chance to slay\none humanoid enemy",
+				"description": "{Omen of Death}\nEach owl has a 10% chance to kill one humanoid enemy.",
 				"icon": "aom/azt/abicons/omen.png",
 				"addInfo": {
 					"situation": "melee"
@@ -7713,7 +7713,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztWallGuard",
 				"val": 3,
-				"description": "{Wall Guard}\nDefending, walls resist\nsiege shots for 3 rounds",
+				"description": "{Wall Guard}\nWhen defending a town, siege shots cannot damage the walls for 3 rounds.",
 				"icon": "aom/azt/abicons/wallGuard.png"
 			},
 			"aomAztMyth": {
@@ -7974,13 +7974,13 @@
 				"subtype": "aomAztArmadillo",
 				"val": 1,
 				"icon": "aom/azt/abicons/armadillo.png",
-				"description": "{Siege Armadillo}\nIn sieges, summons a Siege\nArmadillo at battle start"
+				"description": "{Siege Armadillo}\nIn sieges, summons a Siege Armadillo at battle start."
 			},
 			"mythSlayer": {
 				"type": "HATES_TRAIT",
 				"subtype": "AOM_AZT_MYTH",
 				"val": 50,
-				"description": "{Flower War Champion}\n+50% damage to myth units",
+				"description": "{Flower War Champion}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/azt/abicons/mythSlayer.png"
 			}
 		},
@@ -8078,7 +8078,7 @@
 				"addInfo": [
 					0
 				],
-				"description": "{Poison Dart}\n20% chance on attack to\npoison the target",
+				"description": "{Poison Dart}\nHas a 20% chance on attack to poison the target.",
 				"icon": "aom/azt/abicons/poisonDart.png"
 			},
 			"armadillo": {
@@ -8086,13 +8086,13 @@
 				"subtype": "aomAztArmadillo",
 				"val": 1,
 				"icon": "aom/azt/abicons/armadillo.png",
-				"description": "{Siege Armadillo}\nIn sieges, summons a Siege\nArmadillo at battle start"
+				"description": "{Siege Armadillo}\nIn sieges, summons a Siege Armadillo at battle start."
 			},
 			"mythSlayer": {
 				"type": "HATES_TRAIT",
 				"subtype": "AOM_AZT_MYTH",
 				"val": 50,
-				"description": "{Flower War Champion}\n+50% damage to myth units",
+				"description": "{Flower War Champion}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/azt/abicons/mythSlayer.png"
 			}
 		},
@@ -8185,13 +8185,13 @@
 				"subtype": "aomAztArmadillo",
 				"val": 1,
 				"icon": "aom/azt/abicons/armadillo.png",
-				"description": "{Siege Armadillo}\nIn sieges, summons a Siege\nArmadillo at battle start"
+				"description": "{Siege Armadillo}\nIn sieges, summons a Siege Armadillo at battle start."
 			},
 			"mythSlayer": {
 				"type": "HATES_TRAIT",
 				"subtype": "AOM_AZT_MYTH",
 				"val": 50,
-				"description": "{Flower War Champion}\n+50% damage to myth units",
+				"description": "{Flower War Champion}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/azt/abicons/mythSlayer.png"
 			}
 		},
@@ -8254,7 +8254,7 @@
 				"type": "HATES_TRAIT",
 				"val": 50,
 				"subtype": "SHOOTER",
-				"description": "{Hunter's Shot}\nDamage vs shooters +50%",
+				"description": "{Hunter's Shot}\nDeals 50% extra damage to shooters.",
 				"icon": "aom/azt/abicons/hunt.png"
 			},
 			"b1_jousting": {
@@ -8266,13 +8266,13 @@
 				"subtype": "aomAztArmadillo",
 				"val": 1,
 				"icon": "aom/azt/abicons/armadillo.png",
-				"description": "{Siege Armadillo}\nIn sieges, summons a Siege\nArmadillo at battle start"
+				"description": "{Siege Armadillo}\nIn sieges, summons a Siege Armadillo at battle start."
 			},
 			"mythSlayer": {
 				"type": "HATES_TRAIT",
 				"subtype": "AOM_AZT_MYTH",
 				"val": 50,
-				"description": "{Flower War Champion}\n+50% damage to myth units",
+				"description": "{Flower War Champion}\nDeals 50% extra damage to myth units.",
 				"icon": "aom/azt/abicons/mythSlayer.png"
 			}
 		},
@@ -8564,7 +8564,7 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztTrail",
 				"val": 2,
-				"description": "{Corruption Trail}\nAfter moving: 2 damage per\nwraith to adjacent enemies",
+				"description": "{Corruption Trail}\nAfter moving, deals 2 damage per wraith to adjacent enemies.",
 				"icon": "aom/azt/abicons/trail.png"
 			},
 			"aomAztMyth": {
@@ -8634,7 +8634,7 @@
 				"addInfo": [
 					0
 				],
-				"description": "{Venom Sting}\n20% chance on attack to\npoison the target",
+				"description": "{Venom Sting}\nHas a 20% chance on attack to poison the target.",
 				"icon": "aom/azt/abicons/sting.png"
 			},
 			"aomAztMyth": {
@@ -8700,7 +8700,7 @@
 			"b0_aom_azt_ram": {
 				"type": "AOM_AZT_RAM",
 				"val": 200,
-				"description": "{Rolling Ram}\nIn sieges, rams the gate,\nwalls, towers and keep",
+				"description": "{Rolling Ram}\nIn sieges, rams the gate, walls, towers and keep.",
 				"icon": "aom/azt/abicons/ram.png"
 			},
 			"b1_spellcaster": {
@@ -8899,7 +8899,7 @@
 					}
 				],
 				"icon": "aom/azt/abicons/humanWall.png",
-				"description": "{Human Wall}\nAdjacent allies take 20%\nless damage from attacks"
+				"description": "{Human Wall}\nAdjacent allies take 20% less damage from attacks."
 			}
 		},
 		"graphics": {
@@ -8967,7 +8967,7 @@
 			"boss_crush": {
 				"type": "ENEMY_DEFENCE_REDUCTION",
 				"val": 30,
-				"description": "{Primal Might}\nIgnores 30% of the target's\ndefense",
+				"description": "{Primal Might}\nWhen attacking, ignores 30% of the defender's Defense skill.",
 				"icon": "aom/azt/abicons/giantCrush.png"
 			},
 			"aomAztMyth": {
@@ -9065,7 +9065,7 @@
 			"boss_twin": {
 				"type": "ADDITIONAL_ATTACK",
 				"val": 1,
-				"description": "{Twin Wind Blades}\nAttacks twice each round",
+				"description": "{Twin Wind Blades}\nAttacks twice each round.",
 				"icon": "aom/azt/abicons/twinBlade.png"
 			},
 			"aomAztMyth": {
@@ -9161,14 +9161,14 @@
 				"type": "BATTLE_EVENT_TRIGGER",
 				"subtype": "aomAztTrail",
 				"val": 2,
-				"description": "{Corruption Trail}\nAfter moving: 2 damage per\nwraith to adjacent enemies",
+				"description": "{Corruption Trail}\nAfter moving, deals 2 damage per wraith to adjacent enemies.",
 				"icon": "aom/azt/abicons/trail.png"
 			},
 			"boss_fireImm": {
 				"type": "SPELL_SCHOOL_IMMUNITY",
 				"val": 0,
 				"subtype": "fire",
-				"description": "{Fire-Rain Body}\nImmune to fire spells",
+				"description": "{Fire-Rain Body}\nImmune to fire spells.",
 				"icon": "aom/azt/abicons/ashBody.png"
 			},
 			"boss_fireShield": {
@@ -9176,7 +9176,7 @@
 				"val": 25,
 				"stacking": "fireShield",
 				"subtype": "fireShield",
-				"description": "{Ember Shield}\nMelee attackers take 25% of\nthe damage back as fire",
+				"description": "{Ember Shield}\nMelee attackers take 25% of the damage back as fire.",
 				"icon": "aom/azt/abicons/emberShield.png"
 			},
 			"aomAztMyth": {
@@ -9246,7 +9246,7 @@
 					"situation": "melee"
 				},
 				"subtype": "deathStare",
-				"description": "{Drag Under}\n10% chance in melee to drown\none target creature",
+				"description": "{Drag Under}\nHas a 10% chance in melee to drown one target creature.",
 				"icon": "aom/azt/abicons/drown.png"
 			},
 			"aomAztMyth": {
@@ -9312,14 +9312,14 @@
 			"b0_enemy_defence_reduction": {
 				"type": "ENEMY_DEFENCE_REDUCTION",
 				"val": 40,
-				"description": "{Armor Breaker}\nIgnores 40% of the target's\ndefense",
+				"description": "{Armor Breaker}\nWhen attacking, ignores 40% of the defender's Defense skill.",
 				"icon": "aom/azt/abicons/armorBreak.png",
 				"stacking": "aomAztOtomiExpEnemyDefenceReduction"
 			},
 			"boss_seize": {
 				"type": "BLOCKS_RETALIATION",
 				"val": 0,
-				"description": "{Seize Alive}\nTargets cannot retaliate",
+				"description": "{Seize Alive}\nEnemies cannot retaliate against this unit's melee attacks.",
 				"icon": "aom/azt/abicons/seize.png"
 			}
 		},
@@ -9397,7 +9397,7 @@
 				"addInfo": {
 					"situation": "melee"
 				},
-				"description": "{Laugh of the Dead}\n10% chance in melee to take\none enemy creature outright",
+				"description": "{Laugh of the Dead}\nHas a 10% chance in melee to take one enemy creature outright.",
 				"icon": "aom/azt/abicons/laugh.png"
 			},
 			"aomAztMyth": {

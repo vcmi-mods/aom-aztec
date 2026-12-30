@@ -20,7 +20,7 @@
 	"AOM_AZT_WALLGUARD": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Wall Guard}\nBuilder Giants guard the\nwalls against siege shots",
+		"description": "{Wall Guard}\nBuilder Giants guard the walls against siege shots.",
 		"valueDescriptions": {
 			"100001": "%s guard the walls; the siege shot of %s fails to break them.",
 			"100002": "%s guard the walls: for %d rounds enemy siege shots cannot break them."
@@ -32,7 +32,7 @@
 	"AOM_AZT_RAM": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Wall Breaker}\nIn sieges, next to the wall:\nrams the gate, walls, towers",
+		"description": "{Wall Breaker}\nDuring sieges, attacks the adjacent gate, walls and towers.",
 		"valueDescriptions": {
 			"100001": "%s ram the wall for %d damage."
 		},
@@ -59,7 +59,7 @@
 	"AOM_AZT_IDOL": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Living Idol}\nStanding still: shot damage\n+${val}%",
+		"description": "{Living Idol}\nShots deal ${val}% extra damage while it stands still.",
 		"valueDescriptions": {
 			"100001": "%s stand still and the idol blesses them: shot damage +%d%."
 		},
@@ -70,7 +70,7 @@
 	"AOM_AZT_MELTED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Scorched}\nArmor melted: Defense\n-${val}",
+		"description": "{Scorched}\nIts armor has melted. Reduces Defense by ${val}.",
 		"valueDescriptions": {
 			"100001": "%s and others, %d stacks, are scorched; their defense drops."
 		},
@@ -81,7 +81,7 @@
 	"AOM_AZT_FEAR": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Intimidated}\nDamage dealt -${val}%",
+		"description": "{Intimidated}\nReduces damage dealt by ${val}%.",
 		"valueDescriptions": {
 			"100001": "%s and others, %d stacks, are intimidated and deal less damage."
 		},
@@ -92,7 +92,7 @@
 	"AOM_AZT_BLEED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Bleeding}\nTakes ${val} damage at the\nstart of each round",
+		"description": "{Bleeding}\nTakes ${val} damage at the start of each round.",
 		"valueDescriptions": {
 			"100001": "%s and others, %d stacks, start bleeding.",
 			"100002": "%s takes %d bleeding damage, %d perish."
@@ -104,7 +104,7 @@
 	"AOM_AZT_STUNNED": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Stunned}\nLoses its next action",
+		"description": "{Stunned}\nLoses its next action.",
 		"valueDescriptions": {
 			"100001": "%s and others, %d stacks, are stunned."
 		},
@@ -115,7 +115,7 @@
 	"AOM_AZT_CORRUPT": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Corruption}\nOn death ${val}% of its\nhealth rises as Ash Wraiths",
+		"description": "{Corruption}\nOn death ${val}% of its health rises as Ash Wraiths.",
 		"valueDescriptions": {
 			"100001": "%s and others, %d stacks, are corrupted.",
 			"100002": "%d %s rise from the ashes."
@@ -307,7 +307,7 @@
 	"AOM_AZT_ESCORT": {
 		"hidden": false,
 		"creatureNature": false,
-		"description": "{Escort of Captives}\nMarching with captives:\nDefense +${val}",
+		"description": "{Escort of Captives}\nMarching with captives. Increases Defense by ${val}.",
 		"graphics": {
 			"icon": "aom/azt/abicons/escort.png"
 		},

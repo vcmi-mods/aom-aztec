@@ -22,7 +22,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Extra Damage}\nAfter attacking, deals\n${val}% of that damage again"
+		"description": "{Extra Damage}\nAfter attacking, deals ${val}% of that damage again."
 	},
 	"aomAztLeap": {
 		"implements": "battleEvent",
@@ -34,7 +34,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Pounce}\nAfter moving: ${val}% damage\nto enemies around the target"
+		"description": "{Pounce}\nAfter moving, attacks deal ${val}% of the damage to enemies around the target."
 	},
 	"aomAztIdol": {
 		"implements": "battleEvent",
@@ -46,7 +46,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Living Idol}\nShot damage +${val}% if it\ndid not move last round"
+		"description": "{Living Idol}\nShots deal ${val}% extra damage if it did not move last round."
 	},
 	"aomAztHex": {
 		"implements": "battleEvent",
@@ -77,7 +77,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{On-Hit Status}\nAttacks inflict a status on\nthe target"
+		"description": "{On-Hit Status}\nAttacks inflict a status on the target."
 	},
 	"aomAztDot": {
 		"implements": "battleEvent",
@@ -89,7 +89,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Bleeding}\nTakes ${val} damage at the\nstart of each round"
+		"description": "{Bleeding}\nTakes ${val} damage at the start of each round."
 	},
 	"aomAztCorrupt": {
 		"implements": "battleEvent",
@@ -101,7 +101,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Corruption}\nOn death ${val}% of its HP\nrises as enemy Ash Wraiths"
+		"description": "{Corruption}\nWhen it dies, ${val}% of its health rises as enemy Ash Wraiths."
 	},
 	"aomAztBurst": {
 		"implements": "battleEvent",
@@ -117,7 +117,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Death Burst}\nOn death poisons the\nsurrounding enemies"
+		"description": "{Death Burst}\nOn death poisons the surrounding enemies."
 	},
 	"aomAztSpikes": {
 		"implements": "battleEvent",
@@ -133,7 +133,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Spiky Departure}\nOn death leaves spike traps"
+		"description": "{Spiky Departure}\nOn death leaves spike traps."
 	},
 	"aomAztTrail": {
 		"implements": "battleEvent",
@@ -145,7 +145,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Corruption Trail}\nAfter moving: ${val} dmg per\ncreature to adjacent foes"
+		"description": "{Corruption Trail}\nAfter moving, deals ${val} damage per creature to adjacent enemies."
 	},
 	"aomAztOmen": {
 		"implements": "battleEvent",
@@ -164,7 +164,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Omen of Death}\nEach one: ${val}% chance to\nslay one humanoid enemy"
+		"description": "{Omen of Death}\nEach creature has a ${val}% chance to kill one humanoid enemy."
 	},
 	"aomAztRam": {
 		"implements": "spellEffect",
@@ -187,7 +187,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Wall Breaker}\nIn sieges, rams the adjacent\ngate, wall, tower or keep"
+		"description": "{Wall Breaker}\nIn sieges, rams the adjacent gate, wall, tower or keep."
 	},
 	"aomAztRamAI": {
 		"implements": "battleEvent",
@@ -199,7 +199,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Wall Breaker (AI)}\nAI Otomi walk to the wall in\nsieges and ram it"
+		"description": "{Wall Breaker (AI)}\nAI Otomi walk to the wall in sieges and ram it."
 	},
 	"aomAztWallGuard": {
 		"implements": "battleEvent",
@@ -211,7 +211,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Wall Guard}\nDefending: walls resist\nsiege shots ${val} rounds"
+		"description": "{Wall Guard}\nWhen defending a town, siege shots cannot damage the walls for ${val} rounds."
 	},
 	"core:catapult": {
 		"patches": {
@@ -228,7 +228,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Endless Revelry}\n${val}% of damage dealt\nbecomes new rabbits"
+		"description": "{Endless Revelry}\n${val}% of damage dealt becomes new rabbits."
 	},
 	"aomAztDamage": {
 		"implements": "spellEffect",
@@ -340,7 +340,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Site}\nRound effect of a site\nraised by an Aztec god power"
+		"description": "{Site}\nRound effect of a site raised by an Aztec god power."
 	},
 	"aomAztSpellDot": {
 		"implements": "battleEvent",
@@ -356,7 +356,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Lasting Damage}\nTakes ${val} damage at the\nstart of each round."
+		"description": "{Lasting Damage}\nTakes ${val} damage at the start of each round."
 	},
 	"aomAztBloodPact": {
 		"implements": "battleEvent",
@@ -372,7 +372,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Blood Pact}\nDamage, health doubled; dies\nwhen the pact ends"
+		"description": "{Blood Pact}\nDoubles damage and health. This unit dies when the pact ends."
 	},
 	"aomAztSleep": {
 		"implements": "battleEvent",
@@ -384,7 +384,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Asleep}\nCannot act or retaliate; an\nattack or damage spell wakes"
+		"description": "{Asleep}\nThis unit cannot act or retaliate. An attack or a damage spell wakes it."
 	},
 	"aomAztSwallow": {
 		"implements": "battleEvent",
@@ -396,7 +396,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Swallowed}\nCannot act, no damage; spat\nout next round: ${val} dmg"
+		"description": "{Swallowed}\nThis unit cannot act or be hurt. Next round it is spat out and takes ${val} damage."
 	},
 	"aomAztPurge": {
 		"implements": "battleEvent",
@@ -408,7 +408,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Purge}\nHeld aloft, cannot act; next\nround destroys <=${val} HP"
+		"description": "{Purge}\nThis unit cannot act. Next round up to ${val} of its health is destroyed."
 	},
 	"aomAztMirrorWatch": {
 		"implements": "battleEvent",
@@ -420,7 +420,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Smoking Mirror}\nRemembers the spells the\nenemy hero casts."
+		"description": "{Smoking Mirror}\nRemembers the spells the enemy hero casts."
 	},
 	"aomAztSnake": {
 		"implements": "battleEvent",
@@ -439,7 +439,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Risen Anaconda}\nBurrows when hit; leaves\nafter ${val} rounds"
+		"description": "{Risen Anaconda}\nBurrows when hit by an attack or damage spell. Leaves after ${val} rounds."
 	},
 	"aomAztDescent": {
 		"implements": "battleEvent",
@@ -458,7 +458,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Flower War}\nCaptives let a god possess one\nof your stacks as an avatar"
+		"description": "{Flower War}\nCaptives let a god possess one of your stacks as an avatar."
 	},
 	"aomAztPromote": {
 		"implements": "battleEvent",
@@ -470,7 +470,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Battlefield Promotion}\nEnough damage dealt: the\nstack becomes its hero form"
+		"description": "{Battlefield Promotion}\nAfter dealing enough damage, the stack becomes its hero form."
 	},
 	"aomAztArmadillo": {
 		"implements": "battleEvent",
@@ -482,7 +482,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Siege Armadillo}\nIn sieges, summons a Siege\nArmadillo at battle start."
+		"description": "{Siege Armadillo}\nIn sieges, summons a Siege Armadillo at battle start."
 	},
 	"aomAztMictlanGate": {
 		"implements": "spellEffect",
@@ -510,7 +510,7 @@
 			},
 			"additionalProperties": false
 		},
-		"description": "{Escort of Captives}\nDefense +1 per ${per}\ncaptives (at most +${max})"
+		"description": "{Escort of Captives}\nIncreases allied Defense by 1 for every ${per} captives, up to ${max}."
 	},
 	"aomAztNewFire": {
 		"implements": "battleEvent",
@@ -522,7 +522,7 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{New Fire Ceremony}\nFirst stack lost: the others\nheal ${val}% of their health (no resurrection)"
+		"description": "{New Fire Ceremony}\nWhen the first stack is lost, the others heal ${val}% of their health."
 	},
 	"aomAztChomp": {
 		"implements": "battleEvent",
@@ -534,6 +534,6 @@
 			"properties": {},
 			"additionalProperties": false
 		},
-		"description": "{Restorative Chomp}\n${val}% of damage heals the\nmost wounded adjacent ally"
+		"description": "{Restorative Chomp}\n${val}% of damage heals the most wounded adjacent ally."
 	}
 }
