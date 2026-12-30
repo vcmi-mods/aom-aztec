@@ -9,7 +9,7 @@
 			"specialty": {
 				"name": "Fifth Sun",
 				"tooltip": "Fifth Sun",
-				"description": "The first Descent in each battle costs no captives and the avatar fights 1 more round;\nat battle start the whole army gets Attack +1 for every 20 captives carried (up to +5).\n\n{Affinity}: god powers of Huitzilopochtli are stronger; see each spell."
+				"description": "The first Descent in each battle costs no captives and the avatar fights 1 more round;\nat the start of battle the whole army gets +1 Attack for every 20 captives carried (up to +5).\n\n{Affinity}: god powers of Huitzilopochtli are stronger; see each spell."
 			}
 		},
 		"images": {
@@ -893,7 +893,7 @@
 			"specialty": {
 				"name": "Smoking Mirror",
 				"tooltip": "Smoking Mirror",
-				"description": "At battle start an obsidian image of your strongest stack appears beside it (one third of its number);\nthe image shatters when hit by an attack or a damage spell.\n\n{Affinity}: god powers of Tezcatlipoca are stronger; see each spell."
+				"description": "At the start of battle an obsidian image of your strongest stack appears beside it (one third of its number);\nthe image shatters when hit by an attack or a damage spell.\n\n{Affinity}: god powers of Tezcatlipoca are stronger; see each spell."
 			}
 		},
 		"images": {
@@ -1738,7 +1738,7 @@
 			"specialty": {
 				"name": "Tailwind",
 				"tooltip": "Tailwind",
-				"description": "Whole army Speed +2 for the first two rounds.\n\n{Affinity}: god powers of Quetzalcoatl are stronger; see each spell."
+				"description": "Increases the Speed of the whole army by 2 for the first two rounds.\n\n{Affinity}: god powers of Quetzalcoatl are stronger; see each spell."
 			}
 		},
 		"images": {
