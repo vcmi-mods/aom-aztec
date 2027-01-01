@@ -498,7 +498,7 @@
 	"creatures.aom-aztec.aomAztTzitzimitl.bonus.b1_combat_event_trigger": "{星落}\n攻击时10%几率眩晕目标1回合。",
 	"creatures.aom-aztec.aomAztTzitzimitl.name.plural": "星魔",
 	"creatures.aom-aztec.aomAztTzitzimitl.name.singular": "星魔",
-	"faction.aom-aztec.aomAztec.description": "{阿兹特克}\n种族阵营： 中立，守序\n种族地形： 草地\n所在地： 恩洛斯大陆-特斯科科湖\n阿兹特克人在湖心岛上建起特诺奇蒂特兰，敬奉维齐洛波奇特利、特斯卡特利波卡和克察尔科亚特尔三位主神。他们的武士在花之战争里活捉敌人，把俘虏献上大神庙的祭坛，换来主神降临战场；美洲豹骑兵和雄鹰战士冲在前面，精怪、双头蛇和湖妖水犬从丛林与湖水里赶来，引魂者守着通往冥界的路。每一天的太阳，都要靠献祭才能再升起。",
+	"faction.aom-aztec.aomAztec.description": "{阿兹特克}\n种族阵营： 中立，守序\n种族地形： 草地\n所在地： 恩洛斯大陆-特斯科科湖\n阿兹特克人在湖心岛上建起特诺奇蒂特兰，敬奉维齐洛波奇特利、特斯卡特利波卡和克察尔科亚特尔三位主神。他们的武士在花之战争里活捉敌人，把俘虏献上大神庙的祭坛，换来主神降临战场；美洲豹骑兵和雄鹰战士冲在前面，精怪、双头蛇和湖妖水犬从丛林与湖水里赶来，引魂者守着通往冥界的路。每一天的太阳，都要靠献祭才能再升起。\n\n{玩法}：打赢后，一部分被杀的敌军会变成俘虏跟着部队走。俘虏不参战，每回合开始时会消耗俘虏，让一队阿兹特克兵变成英雄主神的化身，持续3回合。俘虏也能在花之祭坛献祭，换取经验。详见游戏内百科（F1）。",
 	"faction.aom-aztec.aomAztec.name": "阿兹特克",
 	"faction.aom-aztec.aomAztec.randomName.0": "特诺奇城",
 	"faction.aom-aztec.aomAztec.randomName.1": "特拉特洛科",
