@@ -1,7 +1,7 @@
 {
 	"aomAztec": {
 		"name": "Aztec",
-		"description": "{Aztec}\nAlignment: Neutral, Lawful\nNative terrain: Grass\nLocation: Enroth - Lake Texcoco\nThe Aztecs built Tenochtitlan on an island in the lake and worship three major gods: Huitzilopochtli, Tezcatlipoca and Quetzalcoatl. Their warriors take enemies alive in the Flower War and offer the captives on the altar of the Templo Mayor, bringing their gods down onto the battlefield; jaguar riders and eagle warriors lead the charge, chaneques, maquizcoatls and ahuizotls come from the jungle and the lake, and the soul guides keep the road to the underworld. Each day's sun can only rise again through sacrifice.",
+		"description": "{Aztec}\nAlignment: Neutral, Lawful\nNative terrain: Grass\nLocation: Enroth - Lake Texcoco\nThe Aztecs built Tenochtitlan on an island in the lake and worship three major gods: Huitzilopochtli, Tezcatlipoca and Quetzalcoatl. Their warriors take enemies alive in the Flower War and offer the captives on the altar of the Templo Mayor, bringing their gods down onto the battlefield; jaguar riders and eagle warriors lead the charge, chaneques, maquizcoatls and ahuizotls come from the jungle and the lake, and the soul guides keep the road to the underworld. Each day's sun can only rise again through sacrifice.\n\n{How to play}: after a victory, part of the enemies you killed join the army as Captives. They do not fight. At the start of each round, captives are spent to turn one Aztec stack into avatars of the hero's patron god for 3 rounds. They can also be offered for experience at the Flower Altar. The in-game wiki (F1) has a full page.",
 		"alignment": "neutral",
 		"nativeTerrain": [
 			"grass"
@@ -499,7 +499,7 @@
 					"cost": {
 						"gold": 1500,
 						"ore": 5,
-						"crystal": 2
+						"mercury": 2
 					},
 					"requires": [
 						"allOf",
@@ -517,7 +517,7 @@
 					"cost": {
 						"gold": 2000,
 						"ore": 5,
-						"crystal": 2
+						"mercury": 2
 					},
 					"upgrades": "dwellingLvl3"
 				},
@@ -527,7 +527,7 @@
 					"cost": {
 						"gold": 2000,
 						"ore": 5,
-						"crystal": 2
+						"mercury": 2
 					},
 					"upgrades": "dwellingUpLvl3",
 					"mode": "auto"
@@ -538,7 +538,7 @@
 					"cost": {
 						"gold": 2000,
 						"wood": 5,
-						"crystal": 3
+						"sulfur": 3
 					},
 					"requires": [
 						"allOf",
@@ -556,7 +556,7 @@
 					"cost": {
 						"gold": 2500,
 						"wood": 5,
-						"crystal": 3
+						"sulfur": 3
 					},
 					"upgrades": "dwellingLvl4"
 				},
@@ -566,7 +566,7 @@
 					"cost": {
 						"gold": 2500,
 						"wood": 5,
-						"crystal": 3
+						"sulfur": 3
 					},
 					"upgrades": "dwellingUpLvl4",
 					"mode": "auto"
@@ -618,7 +618,7 @@
 						"gold": 3000,
 						"wood": 5,
 						"ore": 5,
-						"crystal": 5
+						"gems": 5
 					},
 					"requires": [
 						"allOf",
@@ -636,7 +636,7 @@
 					"cost": {
 						"gold": 4000,
 						"ore": 5,
-						"crystal": 5
+						"gems": 5
 					},
 					"upgrades": "dwellingLvl6"
 				},
@@ -646,7 +646,7 @@
 					"cost": {
 						"gold": 4000,
 						"ore": 5,
-						"crystal": 5
+						"gems": 5
 					},
 					"upgrades": "dwellingUpLvl6",
 					"mode": "auto"
@@ -681,7 +681,8 @@
 					"cost": {
 						"gold": 6000,
 						"ore": 10,
-						"crystal": 10
+						"mercury": 5,
+						"crystal": 5
 					},
 					"upgrades": "dwellingLvl7"
 				},
@@ -691,7 +692,8 @@
 					"cost": {
 						"gold": 6000,
 						"ore": 10,
-						"crystal": 10
+						"sulfur": 5,
+						"crystal": 5
 					},
 					"upgrades": "dwellingUpLvl7",
 					"mode": "auto"
